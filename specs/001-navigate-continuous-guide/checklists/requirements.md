@@ -1,0 +1,33 @@
+# Specification quality checklist
+
+**Feature** [Reading and navigating the continuous TSCC guide](../spec.md)
+**Reviewed** 2026-12-14
+
+## Content quality
+
+- [x] The requirements describe observable behavior without prescribing implementation.
+- [x] Each story identifies a reader task or need.
+- [x] Examples use visible controls, headings, and destinations.
+- [x] All mandatory specification sections are complete.
+
+## Requirement completeness
+
+- [x] No consequential clarification is open for this as-built scope.
+- [x] Each requirement maps to an acceptance scenario.
+- [x] Success criteria have observable outcomes.
+- [x] The outcomes can be assessed independently of the technology used.
+- [x] Each primary journey has a concrete starting state, action, and expected result.
+- [x] Edge cases cover narrow screens and bookmark fallbacks.
+- [x] Scope is bounded to reading and navigation at the pinned revision.
+- [x] Dependencies and assumptions identify the guide root, indexed content, and scripting behavior.
+
+## Feature readiness
+
+- [x] All seven requirements have acceptance criteria and evidence references.
+- [x] Scenarios cover continuous reading, contents, shared links, search, keyboard and mobile use, and theme persistence.
+- [x] Success criteria are supported by the cited implementation or archived browser checks.
+- [x] Implementation references are confined to supporting evidence.
+
+## Review note
+
+The two redirect fallbacks are supported by source inspection. The archived run provides browser evidence for the listed tested journeys. This checklist evaluates specification quality. Maintainer acceptance of the baseline is pending.
