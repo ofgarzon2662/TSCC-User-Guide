@@ -33,7 +33,7 @@ The proposed color pairs use the [UC San Diego digital palette](https://brand.uc
 
 **Verification before release.** Exercise the proposed journeys on desktop and mobile, in light and dark themes, with Playwright and axe. Directly inspect heading relationships, reading order, screen-reader announcements, and the new-tab warning. Evaluate findability by asking a reader to locate a home storage quota and a Hotel policy from the landing page and observing which branch or page they choose. Record results against NAV-01 through NAV-08.
 
-**Constitution dependency.** Principle 2 of the ratified constitution currently places the core and companion material in one continuous reading experience. Before implementing NAV-05 and the page split, adopt an amendment that guarantees continuous reading within each document, local search across all four, and durable section links. The address requirement concerns the public URL. Repository naming and the mechanism for retaining the old Pages paths are planning decisions.
+**Constitution alignment.** [Principle 2, amended in v2.0.0](../../.specify/memory/constitution.md#principles), establishes the four-document structure, continuous reading within each document, local search across all four, and bookmark continuity. NAV-01 through NAV-07 specify the corresponding reader journeys. The address requirement concerns the public URL. Repository naming and the mechanism for retaining the old Pages paths are planning decisions.
 
 ## Historical baseline at revision 1ab4bae
 

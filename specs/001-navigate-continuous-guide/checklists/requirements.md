@@ -10,7 +10,7 @@
 - [x] Reading defaults, sidebar controls, keyboard and screen-reader behavior, and new-tab expectations are specified.
 - [x] Inline commands and multiline examples have theme-specific brand colors, a non-color cue, and a measurable contrast requirement.
 - [x] Canonical addresses and legacy bookmark outcomes are distinguished.
-- [x] The conflict with constitution principle 2 is recorded for amendment before implementation.
+- [x] Constitution v2.0.0, Principle 2, supports the proposed page split, local search across all four documents, and preservation of existing bookmarks.
 - [ ] Proposed behavior has been implemented and evaluated. This is future release evidence.
 
 ## Historical baseline review

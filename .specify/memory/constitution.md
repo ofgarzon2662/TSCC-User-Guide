@@ -1,6 +1,8 @@
+<!-- Sync impact: 1.0.0 to 2.0.0. Principle 2 redefines the unit of continuous reading from the whole site to each of four documents. Updated navigation spec and checklist. Existing single-page tests remain evidence for the historical baseline. -->
+
 # TSCC User Guide Constitution
 
-**Version** 1.0.0 · **Ratified** 2026-12-14
+**Version** 2.0.0 · **Ratified** 2026-12-14 · **Last amended** 2026-12-14
 
 ## Purpose and scope
 
@@ -12,7 +14,7 @@ The guide publishes public documentation. Direct readers to the official SDSC po
 
 1. **Trace operational guidance to SDSC.** Preserve the meaning of commands, tables, diagrams, and access instructions. Record source URLs in the migration manifest. Verify changes to operational guidance against an authoritative source or a TSCC maintainer.
    Review imported changes against the published guide before release. If authoritative sources disagree about pricing, access, or instructions for the NIST environment, the responsible service owner resolves the discrepancy before the revised guidance is published.
-2. **Keep the guide readable and addressable.** Readers can read the user guide, Condo, Hotel, and NIST material continuously, search locally, and share a direct link to a section. Preserve existing bookmark destinations when reorganizing content.
+2. **Keep each document readable and addressable.** Publish the core TSCC User Guide and three standalone companion pages for TSCC Condo, TSCC Hotel, and the TSCC NIST 800-171 Compliant Environment. Readers can read each document continuously, search locally across all four, and share direct links to sections within each. When content moves between pages or the public base path changes, preserve existing bookmarks by taking readers to the corresponding material at its new address.
 3. **Design for accessible use.** Target WCAG 2.2 Level AA. Support keyboard navigation, mobile layouts, and legible light and dark themes. Verify affected reader journeys in both themes with Playwright and axe, and exercise changed interactions directly, including keyboard use. Follow the applicable SDSC and UC San Diego guidelines for official marks, typography, and color. [SDSC Brand Guide](https://www.sdsc.edu/about/brand.html) · [UC San Diego Web and Digital](https://brand.ucsd.edu/using-the-brand/web-and-digital/index.html)
 4. **Verify before publishing.** Follow the [repository security review](../../SECURITY-REVIEW.md) and required GitHub Actions checks. Keep reviewed dependency versions, audit thresholds, and workflow controls in the security review. Distinguish a successful build from a verified Pages deployment.
 5. **Specify behavior before changing it.** Capture existing behavior against a named revision. For a change, update the owning feature spec with observable acceptance criteria, clarify consequential decisions, and trace them through the plan, tasks, and verification. Size the artifacts to the change.
