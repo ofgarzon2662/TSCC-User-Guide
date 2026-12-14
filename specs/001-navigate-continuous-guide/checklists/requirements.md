@@ -11,7 +11,7 @@
 - [x] Inline commands and multiline examples have theme-specific brand colors, a non-color cue, and a measurable contrast requirement.
 - [x] Desktop reading width, standalone commands, and narrow-screen reflow have a concrete Lustre quota acceptance scenario.
 - [x] The specification defines the single production address, migration of maintained links and cutover retirement of the preproduction URL.
-- [ ] Approve the narrow preproduction bookmark exception to Constitution v2.0.0 before cutover. The four-document structure already satisfies Principle 2.
+- [x] Constitution v3.0.0 records the approved, one-time preproduction bookmark exception and preserves the production guarantee.
 - [ ] Proposed behavior has been implemented and evaluated. This is future release evidence.
 
 ## Historical baseline review

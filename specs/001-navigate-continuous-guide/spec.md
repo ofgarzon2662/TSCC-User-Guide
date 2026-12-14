@@ -34,7 +34,7 @@ The proposed color pairs use the [UC San Diego digital palette](https://brand.uc
 
 **Verification before release.** Exercise the proposed journeys on desktop and mobile, in light and dark themes, with Playwright and axe. Directly inspect heading relationships, reading order, screen-reader announcements, and the new-tab warning. Evaluate findability by asking a reader to locate a home storage quota and a Hotel policy from the landing page and observing which branch or page they choose. Record results against NAV-01 through NAV-09.
 
-**Constitution alignment.** Principle 2 establishes the four-document structure and durable bookmarks. Its base-path guarantee needs a narrow exception for retiring the preproduction address. Proposed amendment for maintainer review before cutover: “Production bookmarks remain supported when content moves. The temporary /tscc-docs/ address retires at initial production launch; maintained references are migrated to /TSCC-User-Guide/.”
+**Constitution alignment.** [Principle 2 of Constitution v3.0.0](../../.specify/memory/constitution.md#principles) records the approved one-time exception for retiring the preproduction prefix. NAV-06 migrates maintained references at launch and preserves production bookmark continuity thereafter.
 
 ## Historical baseline at revision 1ab4bae
 
