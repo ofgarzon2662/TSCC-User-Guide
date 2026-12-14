@@ -5,10 +5,11 @@
 
 ## Proposed revision review
 
-- [x] NAV-01 through NAV-08 each have observable acceptance scenarios.
+- [x] NAV-01 through NAV-09 each have observable acceptance scenarios.
 - [x] The content inventory, hierarchy, and preservation criteria cover the core guide and the three companions.
 - [x] Reading defaults, sidebar controls, keyboard and screen-reader behavior, and new-tab expectations are specified.
 - [x] Inline commands and multiline examples have theme-specific brand colors, a non-color cue, and a measurable contrast requirement.
+- [x] Desktop reading width, standalone commands, and narrow-screen reflow have a concrete Lustre quota acceptance scenario.
 - [x] Canonical addresses and legacy bookmark outcomes are distinguished.
 - [x] Constitution v2.0.0, Principle 2, supports the proposed page split, local search across all four documents, and preservation of existing bookmarks.
 - [ ] Proposed behavior has been implemented and evaluated. This is future release evidence.
