@@ -31,7 +31,7 @@ slug: /storage
 
 <p><strong>Global parallel filesystem</strong>: TSCC features a 2 PB shared Lustre parallel file system from Data Direct Network (DDN) with a performance ranging up to 20GB/second <span><span>.</span> </span>If your job requires high-performance I/O operations written in large blocks, it is advisable to use Lustre or local scratch space instead of the home directory. These are set up for higher performance and are more suitable for tasks requiring intensive read/write operations at a scale. Note that Lustre is not suitable for metadata intensive I/O involving a lot of small files or continuous small block writes. The node local NVMe scratch should be used for such I/O.</p>
 
-<ul><li><strong>Lustre Scratch Location</strong>: <code>{"/tscc/lustre/ddn/scratch/$USER"}</code></li><li>Good for high-performance I/O operations</li><li> <p>Not for extensive small I/O, i.e., you have more than O(200) small files open simultaneously (use local storage space instead)</p> </li><li> <p>Use lfs command to check your disk quota and usage: <code>{"$ lfs quota -uh $USER /tscc/lustre/ddn/scratch/$USER"}</code></p> </li></ul>
+<ul><li><strong>Lustre Scratch Location</strong>: <code>{"/tscc/lustre/ddn/scratch/$USER"}</code></li><li>Good for high-performance I/O operations</li><li> <p>Not for extensive small I/O, i.e., you have more than O(200) small files open simultaneously (use local storage space instead)</p> </li><li> <p>Use <code>{"lfs"}</code> command to check your disk quota and usage: <span className="command-line" tabIndex={0}><code>{"$ lfs quota -uh $USER /tscc/lustre/ddn/scratch/$USER"}</code></span></p> </li></ul>
 
 <p><strong>Note</strong>: Files older than 90 days, based on the creation date, are purged.</p>
 

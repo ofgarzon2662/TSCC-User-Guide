@@ -4,7 +4,7 @@ export default {
   title: "TSCC User Guide",
   tagline: "Triton Shared Computing Cluster",
   url: `https://${owner}.github.io`,
-  baseUrl: `/${repository}/`,
+  baseUrl: "/TSCC-User-Guide/",
   organizationName: owner,
   projectName: repository,
   trailingSlash: true,
@@ -39,11 +39,7 @@ export default {
     colorMode: {defaultMode: "light", disableSwitch: false, respectPrefersColorScheme: false},
     navbar: {
       title: "TSCC",
-      items: [
-        {href: "/#condo", prependBaseUrlToHref: true, label: "TSCC Condo", position: "left"},
-        {href: "/#hotel", prependBaseUrlToHref: true, label: "TSCC Hotel", position: "left"},
-        {href: "/#nist-800-171", prependBaseUrlToHref: true, label: "TSCC NIST 800-171", position: "left"},
-      ],
+      items: [],
     },
     footer: {
       links: [

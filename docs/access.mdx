@@ -55,7 +55,7 @@ import tsccImage2 from "@site/static/img/tscc/TSCC_Putty3.png";
 
 <p>Following are examples of Secure Shell (ssh) commands that may be used to login to the TSCC:  </p>
 
-<p><code>{"  $ ssh <your_username>@\n\t\t\t\t\t\t\t\t\t\tlogin.tscc.sdsc.edu\n\t\t\t\t\t \n\n$ ssh -l <your_username> login.tscc.sdsc.edu   \n\t\t\t\t"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"  $ ssh <your_username>@\n\t\t\t\t\t\t\t\t\t\tlogin.tscc.sdsc.edu\n\t\t\t\t\t \n\n$ ssh -l <your_username> login.tscc.sdsc.edu   \n\t\t\t\t"}</code></span></p>
 
 <p>Then, type your AD password.  </p>
 
@@ -67,7 +67,7 @@ import tsccImage2 from "@site/static/img/tscc/TSCC_Putty3.png";
 
 ## Logging in to the CUI/NIST SP 800-171 compliant environment
 
-<p>Users accessing the <strong>CUI/NIST SP 800-171 compliant environment</strong> must use their dedicated <code>{"_cui"}</code> account and the CUI login node: <code>{"ssh <username>_cui@login-cui.tscc.sdsc.edu"}</code>. Authentication uses your UCSD AD password and Duo.</p>
+<p>Users accessing the <strong>CUI/NIST SP 800-171 compliant environment</strong> must use their dedicated <code>{"_cui"}</code> account and the CUI login node: <span className="command-line" tabIndex={0}><code>{"ssh <username>_cui@login-cui.tscc.sdsc.edu"}</code></span>. Authentication uses your UCSD AD password and Duo.</p>
 
 ## Set up multiplexing for TSCC Host
 
@@ -81,11 +81,11 @@ import tsccImage2 from "@site/static/img/tscc/TSCC_Putty3.png";
 
 <figure className="code-example"><figcaption>TSCC Account</figcaption><pre tabIndex={0}><code>{"#TSCC Account\n  Host tscc\n\n  HostName login.tscc.sdsc.edu\n  User YOUR_USER_NAME\n  ControlPath ~/.ssh/%r@%h:%p\n         ControlMaster auto\n         ControlPersist 10"}</code></pre></figure>
 
-<p>Make sure the permission of the created config file is 600 (i.e.: <code>{"chmod 600 ~/.ssh/config"}</code>) . With that configuration, the first connection to login.tscc.sdsc.edu will create a control socket in the directory <code>{"\n\t\t\t\t\t\t\t\t\t\t~\n\t\t\t\t\t\n\t\t\t\t"}</code> <code>{"/.ssh/%r@%h:%p"}</code>; then any subsequent connections, up to 10 by default as set by <strong> MaxSessions </strong> on the SSH server, will re-use that control path automatically as multiplexed sessions.    </p>
+<p>Make sure the permission of the created config file is 600 (i.e.: <span className="command-line" tabIndex={0}><code>{"chmod 600 ~/.ssh/config"}</code></span>) . With that configuration, the first connection to login.tscc.sdsc.edu will create a control socket in the directory <code>{"\n\t\t\t\t\t\t\t\t\t\t~\n\t\t\t\t\t\n\t\t\t\t"}</code> <code>{"/.ssh/%r@%h:%p"}</code>; then any subsequent connections, up to 10 by default as set by <strong> MaxSessions </strong> on the SSH server, will re-use that control path automatically as multiplexed sessions.    </p>
 
 <p>While logging in you just need to type the following:  </p>
 
-<p><code>{"  $ ssh tscc\n\t\t\t\t"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"  $ ssh tscc\n\t\t\t\t"}</code></span></p>
 
 <p>Note that in the previous line you won't have to type the whole remote host address since you already configured that in the <code>{"~/.ssh/config"}</code> file previously (` <code>{"Host tscc"}</code>`). Then you're all set.</p>
 

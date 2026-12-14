@@ -221,7 +221,9 @@ Source [docs/condo.mdx](../../docs/condo.mdx). Old topic `/condo/` → `condo/`.
 | --- | --- | --- | --- |
 | 1–9 | Introduction and source setup | TSCC Condo | page title |
 | 10–21 | TSCC Condo Computing Program | TSCC Condo | `#guide-condo-tscc-condo-computing-program` |
-| 22–37 | Compute Resources Available for Purchase | TSCC Condo | `#guide-condo-compute-resources-available-for-purchase` |
+| 22–27 | Compute Resources Available for Purchase | TSCC Condo | `#guide-condo-compute-resources-available-for-purchase` |
+| 28–31 | CPU Nodes | Compute Resources Available for Purchase | `#guide-condo-cpu` |
+| 32–37 | GPU Nodes | Compute Resources Available for Purchase | `#guide-condo-gpu` |
 | 38–45 | Service Fees | Compute Resources Available for Purchase | `#guide-condo-service-fees` |
 | 46–59 | Indirect Costs (IDC) for UC San Diego Users | TSCC Condo | `#guide-condo-indirect-costs-idc-for-uc-san-diego-users` |
 | 60–63 | Warranty | TSCC Condo | `#guide-condo-warranty` |
@@ -264,3 +266,9 @@ Additional former topic fragments and their canonical fragments: `#narrow-wysiwy
 ## Reconciliation before publication
 
 The inventory covers 110 source headings and 136 entries in the baseline topic fragment maps. For each non-heading block, compare normalized source and rendered destination content, including literal whitespace inside scripts. Check that each recognized bookmark reaches the same passage and that every rendered heading appears at the intended level. Inspect the Hotel charging formula, the OpenMP script breakdown, and the home-directory advice together with their surrounding material before finalizing the tree.
+
+## Candidate editorial disposition
+
+Home-directory quotas, paths, and usage advice belong to Home File System Overview. Lustre, project storage, and node-local storage are sibling file-system subjects. The OpenMP script breakdown stays beneath its example. Retain “Running Jobs in TSCC” as introductory text with its stable anchor, allowing the nested examples and breakdown to fit six heading levels. Retain the Hotel charging formula as literal body text beside its examples. Hotel and Condo job examples stay with the core job instructions. Dedicated program, policy, and fee descriptions belong to the three companions.
+
+All 14 MDX sources were reviewed for command presentation. Standalone command groups occur in access (4), account (9), allocations (5), Slurm (3), software (11), storage (1), and submit-jobs (28). Short command references stay inline. The baseline check compares reviewed source ranges after stripping these presentation wrappers and retaining the underlying characters.

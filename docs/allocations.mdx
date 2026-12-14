@@ -65,11 +65,11 @@ import tsccImage0 from "@site/static/img/tscc/TSCC_Partition.png";
 
 <p>When searching for available allocations, you can use:</p>
 
-<p><code>{"$ sacctmgr show assoc"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc"}</code></span></p>
 
 <p>For example:</p>
 
-<p>$ sacctmgr show assoc user$USER  format=account,user</p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc user$USER  format=account,user"}</code></span></p>
 
 <p>   Account       User</p>
 
@@ -79,7 +79,7 @@ import tsccImage0 from "@site/static/img/tscc/TSCC_Partition.png";
 
 <p><code>{"sacctmgr show assoc"}</code> can also show all user accounts in your allocation:</p>
 
-<p> <code>{"$ sacctmgr show assoc account=use300 format=account,user"}</code></p>
+<p> <span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc account=use300 format=account,user"}</code></span></p>
 
 <p>This can be useful for reviewing the members of a specific account and may help provide insights when troubleshooting an issue.</p>
 
@@ -101,7 +101,7 @@ SLURM (Simple Linux Utility for Resource Management) is deployed as the workload
 
 To get information about max wall time, allowed QOS, MaxCPUsPerNode, nodes that the partition uses, etc., you can simply run the following command, which will give you information about the partition you’re currently in:
 
-<p><code>{" $ scontrol show partition"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{" $ scontrol show partition"}</code></span></p>
 
 <p>This will show something like:</p>
 
@@ -111,7 +111,7 @@ To get information about max wall time, allowed QOS, MaxCPUsPerNode, nodes that 
 
 <p>If you want to obtain information about all the partitions in the system, you can alternatively use the following command:</p>
 
-<p><code>{"$ scontrol show partitions"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ scontrol show partitions"}</code></span></p>
 
 <p>Note the ‘s’ at the end of the command.</p>
 

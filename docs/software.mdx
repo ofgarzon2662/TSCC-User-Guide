@@ -11,7 +11,7 @@ slug: /software
 
 <p>The TSCC runs Rocky Linux 9. Over 50 additional software applications and libraries are installed on the system, and system administrators regularly work with researchers to extend this set as time/costs allow. To check for currently available versions please use the command:</p>
 
-<p><code>{"$ module avail"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module avail"}</code></span></p>
 
 ### Singularity
 
@@ -23,7 +23,7 @@ slug: /software
 
 <p><strong><em>Example:</em></strong></p>
 
-<p><code>{"tscc ~]$ singularity shell --bind /tscc/lustre  ....../pytorch/pytorch-cpu.simg ......"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"tscc ~]$ singularity shell --bind /tscc/lustre  ....../pytorch/pytorch-cpu.simg ......"}</code></span></p>
 
 ### Requesting Additional Software
 
@@ -43,13 +43,13 @@ slug: /software
 
 <p>TSCC uses Lmod, a Lua-based environment module system. Under TSCC, not all the available modules will be displayed when running the module available command without loading a compiler. The new module command `$ module spider` is used to see if a particular package exists and can be loaded on the system. For additional details, and to identify dependents modules, use the command:</p>
 
-<p><code>{"$ module spider <application_name>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module spider <application_name>"}</code></span></p>
 
 <p>The module paths are different for the CPU and GPU nodes. The paths can be enabled by loading the following modules:</p>
 
-<p><code>{"$ module load cpu    #for CPU nodes"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load cpu    #for CPU nodes"}</code></span></p>
 
-<p><code>{"$ module load gpu    #for GPU nodes"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load gpu    #for GPU nodes"}</code></span></p>
 
 <p>Users are requested to ensure that both sets are not loaded at the same time in their build/run environment (use the module list command to check in an interactive session).</p>
 
@@ -67,9 +67,9 @@ slug: /software
 
 ### Searching for a particular package
 
-<p>To search for a software package, use the command <code>{"module spider <package name>"}</code>. This command allows you to find all available versions of a package, unlike <code>{"module avail"}</code>, which only displays or searches modules within the currently loaded software stack.</p>
+<p>To search for a software package, use the command <span className="command-line" tabIndex={0}><code>{"module spider <package name>"}</code></span>. This command allows you to find all available versions of a package, unlike <code>{"module avail"}</code>, which only displays or searches modules within the currently loaded software stack.</p>
 
-<p>For example, running <code>{"module spider gcc"}</code> will show you the available versions of the GCC package, such as GCC 8.5.0, 9.2.0, 10.2.0, and 11.2.0. If you want detailed information about a specific version, including how to load the module, you can run the command <code>{"module spider gcc/11.2.0"}</code>. Additionally, note that names with a trailing "(E)" indicate extensions provided by other modules.</p>
+<p>For example, running <code>{"module spider gcc"}</code> will show you the available versions of the GCC package, such as GCC 8.5.0, 9.2.0, 10.2.0, and 11.2.0. If you want detailed information about a specific version, including how to load the module, you can run the command <span className="command-line" tabIndex={0}><code>{"module spider gcc/11.2.0"}</code></span>. Additionally, note that names with a trailing "(E)" indicate extensions provided by other modules.</p>
 
 ### Compiling Codes
 
@@ -83,7 +83,7 @@ slug: /software
 
 <p>The Intel compilers and the MVAPICH2 MPI compiler wrappers can be loaded by executing the following commands at the Linux prompt:</p>
 
-<p><code>{"$ module load intel mvapich2"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load intel mvapich2"}</code></span></p>
 
 <p>For servers with AMD processors - For AVX2 support, compile with the -march=-xHOST or -march= AVX512 option. Note that this flag alone does not enable aggressive optimization, so compilation with -O3 is also suggested.</p>
 
@@ -91,7 +91,7 @@ slug: /software
 
 <p>For example, to compile a C program statically linking 64-bit scalapack libraries on <em>TSCC</em>:</p>
 
-<p><code>{"tscc]$ mpicc -o pdpttr.exe pdpttr.c \\"}</code><br /><code>{"    -I$INTEL_MKLHOME/mkl/include \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_scalapack_lp64.a \\"}</code><br /><code>{"    -Wl,--start-group ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_intel_lp64.a \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_core.a \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_sequential.a \\"}</code><br /><code>{"    -Wl,--end-group ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_blacs_intelmpi_lp64.a \\"}</code><br /><code>{"    -lpthread -lm"}</code><br /> </p>
+<p><span className="command-line" tabIndex={0}><code>{"tscc]$ mpicc -o pdpttr.exe pdpttr.c \\"}</code><br /><code>{"    -I$INTEL_MKLHOME/mkl/include \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_scalapack_lp64.a \\"}</code><br /><code>{"    -Wl,--start-group ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_intel_lp64.a \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_core.a \\"}</code><br /><code>{"    ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_sequential.a \\"}</code><br /><code>{"    -Wl,--end-group ${INTEL_MKLHOME}/mkl/lib/intel64/libmkl_blacs_intelmpi_lp64.a \\"}</code><br /><code>{"    -lpthread -lm"}</code><br /> </span></p>
 
 <p>For more information on the Intel compilers: [ifort | icc | icpc] -help</p>
 
@@ -101,7 +101,7 @@ slug: /software
 
 <p>The PGI compilers are only available on the GPU nodes, and can be loaded by executing the following commands at the Linux prompt</p>
 
-<p><code>{"$ module load pgi"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load pgi"}</code></span></p>
 
 <p><code>{""}</code><code>{""}</code> Note that the openmpi build is integrated into the PGI install so the above module load provides both PGI and openmpi.</p>
 
@@ -115,7 +115,7 @@ slug: /software
 
 <p>The GNU compilers can be loaded by executing the following commands at the Linux prompt:</p>
 
-<p><code>{"$ module load gcc openmpi"}</code><br /> </p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load gcc openmpi"}</code></span><br /> </p>
 
 <p>For AVX support, compile with -march=core-avx2. Note that AVX support is only available in version 4.7 or later, so it is necessary to explicitly load the gnu/4.9.2 module until such time that it becomes the default.</p>
 

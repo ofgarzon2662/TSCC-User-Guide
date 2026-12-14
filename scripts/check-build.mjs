@@ -1,10 +1,13 @@
+import {createHash} from "node:crypto";
 import {access, readFile, readdir} from "node:fs/promises";
 import {join} from "node:path";
 import {load} from "cheerio";
 import {routes} from "./routes.mjs";
-import {guideSections} from "../src/guide-sections.mjs";
+import assert from "node:assert/strict";
+import baseline from "./fixtures/guide-baseline.json" with {type: "json"};
+import {guideDocuments, sectionOutline} from "../src/guide-sections.mjs";
 
-const canonicalRoutes = ["/", "/search/"];
+const canonicalRoutes = routes;
 
 const builtRoutes = new Set();
 async function findRoutes(directory, prefix = "/") {
@@ -31,7 +34,7 @@ if (!searchIndex.includes("open-ondemand") || !searchIndex.includes("submit-jobs
 }
 
 const sitemap = await readFile("build/sitemap.xml", "utf8");
-const project = (process.env.GITHUB_REPOSITORY ?? "ofgarzon2662/tscc-docs").split("/")[1];
+const project = "TSCC-User-Guide";
 for (const route of canonicalRoutes) {
   if (!sitemap.includes(`/${project}${route}</loc>`)) throw new Error(`Missing Pages URL for ${route}`);
 }
@@ -39,29 +42,37 @@ const pages = new Map(await Promise.all(canonicalRoutes.map(async route => [
   route, load(await readFile(join("build", route, "index.html"), "utf8")),
 ])));
 const sourceManifest = JSON.parse(await readFile("source-manifest.json", "utf8"));
-const guide = pages.get("/");
-const mainIds = guide("main [id]").toArray().map(el => el.attribs.id);
-if (new Set(mainIds).size !== mainIds.length) throw new Error("The continuous guide has duplicate IDs.");
-const redirects = JSON.parse(await readFile(".guide-build/redirects.json", "utf8"));
-for (const {id, path} of guideSections) {
-  const page = sourceManifest.pages[id];
-  const section = guide(`[data-guide-section="${id}"]`);
-  if (section.length !== 1 || section.find("table").length !== page.tables
-    || section.find("pre").length !== page.codeExamples || section.find("img").length !== page.images.length
-    || section.find("img").toArray().some(el => !el.attribs.alt?.trim())) {
-    throw new Error(`Migrated tables, examples or images do not match the manifest in ${id}`);
-  }
-  const stub = load(await readFile(join("build", path, "index.html"), "utf8"));
-  if (stub("meta[name=robots]").attr("content") !== "noindex"
-    || stub("main a[href]").attr("href") !== `/${project}/#${id}`
-    || Object.values(redirects[path].fragments).some(fragment => !mainIds.includes(fragment))) {
-    throw new Error(`Invalid compatibility link: ${path}`);
+const migratedIds = new Set();
+for (const document of guideDocuments) {
+  const $ = pages.get(document.path);
+  const ids = $("main [id]").map((_, el) => $(el).attr("id")).get();
+  assert.equal(ids.length, new Set(ids).size, `Duplicate ID on ${document.path}`);
+  ids.forEach(id => migratedIds.add(id));
+  assert.equal($("main h1").text(), document.title);
+  assert(!($('meta[name="robots"]').attr("content") ?? "").includes("noindex"), document.path);
+  for (const {id, path} of document.sections) {
+    const section = $(`[data-guide-section="${id}"]`);
+    assert.equal(section.length, 1, id);
+    const expected = baseline.rendered[id];
+    const text = selector => section.find(selector).map((_, el) => $(el).text().replaceAll(" (opens in new tab)", "")).get();
+    assert.deepEqual(text("pre"), expected.scripts, `Scripts changed in ${id}`);
+    assert.deepEqual(text("th,td"), expected.tables, `Table cells changed in ${id}`);
+    assert.deepEqual(section.find("img").map((_, el) => $(el).attr("alt")).get(), expected.images);
+    assert.equal(section.find("table").length, sourceManifest.pages[id].tables);
+    for (const fragment of Object.values(baseline.legacy[path].fragments)) assert(ids.includes(fragment), fragment);
+    const outline = [...sectionOutline(id, document.id === "index" ? 2 : 1).values()];
+    const prose = section.clone();
+    prose.find("h2,h3,h4,h5,h6").remove();
+    for (const heading of outline.filter(h => h.body)) prose.find(`[id="${heading.id}"]`).remove();
+    const normalized = prose.text().replaceAll(" (opens in new tab)", "").replace(/\s+/g, " ").trim();
+    assert.equal(createHash("sha256").update(normalized).digest("hex"), expected.proseSha256, `Reader text changed in ${id}`);
+    const headings = outline.filter(h => !h.body);
+    const actual = section.find("h2,h3,h4,h5,h6").map((_, el) => [[$(el).attr("id"), Number(el.name.slice(1))]]).get();
+    const top = document.id === "index" ? [[id, 2]] : [];
+    assert.deepEqual(actual, [...top, ...headings.map(h => [h.id, h.level])], `Outline mismatch in ${id}`);
   }
 }
-for (const target of Object.values(sourceManifest.guide_fragments)) {
-  const [, id] = target.split("#");
-  if (!mainIds.includes(id)) throw new Error(`Missing legacy guide fragment: ${target}`);
-}
+for (const id of baseline.rootIds) assert(migratedIds.has(id), `Missing published target: ${id}`);
 
 const base = `/${project}/`;
 const origin = "https://docs.invalid";
@@ -90,4 +101,4 @@ for (const [route, $] of pages) {
     }
   }
 }
-console.log(`Verified the continuous guide, ${guideSections.length} compatibility redirects, search, fragments and assets.`);
+console.log("Verified four canonical documents, search, original tables, scripts, images and migrated bookmarks.");

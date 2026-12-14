@@ -1,10 +1,10 @@
 # TSCC User Guide
 
-Docusaurus documentation for the Triton Shared Computing Cluster. The SDSC user guide, TSCC Condo, TSCC Hotel, and the NIST 800-171 environment appear on one continuous page with local search and optional dark mode. The [source manifest](source-manifest.json) records source URLs, original anchors, and asset hashes.
+Docusaurus documentation for the Triton Shared Computing Cluster. The SDSC user guide, TSCC Condo, TSCC Hotel, and the NIST 800-171 environment each have a standalone, continuously readable page with local search and optional dark mode. The [source manifest](source-manifest.json) records source URLs, original anchors, and asset hashes.
 
 ## Run and test locally
 
-Use the Node release pinned in `.nvmrc`. The build uses the GitHub Pages project path `/tscc-docs/`.
+Use the Node release pinned in `.nvmrc`. The build uses the GitHub Pages project path `/TSCC-User-Guide/`.
 
 ```sh
 npm ci --ignore-scripts
@@ -16,9 +16,9 @@ npm audit --audit-level=high
 npm audit --omit=dev --audit-level=high
 ```
 
-Use `npm start` for editing or `npm run serve` to serve a production build. Both can be opened at `http://localhost:3000/tscc-docs/` with their default port.
+Use `npm start` for editing or `npm run serve` to serve a production build. Both can be opened at `http://localhost:3000/TSCC-User-Guide/` with their default port.
 
-The start and build commands assemble the guide from the introduction and source sections in `docs/`. Edit those source files and restart the dev server to regenerate the page. Production builds also create bookmark redirects from the previous topic paths to the matching section or subsection.
+The start and build commands assemble the guide from the introduction and source sections in `docs/`. Edit those source files and restart the dev server to regenerate the page. The build validates the four canonical documents and migrated anchor destinations. The preproduction Pages prefix retires at the initial cutover.
 
 ## Migrate the SDSC source
 
@@ -30,6 +30,6 @@ The masthead pairs the [official SDSC wordmark](https://www.sdsc.edu/_files/imag
 
 ## GitHub Pages
 
-The [published guide](https://ofgarzon2662.github.io/tscc-docs/) uses GitHub Actions. Every pull request builds and tests the site. Only verified `main` builds upload a Pages artifact and deploy, and the `PAGES_RELEASE_READY` repository variable controls publishing. The `Verify docs` check is required on `main`. Owners can also run the workflow from the Actions tab.
+The [production address](https://ofgarzon2662.github.io/TSCC-User-Guide/) uses GitHub Actions. Every pull request builds and tests the site. Only verified `main` builds in the renamed `TSCC-User-Guide` repository upload a Pages artifact and deploy, and the `PAGES_RELEASE_READY` repository variable controls publishing. The `Verify docs` check is required on `main`. Owners can also run the workflow from the Actions tab.
 
 The separate maintenance workflow checks maintained external links and dependency advisories weekly. See [Security review](SECURITY-REVIEW.md) for the version baseline and publication checks.

@@ -1,0 +1,5176 @@
+{
+  "revision": "1ab4bae",
+  "sources": {
+    "index": [
+      {
+        "first": 1,
+        "last": 19,
+        "owner": "guide-title",
+        "sha256": "87c45fe4a3467f32bddb46a97723a594c75e7cfe756508fb033b31d94efdcd0c"
+      }
+    ],
+    "system": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "system",
+        "sha256": "8651fda03efa806ad92b9768cbd29711ca039de9eb1d1ad5f7b897c3e0b2b5d8"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "system",
+        "sha256": "21c46bf1a7791f8759055807a539ac93ed78ac60a26eb9736dceae7e70a4d478"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "system",
+        "sha256": "5ae2d85143b6dce63d445c74aedf8e0a3b38d56ff53ee9232e2a61b505c82577"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "system",
+        "sha256": "46912ced4637fdde87b27cfb092b41018d2a0fa89d5a9733463b415fb9cb7108"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-system-technical-summary",
+        "sha256": "976aac3920f0cba5d1c702f80b63c6c7f2b1e0734754bd85066c99bec80236da"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-system-technical-summary",
+        "sha256": "0486bf2eca0fd0bafebce0f9ffa5dbd01b9e3ed8582056838fe62185df00dfc6"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-system-technical-summary",
+        "sha256": "059717b8625976488f9ef1a509c14d1a1b8dc898aa5ec982e23d844fcdef6b24"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-system-system-information",
+        "sha256": "4dedad6410e232f7e99ff95eea0b84cb2e6d2ad9393b6e85144bbf990328bb58"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-system-hardware-specifications",
+        "sha256": "8f96f113bc30c4498d707a79647d2e3ea9fe5b26284bded7154f851e6be08985"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-system-hardware-specifications",
+        "sha256": "43d5b88976886ec9bda8f731eb60c2a459a036430ba0b7ca07b1384eb019a108"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-system-hardware-specifications",
+        "sha256": "d0c1414aaa77da4624da246b3dfb8334e1cd410966a0e2dd5448ec0afcc1e092"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-system-hardware-specifications",
+        "sha256": "425a45406bd03294ab3aee476d70da91f698ef4467e09dce86c92d678519ea2b"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-system-hardware-specifications",
+        "sha256": "a2b0bdf0bf62a8a787a1c21ed833fd3e3731f103afb58a42d69ba05676ec3303"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "c5c6d9501480e32e3159954273590fa2a16440c09870243dadaa732d0fb01aca"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "748253ae4b15805edc78dfac24225c02889018fcc9545b32c667e43585733db0"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "42614929c57b15506db08f238fcf3d56a78421e736b0066a1dcd66e6bd3b5432"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "881e05d11b7ca5483af69e173a2b899cf957b6b4d5c0c0b0d6d5452d7f7705ea"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "8d53d8fb1f2e784b0240511b8a6adf6206b07810c29be3923eb0717aca8cbbe5"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "d040238251df296f01b169842a7335c6b4098491c3a2a9ea8393675126e1774e"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "8d951300a4f85ad615a1fb82ea82c7aabf98dbe8d2a53325b5ff239840535d06"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-system-available-nodes-at-tscc",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "access": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "access",
+        "sha256": "98e86ac84992f6be2696534fa9089674e3e35d56f06e07794520d7b9164b4437"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "access",
+        "sha256": "21c46bf1a7791f8759055807a539ac93ed78ac60a26eb9736dceae7e70a4d478"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "access",
+        "sha256": "eba06ccbe7ac0f6c15fb236cc62e07c1b572cb63b878e4cbe6044ae69f515277"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "access",
+        "sha256": "feb141be8dbe1515a39b2f7330ba4e40024b9e82a1270004b99caaf3e3c02632"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "access",
+        "sha256": "0727950f14ed9e39e0a7c9b7bdb4f345e0766096f36ca19f896de10da990fc86"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "access",
+        "sha256": "57090eb4affbbfe6722d92b3410d2457567734d1abe8122a4b6f00cc07b10000"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-access-acceptable-use-policy",
+        "sha256": "89f065e93b5f15ab9c1c5869b0e12a9bd1cbe7a87893f85bbe08d508336fd8af"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-access-acceptable-use-policy",
+        "sha256": "1f0c5e7296fbd93d7f0a79c0f32c26be9de1ad370a19517eba43c6533d6c22bb"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "f241b7ee41b1bb380205e6bae020695fef59c29b6685cb4abcafc1dad27ce6c9"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "97c644ae38ed747fbb1f0508dac7d0c7fe4e1b74bd64e3c7c517d828e955e71e"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "8709ac1951cd658b793fd6b379e425beaf944527194ec337f40945b7b3aa5131"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "10f6e55fa608cc5f8c747582c462d3f3e111d6f9fbb44f9618dbc4ab34446c6b"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "a42201af28026cbc30abccae29e2f6f787aee5cdc031328631cf8ab5a829f70f"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-access-getting-a-trial-account",
+        "sha256": "f9666ac513a467530ddf4ebaac20c6b49f1cc461db7f514414b2ffca4385e930"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-access-getting-a-trial-account",
+        "sha256": "19d6f909267607a3328b3fe135581b1ceca0614eeaafbf5f1c840790454b5d02"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-access-getting-a-trial-account",
+        "sha256": "e7f547cb5bb3a187caa03a448c9b54d6d474768a09e995151ef9c69865209826"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-access-getting-a-trial-account",
+        "sha256": "10eb20a6e76968c4b1b76553aaa316ae5c30e1b8869f7779cca2bd765d5a780a"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-access-getting-a-trial-account",
+        "sha256": "e2058d41269c06be1ddd76e83004b8717997e6b583659a235731d2e0f32648d6"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-access-joining-the-condo-program",
+        "sha256": "b2ea54a9d09747ea43371cb9b946474e570dfb2b48cc95379d9237a5fb294de7"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-access-joining-the-condo-program",
+        "sha256": "b10047e4dd071fb9e8012aec5f255b7059eaef16ef7b8bd027981a8ebd186be1"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-access-joining-the-hotel-program",
+        "sha256": "ae9e1a215a666a2b88b1da1459ffe8b0f9a89b223f5c9b9c10adfc63ca955cba"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-access-joining-the-hotel-program",
+        "sha256": "d8e680552396754eacc76835d3ddcde4c0501a9098e185e6ab07fc78102e4cc7"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "6497c95fc68c1d2b0c5492443c2e3238c4ae8e0cf5cededffab6498426ee5927"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "c363ae137827fe8d84385d1c5f368580ea199004608c5835b9bf4639d7af47ee"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "7252d09d3073a70c3e56d41b34b02a83751579a127364397d12abc88f795abb5"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "ced9188fef9b770017ca3d2e55141da4b4af0180bc60ac112c61c7c69c91b51c"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "11e7e38d5242763454f57ff8a54d08dbc138926f3724868153387e4ccfe51b2b"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "4cd6ca664fc59889530c5a384b1c6929143baab2ef6ff39eb3edc39beb8931ac"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "033b8a66e76bd3f322d473359c94acee56e1ca32e8353d75b3d86569ff80abb4"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "23b216d414f7ec70694dd451f0bd88dc1dc154514b6251dfa836907ad5f3ad9f"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-access-logging-in-for-general-use",
+        "sha256": "27de3c8392d45e6aed89692db906c6a8f11263d8fb9fc1bbccc7e89bc98e5eef"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
+        "sha256": "4d7e848259caf248ebbe14c20271b46951b289cd07927effe88078b90e60cc4f"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
+        "sha256": "b11fab50b55e4dc01279751d2f4a2bec9b649642e608f7fcb04a79a514ae5fdd"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-access-set-up-multiplexing-for-tscc-host",
+        "sha256": "87dd9e538c49bffb39536b10a9c6360af92d4068618c465615551f0b83bdeda5"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-access-set-up-multiplexing-for-tscc-host",
+        "sha256": "8f578e3e77885f713da1b9ce868011e4f03115c4a3efb75482c8c67b637b41c3"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-access-set-up-multiplexing-for-tscc-host",
+        "sha256": "f7bee1eec5012df32c2ded04c2021282622667b0829ff3f7b73b7c8c36b3da35"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "fe8ce46b0604da6e5d6e6c619d9d1bc07414350af35e607707f0f2bbe0d88e20"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "6af2de23523a128e423cbb88db55ac50a761e112f32447bb4ad2531a3eff5bca"
+      },
+      {
+        "first": 82,
+        "last": 82,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "5dc49bd281911a4fe4989d898079abfbf18fa31cd98f2f49fb3261af9ffcc51e"
+      },
+      {
+        "first": 84,
+        "last": 84,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "19429a750d94d8993e6badbeed025e7ccb641e465793d82c1861740f1aaa5a9c"
+      },
+      {
+        "first": 86,
+        "last": 86,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "62fb433ba50c53008e72f95013083011b689308a11f1b0063cb156c8cb79e18c"
+      },
+      {
+        "first": 88,
+        "last": 88,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "c193d145baef45c6389619483cb184e2c8072d9567beace7e30037ea27c3b439"
+      },
+      {
+        "first": 90,
+        "last": 90,
+        "owner": "guide-access-linux-or-mac",
+        "sha256": "4c23aa8fdb8d5f8ad119ff98924a5002f3c90c41922eecb932831c7bd1b3394a"
+      },
+      {
+        "first": 92,
+        "last": 92,
+        "owner": "guide-access-windows",
+        "sha256": "c8f95c767ad17abd17b1a434b2e80a55accf73552c134eb99931f060ef62e265"
+      },
+      {
+        "first": 94,
+        "last": 94,
+        "owner": "guide-access-windows",
+        "sha256": "f2d6ce1d4a93632b3f51c7b901373d835c3a8263bc9bdb5ebcba701971fab8db"
+      },
+      {
+        "first": 96,
+        "last": 96,
+        "owner": "guide-access-windows",
+        "sha256": "45ece7f1d773fb84aa23a17afeea69937ce251d9da2b5cdd0531681fceaa37de"
+      },
+      {
+        "first": 98,
+        "last": 98,
+        "owner": "guide-access-windows",
+        "sha256": "7140612e63f314f372b2ec887fafbe91b7955ae3c9964793afb4794ad2744e1b"
+      },
+      {
+        "first": 100,
+        "last": 100,
+        "owner": "guide-access-windows",
+        "sha256": "2baba77f59d6bd78d98b0b567749782458568c8d44c1e62894377d73e1115840"
+      },
+      {
+        "first": 102,
+        "last": 102,
+        "owner": "guide-access-windows",
+        "sha256": "0b3c2865064333118860562d3cc5798f148b47be24f62775ace197eb3b8cf985"
+      },
+      {
+        "first": 104,
+        "last": 104,
+        "owner": "guide-access-windows",
+        "sha256": "54d1a36616b270a82b53a24dd2cca5150e99f01927ab64e0044848803e6f4b2d"
+      },
+      {
+        "first": 106,
+        "last": 106,
+        "owner": "guide-access-windows",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "storage": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "storage",
+        "sha256": "866fa4919b3e372df78ebdef38cf6e39ed139bcc8e47da752dca1f46dd340a01"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "storage",
+        "sha256": "23a88edcc0a77e183649b750ad098d47d66446c65ef8f0cb327016450278665a"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-storage-tscc-file-system",
+        "sha256": "94a5c447822792d290fa9cb1b513a225811aaa7b8f2d11440231775169e2c0ce"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-storage-home-file-system-overview",
+        "sha256": "f6160abfe022879c4787058379bb552b30ac6ef86148d59a7ddb631304b3fca2"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-storage-home-file-system-overview",
+        "sha256": "e94be265b95ab1d973809c5fc965f0a634bafcb16f5eb18575e44ff2b88b553a"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-storage-location-and-environment-variable",
+        "sha256": "1f842e184d13cc716de31ae561cfc54c32a832a54888862722e5fbf8acb3b8e4"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-storage-location-and-environment-variable",
+        "sha256": "18c2e9938faf10d5f83197ac4d2c4ff5c08071a7e0ab1c1704e2b542fb52dc2e"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-storage-storage-limitations-and-quota",
+        "sha256": "6ef92028cf2513f724bc1e0c9a9b16aa448ad9e9b9c0c18c8ccabddd57cbb5ef"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-storage-storage-limitations-and-quota",
+        "sha256": "ffd5d58f6b35302e58170a8ed82b2849c2f9b6d87bf3cbdf45e0cdf8a26a9b10"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-storage-what-to-store-in-the-home-directory",
+        "sha256": "14ae32d4b8f37d0146a03a94c66c72f77bad3045f8b4f225ee5e24e7abd69693"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-storage-what-to-store-in-the-home-directory",
+        "sha256": "349aefd2229174afe4f8174e5a8c5c398c2c30ddbafa2947332b0b380f90ae07"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-storage-what-not-to-do",
+        "sha256": "51aa3df858cdf739496434a111eb1d675cafe9747fc06d76561358315d04cad1"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-storage-what-not-to-do",
+        "sha256": "2f12eb740a8543838854b215bd5f10de9fc211ed97d7014b57085553cee54fe0"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-storage-parallel-lustre-file-system",
+        "sha256": "afe5dcafcb0c2f77e7af2d33d94d14df2aeb7b61f068b700993cd613cfba6781"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-storage-parallel-lustre-file-system",
+        "sha256": "8e403ad5c6ba2cd77a73c961f10b73aabb80e73e3ed9e34b2c6e843855f6746b"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-storage-parallel-lustre-file-system",
+        "sha256": "001699a9bad673859d5daebba5bcab992362246bcb134ad8e6aa6049adc1ff4a"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-storage-parallel-lustre-file-system",
+        "sha256": "c16230ceb421a1ae04365369ae007b9b5218fd6a44d1dbc6db4e579567b626df"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-storage-parallel-lustre-file-system",
+        "sha256": "4b8dac4e3747be905036bf9facc59f605a731fcce14331a3ef75144787113e57"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-storage-project-storage-and-local-scratch",
+        "sha256": "cc43f0b7e0753b79034d2438c623e5e04f15f4ec06c5ff9a4c07c42cdb163ec0"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-storage-project-storage-and-local-scratch",
+        "sha256": "1409a9081e2e6a9a572c499d3041229aafece051c119c76720a50130ae0e101b"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-storage-project-storage-and-local-scratch",
+        "sha256": "f17020c8ea2d3893cf31fd322d28a01de7262b2ce4430886aa8a16033f66b28b"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "f5a354c50d6b0b2e66541dda4a2e9dfa4a31f4ed7f51cb19b1bd11fc9cddf856"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "cee68a91223b82c352f20981e362494ce98627585bf123305662cc3bbe4e8988"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "6beef3bdf3726ba8b54c07e36c5061fce0998c059fb2aa79f312d68c4b07a3bf"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "fae50d5e8543abed4481f18a4b4cb01cb9d228dfe8583c440fb37f66f0ae9c5a"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "3a36fe4ef0490db525ac31d867d3a5fe93b623fff3b20d0d5e77cb707728c87a"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "2351ae2b8a8f8fec51280864001eb4809ca7aa89e9e2e980d7fbfde1488a42e4"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "sha256": "131584842f79baecf9e16553301672e7fc8f53cd48eed94b9e153ba338ca1d0f"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-storage-data-transfer-fromto-external-sources",
+        "sha256": "f30bb98b6eab46cbd59d724af76f35538312671ad6cd52c1ce8c4e4a06cea193"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-storage-data-transfer-fromto-external-sources",
+        "sha256": "d126cca188368e680223735cbc518c8773d4e063d67257a30e298e9506f41696"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-storage-data-transfer-fromto-external-sources",
+        "sha256": "3e76aad00f7db70c2ac756b1093f7c9e200783bd6b810b3a21f8cc776c7e28c7"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-storage-data-transfer-fromto-external-sources",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "software": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "software",
+        "sha256": "fcd49e20d359429313c2aa36ea1b4a1543ae8433c27565754254c5c04cf4a2ae"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "software",
+        "sha256": "096a9ad18d650dc8b009ff6b5aae827d1679ef95bec96a737529dad40cdde76d"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-software-tscc-software",
+        "sha256": "c022e34c87cb819ff56e1b7974c6aeb4a66cb515933990c94344a4a8f584da5f"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-software-installed-and-supported-software",
+        "sha256": "d4cdc7d1a8eb34d41e430d27261498eecd67326c414b0736d6550070208d6f5c"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-software-installed-and-supported-software",
+        "sha256": "f5e362ba0b0f4eff05c69192ddf2a7e5cf924c1897ce3ebe5f3fdf040cde280d"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-software-installed-and-supported-software",
+        "sha256": "dfc6130760b106672a87ab758aa46cfcd6febf69f79d852df10ecff551031266"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-software-singularity",
+        "sha256": "77c836bc3bbe64d328ab0c92729b61c11a67f9de353e22c25108475778331871"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-software-singularity",
+        "sha256": "811b1bf157e35600e0e513dda3e10093ebd93b31063cf1626badef20b8ca5809"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-software-singularity",
+        "sha256": "acc1ce1dfaa5f94fcd51c99f500291d5c83de60302986fcfbc715be9bcd098bb"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-software-singularity",
+        "sha256": "6fed3ca4bc4fc4fc36b98fb6470918799dee5881339b478d536c735a350148bb"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-software-singularity",
+        "sha256": "2b26aded250d386a23305acb4ac84327c4751a347cf639b6729279b5bfdcf173"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-software-singularity",
+        "sha256": "c286b8daa585920bd10f5f57307f007c709c5f4a62d5127c780e9759ab4d8815"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-software-requesting-additional-software",
+        "sha256": "bbde27145d689f7b4232cc00d9d82397abb15d75983c2819fa488c3808add3f7"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-software-requesting-additional-software",
+        "sha256": "97607d8f0bf47d0410affd8f6cd9b96febf0aa2ee567b8fe78c63bc3a72d9b56"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-software-environment-modules",
+        "sha256": "a6db54046578a2b4fc12918ec6bb59cdd15903aa6731e418d0bea2697a4f1ae2"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-software-environment-modules",
+        "sha256": "5aa6bd10724f13674cf6fc44145c350f64a895c1daca55de75693a7a84809f9c"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-software-default-modules",
+        "sha256": "ac0d0249d477a20fec5a2a26a8275955df543c3730ea442a3be4f9c2ee951c1e"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-software-upgraded-software-stack",
+        "sha256": "47bc546f2d799cb81f2fdea51de65fdb384dcc8570de7f2724c76bf435c26a94"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-software-upgraded-software-stack",
+        "sha256": "6806067020d4aa3176cdbd0255d14553b4e8e9ee2d82e05ac627bbbf7e6cdb0d"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "cbf9bd88a15c08bd6243a42356a1d3fe6b46f52f85b8f78a71403148aab4d2d5"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "0e91b33d01d44e7a620faf5af2fb527836d3242c56ae64e5558ff038963a3ff0"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "03a37b26be6c9d3346a8ed01ecefaa1bb89ef2b48b671f7a50ada5b620e657c7"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "117e70b30907b8900dfd6cc4f535f772324b0fd8b18cc1ba3e17ba07a03c6c64"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "e3a9891184cc27008136940cfb8ab89647a0d3fdfe70c6b8235bf87bd6cfe5f5"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "d44a4441b6f5da8c9ec34bf53090fa2cb74f47512aa8e00966bdf202482e2a7f"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-software-upgraded-environment-modules",
+        "sha256": "87d5a9aaebe0083f83dac2858dc255941b11711c8230f081e035d83500ad5971"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-software-useful-modules-commands",
+        "sha256": "2d9fbb9fec3438317049406336c29ce5220fddcf88241a2d70ea6fd4ca959d5f"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-software-useful-modules-commands",
+        "sha256": "67d3ab543f936855c12909c8bb3b94445cdb83855f1e3b36f7733ca49e937912"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-software-useful-modules-commands",
+        "sha256": "904932a94942266536a7221f840d2dbf3aefbb898d2c123973e93b2dd66dd910"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-software-useful-modules-commands",
+        "sha256": "d245d6dd1523af154bb488d2bf95299dde09c7527ea82bfef3f9305c53d1ebe2"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-software-loading-and-unloading-modules",
+        "sha256": "4091cb0db1cb4f5ef4fa7ef351af7f9136092001b8b28cd01ce55639840b01cf"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-software-loading-and-unloading-modules",
+        "sha256": "52f5bfab37de0811eef1abd5f01d6f6c42ec2a7a2c9b38c59e83ab2a05bee99a"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-software-searching-for-a-particular-package",
+        "sha256": "352b658444cd56c2abd6c5c5068d61d5bf25d206090136c52a475965df8e21f0"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-software-searching-for-a-particular-package",
+        "sha256": "c21d14138f43c6e32cfd99f413978ae371fbf2ba261f55927d323333ba185e1e"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-software-searching-for-a-particular-package",
+        "sha256": "698bb05f50090013ac9c57eeccde8915f4b1e1e2ae492b51eadb8720ab047ecd"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-software-compiling-codes",
+        "sha256": "c9f76a367570cf50ef4cf29bdf4ddaeeb1ca570955b74bb0d1b566f918fd7757"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-software-compiling-codes",
+        "sha256": "36c7ce48729853fc706e9acc52d5140004903296ff6e89c089fd8ebf42756d50"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-software-compiling-codes",
+        "sha256": "1cc8a605fc87116fa1fdea631e86978d24a5b69ddf3250f29d179c3679faae36"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-software-compiling-codes",
+        "sha256": "39eaac2d3f5c669e1f5f2e149c8422489146b96682034a3e6ab88b13189da80c"
+      },
+      {
+        "first": 82,
+        "last": 82,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "0d260ddd6eda1fd2f200009c6aa2c36801c043897ab99e06ab791c5c82f00eef"
+      },
+      {
+        "first": 84,
+        "last": 84,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "bf5e61056a199d6c4d6dfcae4803f8db5d6fa89c85f512b680849194cf6291e0"
+      },
+      {
+        "first": 86,
+        "last": 86,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "ee94addc8f913e1cfe24b77de82049d724fa8f817f61b3277b18337511cf3d52"
+      },
+      {
+        "first": 88,
+        "last": 88,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "adc3c50bedf12fe0a8dfa64d4b858f28ca483f0cb70116fc4a9e55623395f414"
+      },
+      {
+        "first": 90,
+        "last": 90,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "960a72fccd5dfef20c7001acaad1a8982924574da3009ef840d40d6d7fe94d1e"
+      },
+      {
+        "first": 92,
+        "last": 92,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "3287def54cdf477a8b3271fa844fd4367cf229fbc2a8d262fc99551fb99976a7"
+      },
+      {
+        "first": 94,
+        "last": 94,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "68ec15850440af30511e84cfcb70e75cc0e0b0fa3b86158d01bf8f894483bbba"
+      },
+      {
+        "first": 96,
+        "last": 96,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "391c583ccb59fdb19ce17de72e573ab5139e4557cdf03a4016e7c79adf5f1602"
+      },
+      {
+        "first": 98,
+        "last": 98,
+        "owner": "guide-software-using-the-intel-compilers",
+        "sha256": "34abfecf51d0c90c5f08bed749c23f662e30150a872255ff93868e96025ce696"
+      },
+      {
+        "first": 100,
+        "last": 100,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "6f13c2999844907cd2c02c3fe84cbe0157b31275f02711d3c3880a5c7a9c54b1"
+      },
+      {
+        "first": 102,
+        "last": 102,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "c85fb53889afdbd0d2061f690af2c275d1e53ae304b036bf476a4abf95292cf8"
+      },
+      {
+        "first": 104,
+        "last": 104,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "e4fc921879b4b98221bc8c84029738849864b33fb6bda50d45e49ca3893295cf"
+      },
+      {
+        "first": 106,
+        "last": 106,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "8673999cf5f575209a0ab5b21ee67c6a40a1d19054467663c35d600dacc02ea5"
+      },
+      {
+        "first": 108,
+        "last": 108,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "3c97b1e824b40457d879da8dee0c2f0b73d7c5adc5b79a0ee1e2812559eeece8"
+      },
+      {
+        "first": 110,
+        "last": 110,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "8f74f206587cae43c7385a807895669470e8bc2fb85e4d1641b1c596a410c8ab"
+      },
+      {
+        "first": 112,
+        "last": 112,
+        "owner": "guide-software-using-the-pgi-compilers",
+        "sha256": "4cc8153cf20abcd923aa32073d9da8d8d4c5b352bb11dc80c7bbb57803677733"
+      },
+      {
+        "first": 114,
+        "last": 114,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "0d7e98748219a7a62d79eb8f07b13b0ba09476698b2e6562a9a6e15ca930203e"
+      },
+      {
+        "first": 116,
+        "last": 116,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "81aeef11aae6d34c4df6719cd8f2d1aa4a9d30e707f316b30b741b7f13173e5b"
+      },
+      {
+        "first": 118,
+        "last": 118,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "f31f86bca8cfe7ef6510ae47d8b5c27636bdeb4d9a8e11b2b457a6a5dd79c297"
+      },
+      {
+        "first": 120,
+        "last": 120,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "a7c987d553f6f2c5dd043661456da9f6e7cb411061bcd2a4b23e50b8a1fa4359"
+      },
+      {
+        "first": 122,
+        "last": 122,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "f20f871f303da6d94cf08b93a844479c1c6d7397494cdf3c9841ebc7f3ae0468"
+      },
+      {
+        "first": 124,
+        "last": 124,
+        "owner": "guide-software-using-the-gnu-compiler",
+        "sha256": "ce456b7917d56b0a74de60fbfe7ada458bd6413ea83c39f68d12472549f051b0"
+      },
+      {
+        "first": 126,
+        "last": 126,
+        "owner": "guide-software-notes-and-hints",
+        "sha256": "513607cde48ceed817dd600b9175e1ee3b184b8614c6ea3542cd63661c4fa35b"
+      },
+      {
+        "first": 128,
+        "last": 128,
+        "owner": "guide-software-notes-and-hints",
+        "sha256": "7fa65ef04dcabfb9ba95e079aa3c563587448d0e7902a287721a179d9147ff76"
+      },
+      {
+        "first": 130,
+        "last": 130,
+        "owner": "guide-software-notes-and-hints",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "allocations": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "allocations",
+        "sha256": "26461b95c57388aceaff96722cc0e98121b4ba4da1d55dfb24e255d4c1aa0fb3"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "allocations",
+        "sha256": "d8ec7b5dc758d77012a6d50b8cee5dcd980f2c4936599835c3341406bb875aa6"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "allocations",
+        "sha256": "cf239029faab1bc66a5f85cb2c00abce618eac51d205141dcf5db2aa9c559456"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-allocations-running-jobs",
+        "sha256": "6e065888125333633e8c53d3f3c74824c169fb9ca52ba131a76e65df095acf33"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-allocations-running-jobs",
+        "sha256": "498d50ede83f196c7570afeb75d4dd4274129a392c22918bbca150483233a27b"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-allocations-running-jobs",
+        "sha256": "15fc96659e4471cebf1d1d80d16fcbb9f97784a26d55d16cb23f888da0068e50"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-allocations-allocations",
+        "sha256": "9aa74999223a8c4eb8a4affe35ea099c3281363fe2efb361560f61916f7eb201"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-allocations-allocations",
+        "sha256": "96833dd3077581e874f1c360a8d352a0fb66a8d56e15f1c42bf83c377d374d5b"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-allocations-allocations",
+        "sha256": "22070643099928a238dbfd4a3e0df056899bc262d58364ea605f1e9797519a4e"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-allocations-hotel-allocation",
+        "sha256": "d6353d980c9032461d3fbc5f55d8a934b01f04d77db75ce66b33a30534bbdfe8"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-allocations-hotel-allocation",
+        "sha256": "784acd47183defa11367cd535ea86b131303efa0d62953409619c31c32729312"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-allocations-hotel-allocation",
+        "sha256": "9b1b32ea5ac19fc50211559300939766436f4b142db6da2f6d10fa1d722a9eed"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-allocations-hotel-allocation",
+        "sha256": "51b6aaadd11b6b0f9f2595dafcbe82c813567ac8f48b7dcb5fb270855cadad10"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "4ffd02883af38a831e70543f572a5c6a75405c5af042b6c76096a784d988d36a"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "49701a41e9373d1cf9d8a9ac194b503b9a2153ed38f85280ccf9dfc7ec10de54"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "9f7e40a0b3c272e65183bba77c7db67d379832837303ab0cccd399504674e44d"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "7801b947d54741ec1eba1b46f3866351768a047ac407f9bb06951cbc14307d07"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "b74690bf750a9aee2712efaadda26867cc86d60043beff44f5b6be7dbbec383b"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "56d6c4b5873e106bb452987462043fdb646de568e1a7c7586656bff2eff4ccfb"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "f2b283eee45100fcee987f310ad3a2c0d443be7b4031ad4c1bf1b231ad488a17"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "87793115fff33e1e4ffcb24d6a8e2e4b8adc0b50d3ef4cca2da32c4be2fadae1"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "528655ca128f69183f0055dcb5657c447ee31496c92076632807f610125955f2"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "e6bb159d4a83b29f67f0b14b1737679e1829153ec5cb0cab85562482a9cc35e7"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "1c864c20a4517fa8a03971a40691725e0628af245b4d7ed1950fdc91753e95ec"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "fac9dd5e9672344fd2dabadeb86aeb76f9f1a5b7efc60b2dcf136315b7485dd2"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "6c774470a6f7a923fb489070bfb857881e6fcd3983216cd0997abf41a70ceb1a"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "2357d6e64c839ff86d847f7f0b3497e2f55dfaad67fa743d5c646eed9c4f8307"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "5792d789d77e0658b65eb677e0f933594c35bf406d78c84b6fd79360817fd0cf"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "2a1b01924b75490cd5cefe50130c2ceba35a30f6095d6b5726e790a655a7c36b"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-allocations-condo-allocation",
+        "sha256": "e0dbfeadb44ae3a86dbe49eae340d221aa196a21ee43b990dc1d355a4c97548d"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "b8e961223a9329530287ad6e3f075b6bf866a0d78d82ba5aeb9689af26c90fde"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "9c44e8a7fdf2fd2e2f66435f239dfe76965be18fd88eb5aa8ff24c20076bddb5"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "bf5d6d5627ebce76427b3d03010c1fb9b3fbe9cbf825f3671ace315b250eed9c"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "965cb797d7286f89a60d6a5219bfbada084c1aebd400e969d006fdfabd267d2a"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "476e58f5efeb92092297fcc3d9c2654f84789997a0269f125ab3b5e82912b70e"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "5ebed51ce1a87b0b74edc7f208579bfe33c6baad506cf38cf688f640b96282c5"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "5714ad3f18a267ec8227e8f4bc0600b9c8d081e9e439ddca673b6617583b46be"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "06a31b32151d9c6c630018666415a56ee7aea56c1dca77da43c035b966432a10"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "2ea6477762598c64ff1fa6525ca2cfcb5358b852ac6db60b176533b45f07f769"
+      },
+      {
+        "first": 82,
+        "last": 82,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "9564ab42e60c3870f2fe678c4070c60551fcfdb611773882ca7c19265b177a44"
+      },
+      {
+        "first": 84,
+        "last": 84,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "78ef021f454358cbb27c1c565c130e1cb244cb0b36af4890ee30f22b54b402b4"
+      },
+      {
+        "first": 86,
+        "last": 86,
+        "owner": "guide-allocations-checking-available-allocations",
+        "sha256": "be0864f29c457a76b2cfc7d5776ae2efdfd0d4dfa981574e34d8b7094974f710"
+      },
+      {
+        "first": 88,
+        "last": 88,
+        "owner": "guide-allocations-partitions",
+        "sha256": "6153d80ad958fb25f98e7a8723b32da6b56bb387230039fb005ecca9d8ca55d3"
+      },
+      {
+        "first": 90,
+        "last": 90,
+        "owner": "guide-allocations-partitions",
+        "sha256": "2ef197ed44ce35de194bc3442dea2bda32219ec8654f0aae87e85e4def5dff88"
+      },
+      {
+        "first": 92,
+        "last": 92,
+        "owner": "guide-allocations-partitions",
+        "sha256": "78bdf84072b5f4537faf947a20d1b349094ea94e17753b5ed224b09a30582017"
+      },
+      {
+        "first": 94,
+        "last": 94,
+        "owner": "guide-allocations-partitions",
+        "sha256": "069bd8288045362b9e669844d4f156fe25cf9bcaed2c8254c0e1ce657af85b8c"
+      },
+      {
+        "first": 96,
+        "last": 96,
+        "owner": "guide-allocations-partitions",
+        "sha256": "1d3f73f1ca8fb23c1add2687427473831c8dca3acb0745387ec4b96648245369"
+      },
+      {
+        "first": 98,
+        "last": 98,
+        "owner": "guide-allocations-partitions",
+        "sha256": "fdfc26972102e0c2b7f546d64c6cad05b28f5d126d3a71522496d28734421be7"
+      },
+      {
+        "first": 100,
+        "last": 100,
+        "owner": "guide-allocations-partitions",
+        "sha256": "cd7a53bb34636579fa80e2d3b94036a0020fd0d6f60759feca98c93ef54ea7a2"
+      },
+      {
+        "first": 102,
+        "last": 102,
+        "owner": "guide-allocations-partitions",
+        "sha256": "7d04c0f948a0327f3e5aba23f119bb6cc1894ba2db33a1ebe22c1c08258e344c"
+      },
+      {
+        "first": 104,
+        "last": 104,
+        "owner": "guide-allocations-partitions",
+        "sha256": "2c8f1b079db39a751b8bc550093fe966496029b33946ed0d514cdb3ae6275d34"
+      },
+      {
+        "first": 106,
+        "last": 106,
+        "owner": "guide-allocations-partitions",
+        "sha256": "c0305c230635c744886f0304c9f7732d5acb54a8eee4f9bec7f3953b7974e4bb"
+      },
+      {
+        "first": 108,
+        "last": 108,
+        "owner": "guide-allocations-partitions",
+        "sha256": "0ce07d3366d8598258823ada1d3eb15ca61295bbd16b255a2fa9498ed9a48400"
+      },
+      {
+        "first": 110,
+        "last": 110,
+        "owner": "guide-allocations-partitions",
+        "sha256": "9e847d029e1f313ddd2d64d75be057bea53e033df24612ada32226b2b6eb2f96"
+      },
+      {
+        "first": 112,
+        "last": 112,
+        "owner": "guide-allocations-partitions",
+        "sha256": "0c3e6ee92de8fc06c1d22b8092048fcfc763a53030ca57dac1d11ca1f5b9d863"
+      },
+      {
+        "first": 114,
+        "last": 114,
+        "owner": "guide-allocations-partitions",
+        "sha256": "b2d8714cb5fea449c1e16f257eb560cf1f97dd69213feb45e8a46e53a2d09de5"
+      },
+      {
+        "first": 116,
+        "last": 116,
+        "owner": "guide-allocations-partitions",
+        "sha256": "cd4c1bd3af9ea5e064ba4eb18a830e4680c71aa3f71f9222f607d2becc4c6d8e"
+      },
+      {
+        "first": 118,
+        "last": 118,
+        "owner": "guide-allocations-partitions",
+        "sha256": "e47f161291d8dbc0b89cfd2d7bb883d2fc28448378b4ab8a6b183ecbb53a3b3c"
+      },
+      {
+        "first": 120,
+        "last": 120,
+        "owner": "guide-allocations-partitions",
+        "sha256": "445ee18236f3bd958c5d5350879949feeaac6124568dcff5565875e438f26c26"
+      },
+      {
+        "first": 122,
+        "last": 122,
+        "owner": "guide-allocations-quality-of-service-qos",
+        "sha256": "9a9906da007307eaa678730b71e2c1b5b37eb82bcb89c457b11dc401a948ea14"
+      },
+      {
+        "first": 124,
+        "last": 124,
+        "owner": "guide-allocations-quality-of-service-qos",
+        "sha256": "0e553099d41983537d76ac07ea96c25cef38f7551eb51ee542b749f85fc3d043"
+      },
+      {
+        "first": 126,
+        "last": 126,
+        "owner": "guide-allocations-quality-of-service-qos",
+        "sha256": "76132fbbb2e1236768850fcfe3fd9ced76223726f5e8a7b2e2fc47e49944816c"
+      },
+      {
+        "first": 128,
+        "last": 128,
+        "owner": "guide-allocations-quality-of-service-qos",
+        "sha256": "8763f41329f76a952fd1fbf72108deebcf07d7c46cb2275ab930165c6f54f5bc"
+      },
+      {
+        "first": 130,
+        "last": 130,
+        "owner": "guide-allocations-quality-of-service-qos",
+        "sha256": "c5324df8d8c809f7bee52ee5cf24bbee909e7aea2debc71236bb8e91c13da4fa"
+      },
+      {
+        "first": 132,
+        "last": 132,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "04b1b2306e9b18cda3f1a64fd3dfc0310d7d8f4aa3b52a8bab76674132b3cfad"
+      },
+      {
+        "first": 134,
+        "last": 134,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "b2cc8984e7cc9ef9d6acc268af6592f35b592b3fe8308439b1211a1d77f48f2f"
+      },
+      {
+        "first": 136,
+        "last": 136,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "09850fa1beb8c17855c9bebaf5e684fc499937508b26451110ac7f9132296e31"
+      },
+      {
+        "first": 138,
+        "last": 138,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "203190d9d52fdb3008445f86fcacac1a4584cbb4d2a4578033af0b97c99c6517"
+      },
+      {
+        "first": 140,
+        "last": 140,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "6ce6968a43d06875c28a6ce521dbb2448ef1e3e3cac0fe01db6ff23dd99bebb2"
+      },
+      {
+        "first": 142,
+        "last": 142,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "9ac0d3bd7b9dc3b4eb2ce90bcc29301837abdfc3eeaa2c48ea1bce2610121d17"
+      },
+      {
+        "first": 144,
+        "last": 144,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "7ba2d68004fde746576afef89c20bccb5ed7fe3734e3cbb2e763fa4d1908ecad"
+      },
+      {
+        "first": 146,
+        "last": 146,
+        "owner": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "sha256": "6b833bc3bdeac5dc6bd5cdb7c85791b1b16195928ab79ff9ad8e7c28922b2255"
+      },
+      {
+        "first": 148,
+        "last": 148,
+        "owner": "guide-allocations-cpu-nodes",
+        "sha256": "ce8c76f50cac2933bca8417e7f5096c99a3060f6780482ebbbc7bbed52ae8f1a"
+      },
+      {
+        "first": 150,
+        "last": 150,
+        "owner": "guide-allocations-cpu-nodes",
+        "sha256": "364550f9c447f862e6cbc9d4fcc21f57d343243317e330574eb3a5911aae57f4"
+      },
+      {
+        "first": 152,
+        "last": 152,
+        "owner": "guide-allocations-cpu-nodes",
+        "sha256": "16ae818f88eb2231c0f72d9ad58c75f449adc74ab09371e7dae06444ad1850e7"
+      },
+      {
+        "first": 154,
+        "last": 154,
+        "owner": "guide-allocations-gpu-nodes",
+        "sha256": "2222f14c1b57690f61d89937141437dc30cc350f069182cac7dd4ebb7f7a8802"
+      },
+      {
+        "first": 156,
+        "last": 156,
+        "owner": "guide-allocations-gpu-nodes",
+        "sha256": "c862978b8cca0b253a37181cf2204e7a68a8caf4a353fc7dac85a7ebbb7cb197"
+      },
+      {
+        "first": 158,
+        "last": 158,
+        "owner": "guide-allocations-gpu-nodes",
+        "sha256": "03ace08407f7c92db4785b0cecbe7a103d0da7dd1173985d9a68ff1f4eba7b4c"
+      },
+      {
+        "first": 160,
+        "last": 160,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "963132198ca95901e89ce096524c14595ca9b08b09e2e35c9757c5536c8054a4"
+      },
+      {
+        "first": 162,
+        "last": 162,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "c98b142f495d387b46246764e22dd3e4cca91d65443cdab6b8e0dad498ed5c60"
+      },
+      {
+        "first": 164,
+        "last": 164,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "5c64859cc59daf7843d90ecce6465692348e46c1c01431a3642023949ccb31ab"
+      },
+      {
+        "first": 166,
+        "last": 166,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "e671e359644cbb14410a0cc0c0d0321f0b7e83d13de6cc37ca49a0be7059213a"
+      },
+      {
+        "first": 168,
+        "last": 168,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "1dc129b5ba411f2ee85e61477ab2bac3dcbe2290e2ec83f971cbbfa65ec85099"
+      },
+      {
+        "first": 170,
+        "last": 170,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "226c0bb4f1ecc4028174440ff61ef494e44996a1492a0d9e7abab559bb699145"
+      },
+      {
+        "first": 172,
+        "last": 172,
+        "owner": "guide-allocations-job-charging-in-condo",
+        "sha256": "0eb07c130973d3e259f5b47391470c0ab6f04205a551948fbdfef9addba389ff"
+      },
+      {
+        "first": 174,
+        "last": 174,
+        "owner": "guide-allocations-calculation",
+        "sha256": "aa1c805394c0419103ffc652f40fa740fb4f12a1e7d41667c8d05c005d8f0262"
+      },
+      {
+        "first": 176,
+        "last": 176,
+        "owner": "guide-allocations-calculation",
+        "sha256": "c34a101ccdd7fab44b12b93e64e25feb5dad45d42c696a8f11f9ea153cc6ecf1"
+      },
+      {
+        "first": 178,
+        "last": 178,
+        "owner": "guide-allocations-calculation",
+        "sha256": "7369488bfde4da49ec573e1f8bd54a8889b238bf0307dfbed8e4e42c70fecbf6"
+      },
+      {
+        "first": 180,
+        "last": 180,
+        "owner": "guide-allocations-calculation",
+        "sha256": "8c40bda6ae43156fefe64416f3a4db345f1f40f97a56ffdbbff0131f7189cd5a"
+      },
+      {
+        "first": 182,
+        "last": 182,
+        "owner": "guide-allocations-calculation",
+        "sha256": "a3da93066d771f06c751bee191c043ada25bb5009ed7e1a9a88a2d5c2e1c22f0"
+      },
+      {
+        "first": 184,
+        "last": 184,
+        "owner": "guide-allocations-calculation",
+        "sha256": "26d377031cc11ca90ad23b6b49c68b03cdff859595be78c352dc9013236f90fa"
+      },
+      {
+        "first": 186,
+        "last": 186,
+        "owner": "guide-allocations-calculation",
+        "sha256": "03a5e6fa239154ceb34abdb81a0b9ab6b5e4b1befefca148d7a2ee3f40971f02"
+      },
+      {
+        "first": 188,
+        "last": 188,
+        "owner": "guide-allocations-result",
+        "sha256": "2c7487262c61b6be851e16f835b170e905438b39a085d0f46c33d5779653796c"
+      },
+      {
+        "first": 190,
+        "last": 190,
+        "owner": "guide-allocations-result",
+        "sha256": "7f8361cf1ccf8d8031d79299e30eb864009a1a3baa2fcdbd27a49be341e825f4"
+      },
+      {
+        "first": 192,
+        "last": 192,
+        "owner": "guide-allocations-job-charging-in-hotel",
+        "sha256": "272c1237a08f7cff49784bc4d52be302a2c551c9c610aff53ecfbc32107a0eb5"
+      },
+      {
+        "first": 194,
+        "last": 194,
+        "owner": "guide-allocations-job-charging-in-hotel",
+        "sha256": "ee5c69f75be8b455f6e4762471f82631177a711a6bb2618d2b18b33bba06da12"
+      },
+      {
+        "first": 196,
+        "last": 196,
+        "owner": "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+        "sha256": "e752e5e802c59e28c9086e70b033a8bdae093419cce2d0c3ad916dce7bc6e673"
+      },
+      {
+        "first": 198,
+        "last": 198,
+        "owner": "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+        "sha256": "ee9506cc1e55c52e8c47de1c3b8d9c171a7bf011368b60e7b44d64bc9cfd6dde"
+      },
+      {
+        "first": 200,
+        "last": 200,
+        "owner": "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+        "sha256": "226c0bb4f1ecc4028174440ff61ef494e44996a1492a0d9e7abab559bb699145"
+      },
+      {
+        "first": 202,
+        "last": 202,
+        "owner": "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+        "sha256": "0eb07c130973d3e259f5b47391470c0ab6f04205a551948fbdfef9addba389ff"
+      },
+      {
+        "first": 204,
+        "last": 204,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "aa1c805394c0419103ffc652f40fa740fb4f12a1e7d41667c8d05c005d8f0262"
+      },
+      {
+        "first": 206,
+        "last": 206,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "c34a101ccdd7fab44b12b93e64e25feb5dad45d42c696a8f11f9ea153cc6ecf1"
+      },
+      {
+        "first": 208,
+        "last": 208,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "182cd6c58d7507f90d13ef5cbd6b983e5f6e7549a6e0ecb1a75abab2783a1878"
+      },
+      {
+        "first": 210,
+        "last": 210,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "7b69da698aaf8441dfa6f3bf79c06ec65ae53f874f44dbd7022589445e157e18"
+      },
+      {
+        "first": 212,
+        "last": 212,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "4f00b7c27b6107b9d13253d7d9bd77e4e1f5eee65117c0088133328d030668c5"
+      },
+      {
+        "first": 214,
+        "last": 214,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "2712cfc136952c0e73ebfeb96474ed31f38d0306e5cbb3236d527bdf091458c7"
+      },
+      {
+        "first": 216,
+        "last": 216,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "09687a6a3b556f9d7676cccab4017cb4c9bfe28ac5bb683ab652b50069119f14"
+      },
+      {
+        "first": 218,
+        "last": 218,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "960b133048d5d8334f307c64eee3e5a0154339df965bd073075a56d314e9b124"
+      },
+      {
+        "first": 220,
+        "last": 220,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "51a56b7dff837f7084ceab5a3869cd648bcab41ce52dbd891db7682fd9632156"
+      },
+      {
+        "first": 222,
+        "last": 222,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "271072bf75c78b13d7e3003fdcff28304b75c4343a4fd451252948677a486ce2"
+      },
+      {
+        "first": 224,
+        "last": 224,
+        "owner": "guide-allocations-calculation-1",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "submit-jobs": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "submit-jobs",
+        "sha256": "8d34a7b9d76b59aa9e2868f89d7835686145fad3c90d0016582927fae2897200"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "guide-submit-jobs-running-jobs-in-tscc",
+        "sha256": "9e19096d7abd18732862f57500583f5f42293542318650e68d8c849672caddae"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-submit-jobs-running-jobs-in-tscc",
+        "sha256": "3b3b3361bbd60bf141526a8767d59e06b52c8b6bf61d6d18499432d448424263"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "7e92b7567afaf71e9ed002a4f2b69b38c79a33cfcd37802eb8735f7b2786db9b"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "9fc4f4fc2cffad2a92427e0dbbd435d9d601444ff09e36c27f3aea0b6f35b424"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "e4ea1c7d7333367781ddbf0231d7ddc9c90779b6e5499eca9eb2c0509199d301"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "806e469cb98bc09be80c3c839b35afc4b150f0bcd8b3a2ba7db8b0051c18c78c"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "f2f7bae315f4afc4db19daa74f5f0eed738d58ab9d06c52802d054cc3ac22af0"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "0c32223f0e7db4ce80748db386fe7ac2c0a6885b23b09a79ff252260f2c5f7c0"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "bab7f8f4a3b0aa6f09a6bae9d379293777317f4219a03ab1eae58ad9b1435596"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "d7d26f8384d3fce50f2e0eba12a91796fb392f6cc236b9c677eeab798230d02a"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "6564642b22949e6ec433804d8c7acc2cd8c53878531636e10346ac1ac42a06c7"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "b641d2ff667ffd0bf42d27e7ca224943db4ef8bad584aaa80747d3e0a032eb76"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "16fe1b69296ce66ea8aefac46dcc1af7313f77805f6bf60b53c1236f285150c5"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "cd7c9abc99b4c10f54f0f5d04a99f15f5c90759f45db009ac4bd48d083b82468"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "0db5fadf1b2fb10c3176c564950dfdd50f0bb5d4e9ee3be3f47e7d413e4a15d4"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "db8c66076ec55862ec08fea0abcc0b5d81a15e06267373fd5f08bd425b1e28a0"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "caec6100e4c0ace05860731a4353c642d35a5b78481e7fc4368a43e9f016c7a0"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "9ab57d15243b6e7624292d2b06f8420ce1b3fec9a23a29f09322ded94fffc163"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "6237493aee544d97d9689de313a0d1e5d59e865fb99d9a5e5acb18bb49f006c2"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "63f133b29bf58031413beff640cf8bfb07e88fc9d496915450ba5dbded93b2e3"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "8b108f314d30f80fb2dbabab46eec1d7652a84e55f35c9c82b07d869c40afa1c"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "f1e0fa12fb829dee11dbd90eeb0b8c509fcf822d7efa137795866f4f9b0e747e"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "75a7d7438f278f3f41ffa7fc00f4d1f3a68e76f4263662fefd8a04557d02dd82"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "e255ce846dea96122acb7094f0e289d4bb1c7a6c79ce615d12043ca29e61fadf"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "75470544077e34bcad63a5ff9d8bea07159f80cf7326a0319758a7d5a484f214"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "e4d30d32025550ea44112a9dc8f853ef3e930a088516cfdd39c86c83d681f09a"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "8e1c145dfb16387db6bb5853742d78c9828c28f53ecd8eff1233c5ffd29eab82"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "e859581e3d33943366b41590bc16629447ebed1a36bd20dd602a90b52c388587"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "e3163809fa0a08040cc2e55c06dd0fbc3fd843669ffb919c43ac78bc8754be71"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-submit-jobs-slurm-job-partition",
+        "sha256": "ee4694a149ba1da33f1e1d5c911da494ced82bdcc0f956d3f9f51120d3004278"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "13948a261ab7a3b34671fa06a93537d476c5298ff923c8ab0ead18d82957395c"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "d92b3e8125c8bc7fc5caff468861ab4656b3d7c87e703f43a04213413c395a0a"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "c40e900fc438f621713e762cf728fd7534cb2bcc209173c1752d6df8f6bdd091"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "ee31bca578d25fc005ff134a8585f5e4c6e80d06f7f2b767d7f0d6d017040144"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "37d22c444084cbc01bbc06f60ac707e8adc7e43b26b7287b459d97280df9a589"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "e362c6a2934388acbb7269b84aaf4d63d479b4b90d57c05ea89bd0f1185b5cf5"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "9ddbbcf030429e4b6ae2714c025122f4c215e70e3872542d4cda35762e5435d0"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "sha256": "a27f6533e36e9d3252daf7548b7bd79a458fecf85798c5f67fab943f850ec13f"
+      },
+      {
+        "first": 82,
+        "last": 82,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "2d72cd089e648fcce0df8b4e65925600c20333cb0480af7737fba449fc51e88a"
+      },
+      {
+        "first": 84,
+        "last": 84,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "9386622f74e22ba9a24d8523500aea5ca4a3cefe2af44e40f9c7c3fad742aaaa"
+      },
+      {
+        "first": 86,
+        "last": 86,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "f4c91a5140b9507ce5890e302fa47af192292fe103cb7f3742f03cec8b05fc72"
+      },
+      {
+        "first": 88,
+        "last": 88,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "7c1a4876ac3293bc316748363e132357e6dafc5366d4dd6810a8093c137d9e92"
+      },
+      {
+        "first": 90,
+        "last": 90,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "4b17e3c5a98d241d53170833e750f1e719bf2da3a925222439b59c22dfce5401"
+      },
+      {
+        "first": 92,
+        "last": 92,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "53156ca7474168bee8c46e130c8c08d01f0e9771b2efacd0ae8c3c755a96a478"
+      },
+      {
+        "first": 94,
+        "last": 94,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "c41f43af9b9d8784d646e24f2d25ff2ad57ef6ca83fd498e78450eaf34947afa"
+      },
+      {
+        "first": 96,
+        "last": 96,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "3c31c4c1a191beefda06083bda98d155ea342284f560d276a3515d6f613441c7"
+      },
+      {
+        "first": 98,
+        "last": 98,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "a0c4a5f54c84059ac1132d91996b36114c58c1a3aa1db58559259d33e20c410c"
+      },
+      {
+        "first": 100,
+        "last": 100,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "56f412bcfc8b9d930d3af385db3a7fe18194ab302dcca5f7e74124227af7769b"
+      },
+      {
+        "first": 102,
+        "last": 102,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "7d8bfbcbc71377daa9ac50f76b23e9cea1e45bfc6cf8892a7cbcdb1db1abfa46"
+      },
+      {
+        "first": 104,
+        "last": 104,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "98181742f44dac19a6c43fcbd478e788999c8f386541e16f586ede9b30bbf5ea"
+      },
+      {
+        "first": 106,
+        "last": 106,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "47d3db0b28f37b1a2daeb4d215fe485608a5d461f4368e6a31e7264481a1d8fe"
+      },
+      {
+        "first": 108,
+        "last": 108,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "91006d21dc3d02e8fe39acda46582c90bd32eefd90e8aa3916be490ec9479e5e"
+      },
+      {
+        "first": 110,
+        "last": 110,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "ce21cd5658baf792b577e6cdced8956371439e3020658a274c30137019bf9ec4"
+      },
+      {
+        "first": 112,
+        "last": 112,
+        "owner": "guide-submit-jobs-checking-available-quality-of-service",
+        "sha256": "ebbd2aa7688c46f7712b711f323340f5cbcc93c429fd068f5370723e457aa10b"
+      },
+      {
+        "first": 114,
+        "last": 114,
+        "owner": "guide-submit-jobs-hotel-qos-configuration",
+        "sha256": "81b48de9dbee541718a0b2e2ae7c083b2df12d0a6293b2623762b411b71bf6f2"
+      },
+      {
+        "first": 116,
+        "last": 116,
+        "owner": "guide-submit-jobs-hotel-qos-configuration",
+        "sha256": "df331a374092542ca789376e5a43c99ffe56391c8b2cfc7dbd6089f5736c43af"
+      },
+      {
+        "first": 118,
+        "last": 118,
+        "owner": "guide-submit-jobs-condo-qos-configuration",
+        "sha256": "6e4b942e2331ac5019b17eeea9f24567a4b6680845141ccb967706b4d20b9e75"
+      },
+      {
+        "first": 120,
+        "last": 120,
+        "owner": "guide-submit-jobs-condo-qos-configuration",
+        "sha256": "d2dcf9346bb255ddd8f80ae4ba6fb3a92cf748f190014569416a31a9aaac3f83"
+      },
+      {
+        "first": 122,
+        "last": 122,
+        "owner": "guide-submit-jobs-condo-qos-configuration",
+        "sha256": "b1497b34cf943ff1284e74f92aa43a2eb9b60e6a4b60ce04ff152a6d61245ba0"
+      },
+      {
+        "first": 124,
+        "last": 124,
+        "owner": "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+        "sha256": "8d53927028a55caa1533c78db02208e445557a56a2c6288e32572c1265ae5b3a"
+      },
+      {
+        "first": 126,
+        "last": 126,
+        "owner": "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+        "sha256": "131b92354cdfbe66efb31a64357e2b1b3913defe32667d10e0a9674a3d4d526d"
+      },
+      {
+        "first": 128,
+        "last": 128,
+        "owner": "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+        "sha256": "e95db691e6b1f97a4e5db28ae94f31526d7c299958612a65bfe2a5413501652e"
+      },
+      {
+        "first": 130,
+        "last": 130,
+        "owner": "guide-submit-jobs-multi-category-security-mcs-labelling",
+        "sha256": "e7247bce128817e11b9925d4a0e01e18bad492bdebcf873da231b0fa13aac90c"
+      },
+      {
+        "first": 132,
+        "last": 132,
+        "owner": "guide-submit-jobs-multi-category-security-mcs-labelling",
+        "sha256": "a00146c0587ac08de54a9d7f2eaaf17b4645af201fa34768b44e8638b8a5fb7f"
+      },
+      {
+        "first": 134,
+        "last": 134,
+        "owner": "guide-submit-jobs-multi-category-security-mcs-labelling",
+        "sha256": "102067d5c627fa3b4ba4ee8e628b65288bdb5135e7fd79f685bf293e2170f445"
+      },
+      {
+        "first": 136,
+        "last": 136,
+        "owner": "guide-submit-jobs-multi-category-security-mcs-labelling",
+        "sha256": "fe04a9dc88d3f3be8d4f6bc63a9a80f45a4c6d8460e7551dab849457c091920a"
+      },
+      {
+        "first": 138,
+        "last": 138,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "733aee967c07fdf97c8b11d9c453a3880f54733eadc835ee06db8677f11b1b36"
+      },
+      {
+        "first": 140,
+        "last": 140,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "98232d3a9525b9a449877c21a51f0fa7db2161bdb20f84cfde5523f26dcb82cb"
+      },
+      {
+        "first": 142,
+        "last": 142,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "53db5a90408adc7be197af5d40d795ede2d60cafd0653cc001a2e409c8863303"
+      },
+      {
+        "first": 144,
+        "last": 144,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "5b3213b26f8efa8b05a41a5711a7ad560a9768faa7ae2465a77ce3dad13dbea2"
+      },
+      {
+        "first": 146,
+        "last": 146,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "455e0202d68be6e66c843e39df31a01074eb74bc1ab364bb5fb36f2edee6fc74"
+      },
+      {
+        "first": 148,
+        "last": 148,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "a55b7fb4d90b3807fe1e481641e154f291503e416f84b4a1de67b4c0abdcf3a5"
+      },
+      {
+        "first": 150,
+        "last": 150,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "ff730dbb5df8c564607ae2f25750bb485996b3793fb01c441f8c5103508b84ce"
+      },
+      {
+        "first": 152,
+        "last": 152,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "12c317bb91eafdc3033e02694234c7b223e6008f6ef0192e01fd1fad8c02ef1f"
+      },
+      {
+        "first": 154,
+        "last": 154,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "184a22cb81e6f28b97838b93c3cbc72e25ca99ceeebeae73bc4e899d2e0f57a7"
+      },
+      {
+        "first": 156,
+        "last": 156,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "c8ddfe60d5744685798e1265910dfb720da2e3af632eaa8f3256226c96306bd4"
+      },
+      {
+        "first": 158,
+        "last": 158,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "56d0580b5f7b03473178bb9d708ca210140f98f3c64e2b9351327281c515f822"
+      },
+      {
+        "first": 160,
+        "last": 160,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "c5bb6f69dba4053e74ef7ff61a829c370d31b916bcc824bac7727c5fd092db5f"
+      },
+      {
+        "first": 162,
+        "last": 162,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "1269466d000d3674e503fa0b4e53086a5e38452c810f59497221ca663099c1e4"
+      },
+      {
+        "first": 164,
+        "last": 164,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "707a79b5bfd29a4bb8f223ed1768d7df2e266207a8e2122da5814145196a3c7b"
+      },
+      {
+        "first": 166,
+        "last": 166,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "2e2cbf796e4bbbdfa4eb1a38c0f68679e199de528d5b454d029be1a972332498"
+      },
+      {
+        "first": 168,
+        "last": 168,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "0ab94b5dd1cd86a673ee8c268a4a290ee5db82f655583eb87ffe40f53a79e5c4"
+      },
+      {
+        "first": 170,
+        "last": 170,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "58db39b6f8ec6db6e3f0af6608da96048ff95a87ff66eef173692245cb6079c6"
+      },
+      {
+        "first": 172,
+        "last": 172,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "7a7ef9a807d03e54c4cfdb8354eefc0bf65c835517bb160386b090cc8c954e7a"
+      },
+      {
+        "first": 174,
+        "last": 174,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "2ec634f2abb33ff759add702fd9b0dea92bf3ab05a982d7c0e85035dfc131717"
+      },
+      {
+        "first": 176,
+        "last": 176,
+        "owner": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "sha256": "f18a709fe6cae5ddcb6b1a6b2d0b118de3698f80970a5ba2dc01c7ebdd6fb918"
+      },
+      {
+        "first": 178,
+        "last": 178,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "d79f8a21e4eebf2e4916de4f815e56ad71c1a68459a8532ff49382b0aa92a955"
+      },
+      {
+        "first": 180,
+        "last": 180,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "33686350ad45fb607093c4be73e78efac081fdc8961e8e08b14199f10403ab31"
+      },
+      {
+        "first": 182,
+        "last": 182,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "80ead9f25c0749e331395cb6fdea1be2317645f0e778c8066e4ae8602b1cddef"
+      },
+      {
+        "first": 184,
+        "last": 184,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "a60f2509ec34f3ffac09d0a328005e2c9385eda09281bdfac7cbcb261cf0a1a6"
+      },
+      {
+        "first": 186,
+        "last": 186,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "8199111cc9bd7b020838bbbb1e847b73e383eba2ba316b55d96a48963bfda6c0"
+      },
+      {
+        "first": 188,
+        "last": 188,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "ef1b141609cddf7003e341a989cdc8a7ae721669d47c98567d844b5a6f6d2d2b"
+      },
+      {
+        "first": 190,
+        "last": 190,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "3a713a3652ac6554e82255160610f5c8ead0d157034eb0d00feb1900bff08813"
+      },
+      {
+        "first": 192,
+        "last": 192,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "dc45c2b07bdeaa0fdda1f3f35be0a15a5e96aa63c4b46b6632ca8391759f89e6"
+      },
+      {
+        "first": 194,
+        "last": 194,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "86bcc56435d394886c0e53d44fcdb1928523f694de81fb2231957fa7430f6d1c"
+      },
+      {
+        "first": 196,
+        "last": 196,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "52805391b52cf6bfb75bbd6e5809e2fb03af0c09d75102750da96ad69d5ad4ab"
+      },
+      {
+        "first": 198,
+        "last": 198,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "fe04a9dc88d3f3be8d4f6bc63a9a80f45a4c6d8460e7551dab849457c091920a"
+      },
+      {
+        "first": 200,
+        "last": 200,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "57495d9b010eaa88551175457cb1db327d4b26638e6283b8564f5a9637febb9e"
+      },
+      {
+        "first": 202,
+        "last": 202,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "eef601eb28b23b27fc4fbcc25aa22269fadee74d9c36f76d11e580b297ec6f40"
+      },
+      {
+        "first": 204,
+        "last": 204,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "d7cef0ddf75c9cc837fcb4c4b6346527fc17e9b93870eeccdb067d427f443164"
+      },
+      {
+        "first": 206,
+        "last": 206,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "e0ad7f53d1810895571da51479103d28fac81ccda311c20dc437005aa7955f1f"
+      },
+      {
+        "first": 208,
+        "last": 208,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "f8faddae4df1f198904fc982149d0831c69ba83a773044444554fb3710e6383e"
+      },
+      {
+        "first": 210,
+        "last": 210,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "b8050012a6e188d0447327a37c1dfd9ee483978b2df2d46411cfb0cd3eddb0f1"
+      },
+      {
+        "first": 212,
+        "last": 212,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "fc5df342fbcc644a71b36210d2d377a3143f7b013aec14d5b34ea920b959ae69"
+      },
+      {
+        "first": 214,
+        "last": 214,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "799eefef899b515432cb220b7eeb99976439bf98d3e49b0a334dc5ef106d9127"
+      },
+      {
+        "first": 216,
+        "last": 216,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "3e7af92fe9f75a5d50f513712e94c4d0648d9453f1b6abe6f67ee1de940c2310"
+      },
+      {
+        "first": 218,
+        "last": 218,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "71f5fe792e71cc814ff88e4dfedff5d1062feea7296892bd1b6c50fb2e98fa1f"
+      },
+      {
+        "first": 220,
+        "last": 220,
+        "owner": "guide-submit-jobs-example-requesting-a-compute-node",
+        "sha256": "38ac8b3f9485d678e20f9e10338d8e9d753ef8c8374fea99e400bf672889c0ba"
+      },
+      {
+        "first": 222,
+        "last": 222,
+        "owner": "guide-submit-jobs-gpu-jobs",
+        "sha256": "bb42cde870244d1d0098d4d700b2aedcce4ff2404f0bad08dc8d20d2d62e3a69"
+      },
+      {
+        "first": 224,
+        "last": 224,
+        "owner": "guide-submit-jobs-gpu-jobs",
+        "sha256": "7baf99e6f5156e29348ba12e7863cf2999f72bcc61ba1faaf0080c1d6a4d35df"
+      },
+      {
+        "first": 226,
+        "last": 226,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "0b7c920e3bd2a39d990eaddb53c298bcce456861ae6e0a1de2a033a95913925d"
+      },
+      {
+        "first": 228,
+        "last": 228,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "7f0f4fba9013df330f52581c637d02e2ffb48cceab39e649f9a19b200db3fbfe"
+      },
+      {
+        "first": 230,
+        "last": 230,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "9e92d154b8f582c7421ed98f856ac71d575d14fe97b88afe808f3c6caf8cbaf8"
+      },
+      {
+        "first": 232,
+        "last": 232,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "3bf642e80e083251d4e75ec9c800e6338c8cb62feb99c27ec71b5544655b73e1"
+      },
+      {
+        "first": 234,
+        "last": 234,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "cc345dacfc5771a2d390e5030be8e0a82845dedd6a4aabc1ba6fe6249b8be46f"
+      },
+      {
+        "first": 236,
+        "last": 236,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "8d98de535d79aa2252c64b20732ff2d44743583c33c246c82950f3bca989e240"
+      },
+      {
+        "first": 238,
+        "last": 238,
+        "owner": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "sha256": "73d690374446f11264922f0bbbd22ff62763d4c79ec3b36665feb1e25625f344"
+      },
+      {
+        "first": 240,
+        "last": 240,
+        "owner": "guide-submit-jobs-examples",
+        "sha256": "867cdb3f99fdd95a8de7b853c784c665d03b3d7a5595ff26714f56e203fb4a81"
+      },
+      {
+        "first": 242,
+        "last": 242,
+        "owner": "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+        "sha256": "ae31114d64fb2b09478f73235004fb64c6e8f1811dcddb13e103d5eed24dd279"
+      },
+      {
+        "first": 244,
+        "last": 244,
+        "owner": "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+        "sha256": "c66c0c32fd6c442d48ab22427989907f8143d556953285db074c80144362dd15"
+      },
+      {
+        "first": 246,
+        "last": 246,
+        "owner": "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+        "sha256": "2fa19f37486baf07efd3125c145893a2dab3a17ca98aa8d7fa5f3930ff7cff3d"
+      },
+      {
+        "first": 248,
+        "last": 248,
+        "owner": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "sha256": "e90389897383dcc54de921ff02a3404f15a54578545741b2dd8f7a6ba67ec81f"
+      },
+      {
+        "first": 250,
+        "last": 250,
+        "owner": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "sha256": "e61e33bef46523e517d66c373015237e285ddd51f47e4e6e4de7b6b6b9f2e787"
+      },
+      {
+        "first": 252,
+        "last": 252,
+        "owner": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "sha256": "3e476ddc254fb892c833cb2552bc397fcc33b646cd317a2dee5ceb2a92094cb7"
+      },
+      {
+        "first": 254,
+        "last": 254,
+        "owner": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "sha256": "563e38865f50f6375c0bf2af85285a0bd100b8126b5230379a7e284ffcf9c83a"
+      },
+      {
+        "first": 256,
+        "last": 256,
+        "owner": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "sha256": "b2b1f14222efd7a64662f0aa7b62d4725795111a9982e73b5d62431eb520be67"
+      },
+      {
+        "first": 258,
+        "last": 258,
+        "owner": "guide-submit-jobs-example-3-openmp-job",
+        "sha256": "0167d3f4d5fafc1da30f9b160d28c5aa70ee00e9f951850451cbd4c9470507c7"
+      },
+      {
+        "first": 260,
+        "last": 260,
+        "owner": "guide-submit-jobs-example-3-openmp-job",
+        "sha256": "a0458f0606c67e6d209e567ac9d12c0fa2c135dcdb0d88c82f9b58e98dd64629"
+      },
+      {
+        "first": 262,
+        "last": 262,
+        "owner": "guide-submit-jobs-example-3-openmp-job",
+        "sha256": "11b6b1c5bb19d11bcd9ff28438c40beedf19cdde8e4c82c6697128c1bf445c1e"
+      },
+      {
+        "first": 264,
+        "last": 264,
+        "owner": "guide-submit-jobs-example-3-openmp-job",
+        "sha256": "da77e48f1e1314cd3571b2c8a3a03cec7a5225c459a53ec26c94b7804953c8b2"
+      },
+      {
+        "first": 266,
+        "last": 266,
+        "owner": "guide-submit-jobs-breakdown-of-the-script",
+        "sha256": "c180e6c22384d82967f97ec8162ef696a348a72544c60f8c96eefd49c8d1864a"
+      },
+      {
+        "first": 268,
+        "last": 268,
+        "owner": "guide-submit-jobs-breakdown-of-the-script",
+        "sha256": "4c7cf32a17b933fee703d60d689e94303dd698d1bc9999c6c91f4deffb622ac7"
+      },
+      {
+        "first": 270,
+        "last": 270,
+        "owner": "guide-submit-jobs-example-4-gpu-job",
+        "sha256": "7ffca52dd9f35377b6a82cbc4cb58a6cd8919a642e75af07d349a08640359338"
+      },
+      {
+        "first": 272,
+        "last": 272,
+        "owner": "guide-submit-jobs-example-4-gpu-job",
+        "sha256": "c1da18f988511cb00015b83dd16e416b0738a642b264cf8fb444be01c05d858d"
+      },
+      {
+        "first": 274,
+        "last": 274,
+        "owner": "guide-submit-jobs-example-4-gpu-job",
+        "sha256": "cb81be2060592a68db58db3c5aaebb7d7ef07d59a9ea84a099c5952f5f305024"
+      },
+      {
+        "first": 276,
+        "last": 276,
+        "owner": "guide-submit-jobs-example-4-gpu-job",
+        "sha256": "b17ef5a42611976bf8be7e67319308744ac149f658b9de1d55153c4a930c3741"
+      },
+      {
+        "first": 278,
+        "last": 278,
+        "owner": "guide-submit-jobs-example-4-gpu-job",
+        "sha256": "1aa746bc352ec953acd85ad2c188c801efbd628a6126c02b294784a21c613e1f"
+      },
+      {
+        "first": 280,
+        "last": 280,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "4546dc5b5fd4edc039f4dafeaedf2c7331c42dc9b28c1715eb7cd0c10065ca70"
+      },
+      {
+        "first": 282,
+        "last": 282,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "9f0a45efff3860f50f8b5c063accb2b4b998a34bb16f5d38d9b904f67846a2d8"
+      },
+      {
+        "first": 284,
+        "last": 284,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "86e61cf276bfede405961e8d83c15a912072089042afca55425b656cf0b34d44"
+      },
+      {
+        "first": 286,
+        "last": 286,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "26d9c0b661782439906e40e61f18fcba57e65c9e1dc78562648801e5351201a8"
+      },
+      {
+        "first": 288,
+        "last": 288,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "fee3a980d3896bbecc6ee9ec6453e53127a78875cc2efd84a459a2939fa54fcf"
+      },
+      {
+        "first": 290,
+        "last": 290,
+        "owner": "guide-submit-jobs-example-application-scripts",
+        "sha256": "d052aab6a46ddeaf5d140dcd626d24e5e00bdf6e9784746e66e56bc403b31522"
+      },
+      {
+        "first": 292,
+        "last": 292,
+        "owner": "guide-submit-jobs-important-note-on-submitting-jobs",
+        "sha256": "30dcf96c92bdf68ff3081db35643a416f07f9d116f459f82f469fe6c8e3a850b"
+      },
+      {
+        "first": 294,
+        "last": 294,
+        "owner": "guide-submit-jobs-important-note-on-submitting-jobs",
+        "sha256": "5199174313277d8c4fa86b07d8cab88a6b8d713d322678d2d82559d789a55a2a"
+      },
+      {
+        "first": 296,
+        "last": 296,
+        "owner": "guide-submit-jobs-important-note-on-submitting-jobs",
+        "sha256": "2b8108bfb60261b152ba27e5ba20f6a5d7665c979d6b89434ebf8626f934f339"
+      },
+      {
+        "first": 298,
+        "last": 298,
+        "owner": "guide-submit-jobs-important-note-on-submitting-jobs",
+        "sha256": "aedd3151863a91a30ebd75e735e3a0145f4bee0fe2fcc973fa9492e16077a10e"
+      },
+      {
+        "first": 300,
+        "last": 300,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "b2d976d2099117da113dbff9ab460cdfd92007ce7e4b19700229bff26e6260b2"
+      },
+      {
+        "first": 302,
+        "last": 302,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "2b869077fb714ae396cbfc295db3dc341f08b09d391afd7b78774fc049a307bc"
+      },
+      {
+        "first": 304,
+        "last": 304,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "a96a2cb5ed38cd051ba7b202557a864ed4c3334bec88a028db87985059d7102f"
+      },
+      {
+        "first": 306,
+        "last": 306,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "4ae001008a70561ee6d43709e4d39c65e944befe48bb1170674a8aa4e0cd0a1c"
+      },
+      {
+        "first": 308,
+        "last": 308,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "1d097b0ec594cbf737801d7e378082353ed156f6eb338ce8a476a9590a62e0fd"
+      },
+      {
+        "first": 310,
+        "last": 310,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "10274af4f6a39de0eaa07c29f8d2416cc6e481562e0f44142b481607b7df793f"
+      },
+      {
+        "first": 312,
+        "last": 312,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "db92ac1d24efa77670ec9bba0a2e02601dd94a6495d421091b3084da51b1f7a0"
+      },
+      {
+        "first": 314,
+        "last": 314,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "a96a2cb5ed38cd051ba7b202557a864ed4c3334bec88a028db87985059d7102f"
+      },
+      {
+        "first": 316,
+        "last": 316,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "4ae001008a70561ee6d43709e4d39c65e944befe48bb1170674a8aa4e0cd0a1c"
+      },
+      {
+        "first": 318,
+        "last": 318,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "2e6d048ad9b7cde39b032fd2f5b9755fb9604e3048d59be8ad84bc8877f586b0"
+      },
+      {
+        "first": 320,
+        "last": 320,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "702c097027dab08c088794c952bad3de5c8e95e28313d586b39eb2c7f4f93ff9"
+      },
+      {
+        "first": 322,
+        "last": 322,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "62596cc12b44fd3db7587ff6ef045f3470d09ebe26c46f2079ff0887ff75cd90"
+      },
+      {
+        "first": 324,
+        "last": 324,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "f402149424dbed58577437ab394c4a313d0a1a0f962a25e4bfadad863142b2b4"
+      },
+      {
+        "first": 326,
+        "last": 326,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "42964a43a0d5cd3a00312619306b39caae2af261c06cda357226adb83bbc6fdf"
+      },
+      {
+        "first": 328,
+        "last": 328,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "ffe6b0573153127ab261ebcec9a10aa17bb4608b114646352c59b298c59f9fda"
+      },
+      {
+        "first": 330,
+        "last": 330,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "36b95f6d1de878b84d1d446d679db46e4213da0ca53f86c1841198ebf348f017"
+      },
+      {
+        "first": 332,
+        "last": 332,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "be43079eda592032b88d57c18ce5e0d9a866f18c20730a8fcedbfa8c9e92f7a1"
+      },
+      {
+        "first": 334,
+        "last": 334,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "c5ada6178027b5a78f00b58b1fefcb4e17e624b36ac99a7255f5570532ccd346"
+      },
+      {
+        "first": 336,
+        "last": 336,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "fc5575dfe52cbff2db933135f39574f3c3cac46f599211d3f37a693f6b1a7db4"
+      },
+      {
+        "first": 338,
+        "last": 338,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "76d126243a773fc7b64d652bb7eda551a8bc96025c00279b203726581a6e9ad5"
+      },
+      {
+        "first": 340,
+        "last": 340,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "e3fc50318cd2f375bc9268f2b7eeef14d3d4d4c6b2ed06a652eae236c16bd300"
+      },
+      {
+        "first": 342,
+        "last": 342,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "be43079eda592032b88d57c18ce5e0d9a866f18c20730a8fcedbfa8c9e92f7a1"
+      },
+      {
+        "first": 344,
+        "last": 344,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "0e781d084fb11cc4a0550d16d1891ebd460eec09b200cdb226cb3724ab21613c"
+      },
+      {
+        "first": 346,
+        "last": 346,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "3d87a49b9c294640472bade8d6d6cecd4581c3a3503f6796405d3bf9f2f7df61"
+      },
+      {
+        "first": 348,
+        "last": 348,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "fad69250c93e3ba1251d8714bbf97342f3465294a569ffc740efbcb5435bd984"
+      },
+      {
+        "first": 350,
+        "last": 350,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "eb5b9f1631a77d40d714c50483151196c871bcf94f8e63635f07971cc28c39bf"
+      },
+      {
+        "first": 352,
+        "last": 352,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "a686d5de5ef313eca06e4d77c572140f74e71a366c8ecdb161e8e04d58685290"
+      },
+      {
+        "first": 354,
+        "last": 354,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "7cb7450a4e1e57926732a8a99b95140d30a90384401f75ee7a8cda479721067a"
+      },
+      {
+        "first": 356,
+        "last": 356,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 358,
+        "last": 358,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "deaa94764a0b2b36ba52a594cb5bced493d2bcf143829f5a6c9f571561372ff7"
+      },
+      {
+        "first": 360,
+        "last": 360,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "6b1581120ab301da08bbae4cc31711a4e6734dc1d7ec3579bddd052a5edff136"
+      },
+      {
+        "first": 362,
+        "last": 362,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "e3fc50318cd2f375bc9268f2b7eeef14d3d4d4c6b2ed06a652eae236c16bd300"
+      },
+      {
+        "first": 364,
+        "last": 364,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "7db89af80013f27ef17fe884659326757284107e192dac1b1717d1bcd730f996"
+      },
+      {
+        "first": 366,
+        "last": 366,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "af271acc36e5da18164bdfd2d9efd4fd278a1e5f3b359a4b597331ffea6a2217"
+      },
+      {
+        "first": 368,
+        "last": 368,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "d224943d651904f22286d7fda432259e69d1cbc23feb1bac25505b4e78807d56"
+      },
+      {
+        "first": 370,
+        "last": 370,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "8006bf507ee1051a78ddae6d8a216fbfa1e08311a9ada43e5ecd84ef71d93bed"
+      },
+      {
+        "first": 372,
+        "last": 372,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "fef372be952e014850d2da8eac8f2bab5f963f9e4dece21dd55c0f30589fada6"
+      },
+      {
+        "first": 374,
+        "last": 374,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "ea57c1ab7fe02430cd5673b5b9b0b19ec05545dfe8bd49bd1da44bf3bf28bdd9"
+      },
+      {
+        "first": 376,
+        "last": 376,
+        "owner": "guide-submit-jobs-checking-job-status",
+        "sha256": "6e7f4ad832c7661cccf7b8cc24d3f8519f0c35c404fde8ed82b22699bd8e21ed"
+      },
+      {
+        "first": 378,
+        "last": 378,
+        "owner": "guide-submit-jobs-canceling-jobs",
+        "sha256": "1c78edfa7730e71d35efcfbdd128f8c2445142bfa35fd842408f96ee972226cf"
+      },
+      {
+        "first": 380,
+        "last": 380,
+        "owner": "guide-submit-jobs-canceling-jobs",
+        "sha256": "59b736a7e49f3fdce6e4e7f1e6ff1318454cbefdb2dadbf35bd1b6b9f4aa3fb2"
+      },
+      {
+        "first": 382,
+        "last": 382,
+        "owner": "guide-submit-jobs-canceling-jobs",
+        "sha256": "b904cc18854d1961a007d6999ad5fdb8b8797cb89c3ff7ada345131ccbdada1f"
+      },
+      {
+        "first": 384,
+        "last": 384,
+        "owner": "guide-submit-jobs-information-on-the-partitions",
+        "sha256": "f156156213b2e39c7005d8bd8bd270c3164a288c4a3490638b9d051fc8240739"
+      },
+      {
+        "first": 386,
+        "last": 386,
+        "owner": "guide-submit-jobs-information-on-the-partitions",
+        "sha256": "bab7f8f4a3b0aa6f09a6bae9d379293777317f4219a03ab1eae58ad9b1435596"
+      },
+      {
+        "first": 388,
+        "last": 388,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "236f1708a61f63ec2bb0658e65182a7d0e08610f3a1aadff91730b9c24deada8"
+      },
+      {
+        "first": 390,
+        "last": 390,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "9f8ce20943f5cc775a0a9e738ff8a2ff0ed373225567635b1af8b6ed90dd70af"
+      },
+      {
+        "first": 392,
+        "last": 392,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "42c70148a7fb23d264daf0054e567a8ff237b9c093e6f33a24d95b0417806f86"
+      },
+      {
+        "first": 394,
+        "last": 394,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "0d98cb5772e1f4cab1e46a68a72768d4c1ea92b46bbd456ffc511be541497cf7"
+      },
+      {
+        "first": 396,
+        "last": 396,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "32bf5abbe0582a08e75a9e691333b19a9cdd82910b823e09f43ccc26069e2309"
+      },
+      {
+        "first": 398,
+        "last": 398,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "f5dd0c05eb38b2329b830fcf6f2bfdb9e59272d2fbfaf09541e6acacbe208566"
+      },
+      {
+        "first": 400,
+        "last": 400,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "974d5c2a3b8ae8788518c6537e6f1d6af45a81a8b5fd23710ef2d0c71ea8285d"
+      },
+      {
+        "first": 402,
+        "last": 402,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "6889294a31029c1d46b5fb4c7d1f5ac2a379ed757e20c352a62f936f4cbb1d82"
+      },
+      {
+        "first": 404,
+        "last": 404,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "b0895a36869b77f22ac1027d4d5d1d68c7e6f4a2522206ecb8e49f9acf33b966"
+      },
+      {
+        "first": 406,
+        "last": 406,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "e7ac0786668e0ff0f02b62bd04f45ff636fd82db63b1104601c975dc005f3a67"
+      },
+      {
+        "first": 408,
+        "last": 408,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "9418f14d1f8f23c87ae436eab3ded5d08349d053f051f3fb45284127aba7c3f4"
+      },
+      {
+        "first": 410,
+        "last": 410,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 412,
+        "last": 412,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "9aa7db26d3d364146291ee20c3b095389a573e6c54c1fd247370b541dc1f6d75"
+      },
+      {
+        "first": 414,
+        "last": 414,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 416,
+        "last": 416,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "b9510cb3576d9acebc108360d0bbd7a0c21efec066023d6ccc2b80c2872b4813"
+      },
+      {
+        "first": 418,
+        "last": 418,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 420,
+        "last": 420,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "a3c32102173ec29dc4dba118ac770ae0ae67dee31656b52341e837c1a484d15c"
+      },
+      {
+        "first": 422,
+        "last": 422,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 424,
+        "last": 424,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "94057dcd993a7d40b47629a5fa76c5d6a4d768d168e452dd6d527b5eb761c2e7"
+      },
+      {
+        "first": 426,
+        "last": 426,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 428,
+        "last": 428,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "9d2b1dadd92ef4c6c439550cb7ecacef324a1d7d2cab974fb4456c2a738b4831"
+      },
+      {
+        "first": 430,
+        "last": 430,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "be154aff05a07ca457e454ee41bfbbadffeeeacf34a3716e2147e038deb6712e"
+      },
+      {
+        "first": 432,
+        "last": 432,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "48ca1f9eb88e41bf9b9a41b36fffca3bcba933b91908ce470def65a3ab1c5764"
+      },
+      {
+        "first": 434,
+        "last": 434,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "6b814cbc0a2e0d6f388ed518c1ead6c75f012e66faa69531a8577ea10f2f8bdc"
+      },
+      {
+        "first": 436,
+        "last": 436,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "0078131f770ff7a734565e91518a92b88ff3787968ea2a2a6b6e0eee8314aa2b"
+      },
+      {
+        "first": 438,
+        "last": 438,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "1a91422f6719cdd937952ccc70b8a554ef8a6f4a03e570779e9fa1e5b92dfc87"
+      },
+      {
+        "first": 440,
+        "last": 440,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "b344d80e24a3679999fa964450b34bc24d1578a35509f934c1418b0a20d21a67"
+      },
+      {
+        "first": 442,
+        "last": 442,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "e648941e2c03084562f386b4cf3a8f0d6aa3870af0658dd4e1f434f59840583b"
+      },
+      {
+        "first": 444,
+        "last": 444,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "8bd753846b89a9b04eb618deb1f8c945ec16d3529e57275d7ead04fc9159ed10"
+      },
+      {
+        "first": 446,
+        "last": 446,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "41b8602c793a544b76da16fffa120b8a12ce64781e7bcb16bce7f31f435c6669"
+      },
+      {
+        "first": 448,
+        "last": 448,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "3bb3e0b950bea88e677fc8d0f1969416ba6e2b95dbd81e2a1f95a23012ba1957"
+      },
+      {
+        "first": 450,
+        "last": 450,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "acbfc54064099b4733ff24901b38eaebc2a7758663703eada3578c4d4d1fb821"
+      },
+      {
+        "first": 452,
+        "last": 452,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "674bdd93373f9687677b8bece2e6ce6c3799cb6db99504f210ec4673b823fc37"
+      },
+      {
+        "first": 454,
+        "last": 454,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "66314e4dfd4cea9ae38e20fb2575efe5188c582893f64ad0b2be02067a4bfbbd"
+      },
+      {
+        "first": 456,
+        "last": 456,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "b92d855ff5455f8459f93334d10045fc510d2df603cf65b5c9ae1802a236c9ca"
+      },
+      {
+        "first": 458,
+        "last": 458,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "12d444842eee4da7f5af42e06ad52a85cb00809dc962a34899f7ea8b8a16f168"
+      },
+      {
+        "first": 460,
+        "last": 460,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "5c7f634559ca6cb1bcc191bc0133d9479a4ec683638739898b13fae22aafa870"
+      },
+      {
+        "first": 462,
+        "last": 462,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "ad53d73650e8bb3b55b309277709e9924ee8f8509c6219d14a1359f384f1c2c3"
+      },
+      {
+        "first": 464,
+        "last": 464,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "ee798bf830327c30b9c8c7652f2bd1f2a773d00c475ca71f77f6d95cce4a5089"
+      },
+      {
+        "first": 466,
+        "last": 466,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "adb68309bd01a2ecfee5f69b985ea471c6cbe238d1aa7cfaf915c98bf669fae2"
+      },
+      {
+        "first": 468,
+        "last": 468,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "4363e9d49312813eae0bed68aeccc89bf17037d058e014af434c23ddc58714f7"
+      },
+      {
+        "first": 470,
+        "last": 470,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "31aa09e17796c6632b09662181f8f66ccf4ca6332609585b5a18404dd7df7272"
+      },
+      {
+        "first": 472,
+        "last": 472,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "28e30eb31bae1b758c427e70aadff92b278a2aee936a6f417b935db42bc7d5b1"
+      },
+      {
+        "first": 474,
+        "last": 474,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "74ba0c95284d5ccbc6c147443cce85c34bedfe19a2ff2c57f54d0c6812f3a00d"
+      },
+      {
+        "first": 476,
+        "last": 476,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "4363e9d49312813eae0bed68aeccc89bf17037d058e014af434c23ddc58714f7"
+      },
+      {
+        "first": 478,
+        "last": 478,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "31aa09e17796c6632b09662181f8f66ccf4ca6332609585b5a18404dd7df7272"
+      },
+      {
+        "first": 480,
+        "last": 480,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "acbfc54064099b4733ff24901b38eaebc2a7758663703eada3578c4d4d1fb821"
+      },
+      {
+        "first": 482,
+        "last": 482,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "0dd8e1b94f814f2a60a3ade98e6056032650b0e0ed53fc3302fa7dd41526efb0"
+      },
+      {
+        "first": 484,
+        "last": 484,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "85c8ea5af8e01b9d1157d06009b56ae5179c2cd754599afccd624766189d502f"
+      },
+      {
+        "first": 486,
+        "last": 486,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "c2098a2fa73c8aeeb5856ca4c6f960a7187cbd0acbf8a6af198c8ed7195032e0"
+      },
+      {
+        "first": 488,
+        "last": 488,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "29a17e706e9949a6804eeddbf7dd4524687f7ea336b972a088efb424f8a8bea3"
+      },
+      {
+        "first": 490,
+        "last": 490,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "4ce603cb2a39fcfd6aa9cb59714d84815cfc8c318aa9b483b1709077a968f932"
+      },
+      {
+        "first": 492,
+        "last": 492,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "ab561e5a937ebca223bd02c83ec9ed6ddaba6b965dc98f05b6080d740b24b137"
+      },
+      {
+        "first": 494,
+        "last": 494,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "acbfc54064099b4733ff24901b38eaebc2a7758663703eada3578c4d4d1fb821"
+      },
+      {
+        "first": 496,
+        "last": 496,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "8d951300a4f85ad615a1fb82ea82c7aabf98dbe8d2a53325b5ff239840535d06"
+      },
+      {
+        "first": 498,
+        "last": 498,
+        "owner": "guide-submit-jobs-checking-available-allocation",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "slurm": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "slurm",
+        "sha256": "1e67821538c041e62a1568ed41e1206865653bc6f68bb689b6f4759e071d728a"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "slurm",
+        "sha256": "1231d60a043274d127c7c6e3b17be15e361fcf272463c26e33907878ad601e75"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-slurm-common-commands-in-slurm",
+        "sha256": "6bf4b9346f857472f7ac68df8ecb3af2ff80c9baf83b829c61747dd660559ea0"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-slurm-common-commands-in-slurm",
+        "sha256": "c242a782c1e10a498db5a61a24605870ad2f3e721b098ab34905a439fff34e21"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-slurm-common-commands-in-slurm",
+        "sha256": "9aa82d5f560c0475b9cedad0b4ff537171ef8f5b989fecbbb4b9130606fca883"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-slurm-common-commands-in-slurm",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "4e4b4f24c03b47cadfe2605378739bcba17ed921e18997db87ef201c03590633"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "be87e89c51eea929eb68ce7ab86d1492039acd07eee82f2f97430c83af259a2f"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "23726bc975ae851b5416f78ff394e7793efaea392ef1c58b009f68120fef91ef"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "bed1bb09e2af644e5d7bd880ef69282affe625df5e972fb7d71ed8abfb54f90f"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "5b3da0ce0a0a42533a96713164e9686098a9457e605cf375106e802ddcc4c911"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "96613ae32dc002d2697925aa274acc8fa6fe8f1fca50548f4f6314823269924e"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "8b6a7ce3d2b045d3844845fbffb5832655214bb5df80026f6343323ab87ceae6"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "b84515b5a5797088441816b941bbca06ef9226a007bc2a339ac3bcc1518bef08"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "8de0c19159a37253d16b834d905132dbbd917213c9a7a85b4cdffa3684555178"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "9faa7991e1bb1635f83ceadc868c6b92f5a4e033587516277c3a53e81408d9d0"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-slurm-tscc-usage-monitoring-with-slurm",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "account": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "account",
+        "sha256": "01956c7ab72a674dd12e305561f5c3bc41bbe7156b7c2e4a2c309e32655f1917"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "account",
+        "sha256": "4b2d959215bee242b6296b22a84e1fe77913ae0b72bf9979e8e83f15ffc86df2"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "account",
+        "sha256": "adad390b2536b3be61a5d80c1fed687d5f24c6372f80041ad6b6bbc70d8d53bb"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "account",
+        "sha256": "9c55e5e3c8b3e694cafa84f41274e0c005529c9678fa5c01f98e3beb80b9064e"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "account",
+        "sha256": "e77822a63594473eb6b7a74ddd8ed0ec6f76ef3575c2c5e475ec55336baa7233"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "account",
+        "sha256": "4981025e30984f7d23566315f6323d479ff021eb3c25771b7f819fee92cdc5ad"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "2f11a45482a4e06826eea32eddfba6553cede20f3863485f2da28328bd9d0501"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "161e01d495df34ccda3104f44a5ecc1e60f14e384601347f8f8877038daef391"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "3ba6ce466253c62bf5c924ef0046c309036e8af9f10818d2d5ad6831bb8747e9"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "ecf2e3dd23aec6eb99145836aff9d2d69a77b696864dbdada0fffe40ed85031e"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "6b133f2c83fc4a1742f20d62e2c9eeeb00f026eea41fb2cfb5ff393a9daa9218"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "5096832452aab1c409447ee19f9293012c60293fe1c88e5449988669d9bb850c"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "31e177d6c7d32e8cc75a2be2b4b6d757d1af161221d92cb23a5936fa444a0696"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "65042de8e5aee92dd26ca1f12b09634bf8b9ef72bc23fa1dd695501678e3a169"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "8246bd98a56eb2e7f19877a00ede9d4333f2174c3802dda45a1fadb13b4a443f"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "760edc44e70dbb03e72ea59f702eed9e66d1c8ff14305235074c7ff8b1af0bb9"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "0b3ed4f6dd293bb415349356700210a10d1510b9711acf451961a9d014eef2b4"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "08aab255dfd125a7c88df202f0f9d015400724d3a4c03d9823452c8efd7e5e31"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "0b68024832afe88623697969d871d35ecb6aa13f9335859852f931bd16376207"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "586b274481cd747c02d249b2c757e16f546a1425505092f207dae7b184342463"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "e5d67e5d02fa073f228ea8cd7911592729e1b4fe0c8274505ee69b2415e2e588"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "fa2ffd87d0e1cdc13f52eec1158a4fbf10898b7e798b013fff717bc7d3be5219"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "4f7fdc9dbe57f5bee8a6f23540c2a43b28af5cf48655a8c95b5a296677090de3"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "1cdd11ea2a6ae43bd025bf2c626e31c6ae7e598f9e76abf0edbee35c84d2259a"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "ee9506cc1e55c52e8c47de1c3b8d9c171a7bf011368b60e7b44d64bc9cfd6dde"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "e15f2698034396f4f56765713f4ea683d0766963c7967ff38d643a6d21b0fa07"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "935369690a56ca8b99633ae93062db83af15b0c5834d09eea9f2a650f5826503"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "14148fa100cdbab67672ff378cd19846a1c5705eafc7566d9b6a4681a1ca06eb"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "338f2f95bf5808effe7cfad4cc25da8ddc8063ddf8edb6ed64ff25130b3991ea"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "b79b10441856a9fac9d21184c8e02b579097ed7f73546c9f5768c4c6477620f8"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "45e5576d5bb3c0b229964e7889d45562164c0d58147ec0d6165e12fd6a71a73f"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "eb62faa2312f7e394f4916b03ecaa61932e36ff9c7d9f3f1028326948d240818"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "53280d23f5792d3f25fc4b76d36a204e3455c7be57b25cc55d1cb335a34ae028"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "36b89c4dd16ff204249f5678d99f5f2f3d5eafc092bd42c05890e42fabdc96e2"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "c89f675d723fc4d2116fa89302f1185456d9b7833a43096ebda9c2b4ffb5f7a6"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "6ab0db487dcfde9198e37f19ce6b0355e8f89909a8e4cb1ee154acf5711178a3"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "85496425a4976d92493110bb5dec00ef84d7c4bb470071fa471b98a0ccf2a19b"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "f301266bfe3e7de93526a6f80bb0e32891f26fdcc450e41cc7771383cb9b4f9f"
+      },
+      {
+        "first": 82,
+        "last": 82,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "ee35058767c08098535588895d1e2a56f11f46f233fef367f7a24a1bcec55906"
+      },
+      {
+        "first": 84,
+        "last": 84,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "d65f1e33763ff7ab78dc56bdfd1fbcd6a51203af4ef72f69e72bf6ce045486e7"
+      },
+      {
+        "first": 86,
+        "last": 86,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "1be503f3888256164f0b04f11c4f277f52a9e94da75d416d8983a9fabb9dc9a2"
+      },
+      {
+        "first": 88,
+        "last": 88,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "9c5faa5091bef94382f8c92550df14a941b0ede7a5dc859f07121c4101f6ba72"
+      },
+      {
+        "first": 90,
+        "last": 90,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "bd80a5f66117e65aeff007e33109812c28bc45a0ddacbc9f70c27b91dfa006e2"
+      },
+      {
+        "first": 92,
+        "last": 92,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "33e1d1df735364639a401ce12095be2286e401e13b81552fb55a99e7693135c5"
+      },
+      {
+        "first": 94,
+        "last": 94,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "d102397382d275f1e7d6be9a850898b2b2b2a0d1a9cd15d4f390793469d3052f"
+      },
+      {
+        "first": 96,
+        "last": 96,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "dae9e58a83bf97899f922874d79e06bec25dde54ebaffdd38e26de9386f9c5cb"
+      },
+      {
+        "first": 98,
+        "last": 98,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "30979258c2934d583e7d31f3e46d3a76d3b29ffe234bc311976439008b7df398"
+      },
+      {
+        "first": 100,
+        "last": 100,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "4e68c787d7398886689472eb4d7384a5913c1eb70f050115ecfa5f53ba7edf78"
+      },
+      {
+        "first": 102,
+        "last": 102,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "e799c78b45d06d4553bc84a085fc203f5efe8c9ffcb45b3f4a90356cf16d73dd"
+      },
+      {
+        "first": 104,
+        "last": 104,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "81b9c7a1d70702075d3be8a4eddbec363603a51e2a5c2dcfff1897278fe42b66"
+      },
+      {
+        "first": 106,
+        "last": 106,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "ff7359f3e20b1f261deff690b93c31194f12d62999e818969c2312166738f15f"
+      },
+      {
+        "first": 108,
+        "last": 108,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+      },
+      {
+        "first": 110,
+        "last": 110,
+        "owner": "guide-account-managing-user-account",
+        "sha256": "7a1718a3cc58b9857b9d014b1a18d3079f9e1351abfe90d4f864b6be42c34c9d"
+      },
+      {
+        "first": 112,
+        "last": 112,
+        "owner": "guide-account-find-accounts-by-description-substring-match",
+        "sha256": "343f6177aa797a733c834aae2d2fd5c18b784371c1af86e7de048b92ad54e4f0"
+      },
+      {
+        "first": 114,
+        "last": 114,
+        "owner": "guide-account-find-accounts-by-description-substring-match",
+        "sha256": "ede9d952833bfba0233af43caae7b73cd9ef432713e5bf6c677e6a4d7e3a5442"
+      },
+      {
+        "first": 116,
+        "last": 116,
+        "owner": "guide-account-find-accounts-by-description-substring-match",
+        "sha256": "0a8330ddb28b6744fcdd800cb52a399decbfe4c3cdc3e00e2f0c9fb4b853cb51"
+      },
+      {
+        "first": 118,
+        "last": 118,
+        "owner": "guide-account-find-accounts-by-description-substring-match",
+        "sha256": "26097ecadc660c0a06b4b563ac06fb6f49ded70aee0a75be0d50a3ea7935a398"
+      },
+      {
+        "first": 120,
+        "last": 120,
+        "owner": "guide-account-find-accounts-by-description-substring-match",
+        "sha256": "5e2b4c720300c29bfc107aa0caf70dfd1dcec0a2a7146cae6e5799dfad5e0b6d"
+      },
+      {
+        "first": 122,
+        "last": 122,
+        "owner": "guide-account-important-note",
+        "sha256": "5abf7fed754e44e3dfcc91b5732c637d53baea51e1d1178b864811ca918b09e3"
+      },
+      {
+        "first": 124,
+        "last": 124,
+        "owner": "guide-account-important-note",
+        "sha256": "64625769303d0521f17a31d49eb8dc0b8cdb088009dc923b81f13d51b89eb4d7"
+      },
+      {
+        "first": 126,
+        "last": 126,
+        "owner": "guide-account-important-note",
+        "sha256": "998f5d6e41939d4ebd23ce2df89c2bb5aa3ab53bc7331ab807e8ab6a6c9836de"
+      },
+      {
+        "first": 128,
+        "last": 128,
+        "owner": "guide-account-important-note",
+        "sha256": "fbdc99e491d63815ce67b652e37586d68d53c519a16c53b336b239657fc1c210"
+      },
+      {
+        "first": 130,
+        "last": 130,
+        "owner": "guide-account-important-note",
+        "sha256": "7e4e6dd474e9f497bd945a75d0b1165e3504a098b53b7de86bce9d6a9755969c"
+      },
+      {
+        "first": 132,
+        "last": 132,
+        "owner": "guide-account-important-note",
+        "sha256": "8d951300a4f85ad615a1fb82ea82c7aabf98dbe8d2a53325b5ff239840535d06"
+      },
+      {
+        "first": 134,
+        "last": 134,
+        "owner": "guide-account-important-note",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "open-ondemand": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "open-ondemand",
+        "sha256": "6e5467c24dacafa5d29ba737ea33d95007db4224c01b81b8c2abb00bf2f497c3"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "open-ondemand",
+        "sha256": "7554cc1ec83fa5350077fad4a39ed7ebb9db4270de46d72dbd5a4249a2c80bd6"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-open-ondemand-open-ondemand-on-tscc",
+        "sha256": "5b97fdbed6e658673f6837abbd8f4fe2b3f6d1d7855d8f1590ef5b70f2fbc25a"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-open-ondemand-open-ondemand-on-tscc",
+        "sha256": "22527c864eaeeb5065c92a2b55ac6ac15256e7188ff2fd0bd31ef9dd7f2787ef"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-open-ondemand-open-ondemand-on-tscc",
+        "sha256": "ade7d9adbc4ff61d921a25835e1066a97506f28eae666abe2ef5fc6eaf90a2ba"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-open-ondemand-open-ondemand-on-tscc",
+        "sha256": "aeb5b0a7748aea52773c8cf01de80568e6ba29f40bc2a32501b296e48df213d6"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-open-ondemand-logging-in-to-the-tscc-portal",
+        "sha256": "062f5be2ba30672395a29afc6a8c7610aedb57f55760a1ad14edf807f8208d89"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-open-ondemand-logging-in-to-the-tscc-portal",
+        "sha256": "5b3a672ed5d88144beba532538546f0920d1336fcb245c92db75890d179b968e"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-open-ondemand-logging-in-to-the-tscc-portal",
+        "sha256": "c358b57ebb60dabc6ee8e20166ca0acaf8037586ee2000f580f83d376811aaf2"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-open-ondemand-logging-in-to-the-tscc-portal",
+        "sha256": "0fc9cf2d2f287f90bf6d4f82baf38bd39182a0cee16540971f9ca051a6263f5f"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "be9067a58322802037b62165f296c204e05d6fedb905a38878ced0f7fac808d0"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "042afe29f9017245234110e46cd8ee0123c36b8b546d9dab856a6a91dc1f78d5"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "bd11080704e0411d44511171088775828286ee12df8b02f136a607a33174b755"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "a69ea02e089b3b192f0388da6570835bb2955f4cb1254f83de6b8496d18c131c"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "a1d20be87512d3475e79918d1d10e74c68757f6b031ba9ef838ac2f622ed6af7"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-open-ondemand-running-jupyter-on-tscc",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "citations": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "citations",
+        "sha256": "2bf60a3ea63a5850e3353dc7852a979e9a50b8e2467b2fcdfe618388a96b517c"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "citations",
+        "sha256": "d4139dbf3644a370ea97f49d6009c9c63a3dabc9fcc8450e3bc71b534e9c1fdd"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "guide-citations-citations--publications",
+        "sha256": "30aee47bb2fe840efd83d46e4783fd13ec681f93db9b57a2302ae367476fb715"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-citations-how-to-cite-the-tscc",
+        "sha256": "1d408384838b80402007d96f84dec051cd2941748e5bee182f246a3226ed2493"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-citations-how-to-cite-the-tscc",
+        "sha256": "ef2b599c599bb28a21460dedfc5d5692e4d6220c730c15702aa36adce4556eec"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-citations-example",
+        "sha256": "b9b5449b4e5cc2bf7390d309862a49a3dbf04030ec7257d36932125bd4e08256"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-citations-example",
+        "sha256": "c0895a18e4407976d97dc71171f0cebe46311939332ba844e53eced57dd19b12"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-citations-publications",
+        "sha256": "9a3e2c21270af3c40eab15f2b32e1ee7098960c43262638a858468756cb4b561"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-citations-publications",
+        "sha256": "da7d6d1edf60d658f21b161cb7ae41844effb9b09449d4808d0b5389e71d2c60"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-citations-publications",
+        "sha256": "cf5696627eaa2de35687379e217957be6939d4a36896e087b4813bc199076d96"
+      }
+    ],
+    "condo": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "condo",
+        "sha256": "497b838a7434998ecb324c9b66156dbe7f01cd7e2b447be33c581aafa582ee70"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "condo",
+        "sha256": "21c46bf1a7791f8759055807a539ac93ed78ac60a26eb9736dceae7e70a4d478"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "condo",
+        "sha256": "46912ced4637fdde87b27cfb092b41018d2a0fa89d5a9733463b415fb9cb7108"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "2848c25ebdf3695c0c2421f5781e6a39db82db07593dde17e5fa33d603ae9fd5"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "48e07fec90fbaf55eb6a8065c051ce63a607f8bb65c36985e58b9aac7994fef9"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "d76ef35b5a65fb7d9a1498203ef604e9436da2aa78dda1fa85b05a0d289bc4d2"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "51b057fc37ad405edcb2a15a670ae2f9e2b04b709367218797db7257dd3bc252"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "059717b8625976488f9ef1a509c14d1a1b8dc898aa5ec982e23d844fcdef6b24"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-condo-tscc-condo-computing-program",
+        "sha256": "8d951300a4f85ad615a1fb82ea82c7aabf98dbe8d2a53325b5ff239840535d06"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-condo-compute-resources-available-for-purchase",
+        "sha256": "f9f738b24fe9c68baba7efcd2b7b6e7588137626981355f828b4d77c7a13d4fe"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-condo-compute-resources-available-for-purchase",
+        "sha256": "221bda18e7d719e4b2d130fd39286170cd6c5c4fb78510f90056d48e830c3973"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-condo-compute-resources-available-for-purchase",
+        "sha256": "fe85bfaefdf6b023261303044e402041e040754637738aade6487506335b5236"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-condo-cpu",
+        "sha256": "ded5e764780c930cd0e1fdbbb0dec34e303f89a499cc7b4f9498b85ab657d075"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-condo-cpu",
+        "sha256": "901b468b159782b96d557dff77834017344ca870f53dfc41981f38ca735fb591"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-condo-gpu",
+        "sha256": "91f7e276f27a0ae4a867e7b4befc87fc05a1ed495212e1d4f09f3557cd670cf6"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-condo-gpu",
+        "sha256": "e2177bba0362276115cd7cd078f057bd715257e0b7651b0cacb88dffa549736e"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-condo-gpu",
+        "sha256": "57090eb4affbbfe6722d92b3410d2457567734d1abe8122a4b6f00cc07b10000"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-condo-service-fees",
+        "sha256": "65444cec38d48d4ba2a2abf48b8682f24d5bfb0b22f33eee2911dece237b7f04"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-condo-service-fees",
+        "sha256": "4fb2a16a51630fddd920133f987427c93b2d50427ca0f773595f4416484e4eec"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-condo-service-fees",
+        "sha256": "23a88edcc0a77e183649b750ad098d47d66446c65ef8f0cb327016450278665a"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-condo-service-fees",
+        "sha256": "e8bfee374e9437e3d58f84cd7339991295c6b2496a03e5607916e4b8d90093fb"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5ff8bb00158bd21c385b06b3c1d32c9815d1db8c99696329fbd2be5b8ac87bf2"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5f903614459e0402ac77e2161273a0f290d803f0d1b56fed795ea890fb86ac05"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b3292002c9f1d38ac28a9bf727f6bf90f91184e80ac7ecfba273a8612cbcff"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b1765ea479de5da17392b7464083ea068db0e2ead6d768bfed18344a33f8e8"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "c8a0c4b0f2f6613ba1a1014823962e4d6cada75099434bac5e1f81dbf0bdd9f7"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "cf239029faab1bc66a5f85cb2c00abce618eac51d205141dcf5db2aa9c559456"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-condo-warranty",
+        "sha256": "cb38c99ad028e5392d80f2b291db93b628935f7b322b8a423ec6ae199fe60451"
+      },
+      {
+        "first": 62,
+        "last": 62,
+        "owner": "guide-condo-warranty",
+        "sha256": "17e71134fd1581e905069342b7f24d7fae448eb5e9936291bfe6252d8149a58b"
+      },
+      {
+        "first": 64,
+        "last": 64,
+        "owner": "guide-condo-time-sharing-on-condo-nodes",
+        "sha256": "628ec7a199f2b016bebb0af5b1124cd67b94985d1865dfc3e96fe470067f5ffe"
+      },
+      {
+        "first": 66,
+        "last": 66,
+        "owner": "guide-condo-time-sharing-on-condo-nodes",
+        "sha256": "a1d0b5c54d5b0e501e9ec04d61efdbc78ff998476e65943c4ae48db56547679d"
+      },
+      {
+        "first": 68,
+        "last": 68,
+        "owner": "guide-condo-time-sharing-on-condo-nodes",
+        "sha256": "877735a09b1cd6c2ae928396e628092b877c7556ba0c0c7e2dc24b5653df30c7"
+      },
+      {
+        "first": 70,
+        "last": 70,
+        "owner": "guide-condo-time-sharing-on-condo-nodes",
+        "sha256": "bb9212cf2260f465172ce19d1fead2d00006f6eb3f61f4f9d8ab242ad189b619"
+      },
+      {
+        "first": 72,
+        "last": 72,
+        "owner": "guide-condo-join-the-condo-program",
+        "sha256": "9954a40f94657aed5328eaa2fe9efdf0c46ff2704c2fb38c33b14f57e08f39bd"
+      },
+      {
+        "first": 74,
+        "last": 74,
+        "owner": "guide-condo-join-the-condo-program",
+        "sha256": "be23d8e03cbc8bb2f1f70b7ed2f1e2d38ced5b98d2b77bb5033f07f644bc5427"
+      },
+      {
+        "first": 76,
+        "last": 76,
+        "owner": "guide-condo-join-the-condo-program",
+        "sha256": "8ad133854fa99a4fa5089f50ef92265804df88834d9688ce97ba38f5582c422c"
+      },
+      {
+        "first": 78,
+        "last": 78,
+        "owner": "guide-condo-join-the-condo-program",
+        "sha256": "a9d2fe7afd439eee92775e34571cfd32b35b429e6508288e5139396fa915dd10"
+      },
+      {
+        "first": 80,
+        "last": 80,
+        "owner": "guide-condo-join-the-condo-program",
+        "sha256": "378637ad9746644089e512660077570545f7c01dda1d963c9c146f7f156c376a"
+      }
+    ],
+    "hotel": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "hotel",
+        "sha256": "f559d35a85f41c15d3352d28b4aaa7025a5e2931de4ea62a2f1eda15259ed290"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "hotel",
+        "sha256": "21c46bf1a7791f8759055807a539ac93ed78ac60a26eb9736dceae7e70a4d478"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "hotel",
+        "sha256": "46912ced4637fdde87b27cfb092b41018d2a0fa89d5a9733463b415fb9cb7108"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "guide-hotel-tscc-hotel-computing-program",
+        "sha256": "f7831b085449ab6feb16d7745bbdb7bc8dc23e8155f83b783dfd39b22c3d7261"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-hotel-tscc-hotel-computing-program",
+        "sha256": "c7c45a913fab98efbf25fe5b9b9fe672ed0db210be5753b38b240d2c130878e2"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-hotel-tscc-hotel-computing-program",
+        "sha256": "059717b8625976488f9ef1a509c14d1a1b8dc898aa5ec982e23d844fcdef6b24"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-hotel-tscc-hotel-computing-program",
+        "sha256": "8d951300a4f85ad615a1fb82ea82c7aabf98dbe8d2a53325b5ff239840535d06"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-hotel-compute-resources-available-for-purchase",
+        "sha256": "30025780d1d5a2e353a227b878c588bdc23cf11d5f85601fca4fe542a98b2e34"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-hotel-compute-resources-available-for-purchase",
+        "sha256": "66d61076b7bee8b6b13e077daf7908fe5bbe75ae1cef1e7c725543c94d8aa1fe"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-hotel-compute-resources-available-for-purchase",
+        "sha256": "57090eb4affbbfe6722d92b3410d2457567734d1abe8122a4b6f00cc07b10000"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-hotel-compute-resources-available-for-purchase",
+        "sha256": "d54f2f8cffdf888313adf0db19b57352c69dd86afdc8e82e305b76a6355f3e4b"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5ff8bb00158bd21c385b06b3c1d32c9815d1db8c99696329fbd2be5b8ac87bf2"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5f903614459e0402ac77e2161273a0f290d803f0d1b56fed795ea890fb86ac05"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b3292002c9f1d38ac28a9bf727f6bf90f91184e80ac7ecfba273a8612cbcff"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b1765ea479de5da17392b7464083ea068db0e2ead6d768bfed18344a33f8e8"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "c8a0c4b0f2f6613ba1a1014823962e4d6cada75099434bac5e1f81dbf0bdd9f7"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-hotel-join-the-hotel-program",
+        "sha256": "eb0f4f0cdefdd9a4d16a1047249926a4ae237599f17b1f1d476c93688d9ccf9e"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-hotel-join-the-hotel-program",
+        "sha256": "241df343bee55e33611297ee5b2cf016a6136f5fc58538281d0979a0eef09ad2"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-hotel-join-the-hotel-program",
+        "sha256": "84338cffebd8c629b57248999b0772899573fd162b4033c3ecf5fc995b896c1b"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-hotel-join-the-hotel-program",
+        "sha256": "98ff2b05e2edd584c000ca48a2a49e98f11eebcfa3ed5cde08682647f19bd644"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-hotel-join-the-hotel-program",
+        "sha256": "398374d6d133c22cfddaf35b1cae31fda973727acbd5d4841f454da4a2453fab"
+      }
+    ],
+    "nist-800-171": [
+      {
+        "first": 1,
+        "last": 4,
+        "owner": "nist-800-171",
+        "sha256": "944c66d365b508f82c79216ea5b766e641db1c9240b923ee4427a6d5516a5fae"
+      },
+      {
+        "first": 6,
+        "last": 6,
+        "owner": "nist-800-171",
+        "sha256": "46912ced4637fdde87b27cfb092b41018d2a0fa89d5a9733463b415fb9cb7108"
+      },
+      {
+        "first": 8,
+        "last": 8,
+        "owner": "nist-800-171",
+        "sha256": "96010ce37fc294b9d17318853ccc2515ff12e43cab7e74894757bd4a1762cf76"
+      },
+      {
+        "first": 10,
+        "last": 10,
+        "owner": "nist-800-171",
+        "sha256": "19ad4c84b05500ad296f5228cc1a1f191124224728bf1f16886c7c8dd49c037e"
+      },
+      {
+        "first": 12,
+        "last": 12,
+        "owner": "guide-nist-800-171-who-should-use-this-environment",
+        "sha256": "92396d35444336da05cbd736efdf886c5dff1713d0b5c0a5d40fd91e85ba56a3"
+      },
+      {
+        "first": 14,
+        "last": 14,
+        "owner": "guide-nist-800-171-who-should-use-this-environment",
+        "sha256": "889780a563ab7d2b115988499fd5a0619ccbeeb383c860010921d05f3e53edf8"
+      },
+      {
+        "first": 16,
+        "last": 16,
+        "owner": "guide-nist-800-171-how-to-request-access",
+        "sha256": "b9e777fb111154434e1206be4092ff41e40eeaa0121481aa0867457c6e8ebf6c"
+      },
+      {
+        "first": 18,
+        "last": 18,
+        "owner": "guide-nist-800-171-how-to-request-access",
+        "sha256": "f07b33141017c4ea05bcb2edd126a5c6ea6af7c5176290b790b30b1836235fed"
+      },
+      {
+        "first": 20,
+        "last": 20,
+        "owner": "guide-nist-800-171-how-to-request-access",
+        "sha256": "fd393f8cdf227c92b0a574aa6e7826b924d0c617a7a0b3a901ef97098420788c"
+      },
+      {
+        "first": 22,
+        "last": 22,
+        "owner": "guide-nist-800-171-how-to-request-access",
+        "sha256": "300b8a2574104723b4b250003b9fb4289bf07d399645b7c781842220351d691e"
+      },
+      {
+        "first": 24,
+        "last": 24,
+        "owner": "guide-nist-800-171-available-usage-models",
+        "sha256": "19994d37ecdf0db4e2851697c63b099a6106fa072cf80d0048e1b44da84fb282"
+      },
+      {
+        "first": 26,
+        "last": 26,
+        "owner": "guide-nist-800-171-available-usage-models",
+        "sha256": "545f294d30c8c7159f893dc7e3d8967d717b9f57a4bc064f560a40da6b865153"
+      },
+      {
+        "first": 28,
+        "last": 28,
+        "owner": "guide-nist-800-171-available-usage-models",
+        "sha256": "e360fbf5b55bbf0b74fa38cc6dd5b6928c186fe3c530972715ed085632162ad7"
+      },
+      {
+        "first": 30,
+        "last": 30,
+        "owner": "guide-nist-800-171-rates",
+        "sha256": "147423788543ce0d6c8cd267ae6e712441a08ec0064a0906765b40807f36a46c"
+      },
+      {
+        "first": 32,
+        "last": 32,
+        "owner": "guide-nist-800-171-rates",
+        "sha256": "059717b8625976488f9ef1a509c14d1a1b8dc898aa5ec982e23d844fcdef6b24"
+      },
+      {
+        "first": 34,
+        "last": 34,
+        "owner": "guide-nist-800-171-rates",
+        "sha256": "1c9383cfb91cf2d241b29c038b2ac2b5b773d05980da11d816337b9a6a546c2c"
+      },
+      {
+        "first": 36,
+        "last": 36,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5ff8bb00158bd21c385b06b3c1d32c9815d1db8c99696329fbd2be5b8ac87bf2"
+      },
+      {
+        "first": 38,
+        "last": 38,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "5f903614459e0402ac77e2161273a0f290d803f0d1b56fed795ea890fb86ac05"
+      },
+      {
+        "first": 40,
+        "last": 40,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b3292002c9f1d38ac28a9bf727f6bf90f91184e80ac7ecfba273a8612cbcff"
+      },
+      {
+        "first": 42,
+        "last": 42,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "11b1765ea479de5da17392b7464083ea068db0e2ead6d768bfed18344a33f8e8"
+      },
+      {
+        "first": 44,
+        "last": 44,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "c8a0c4b0f2f6613ba1a1014823962e4d6cada75099434bac5e1f81dbf0bdd9f7"
+      },
+      {
+        "first": 46,
+        "last": 46,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+      },
+      {
+        "first": 48,
+        "last": 48,
+        "owner": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "sha256": "23a88edcc0a77e183649b750ad098d47d66446c65ef8f0cb327016450278665a"
+      },
+      {
+        "first": 50,
+        "last": 50,
+        "owner": "guide-nist-800-171-onboarding-process",
+        "sha256": "aaebd99376112bbabd6383e5d0d0355efc11de0ecef959350e64af87ce2c2a9f"
+      },
+      {
+        "first": 52,
+        "last": 52,
+        "owner": "guide-nist-800-171-onboarding-process",
+        "sha256": "c512452b46d9cc79f5fd29a00ea7c56a26c56e89d37280113c8737c135821c65"
+      },
+      {
+        "first": 54,
+        "last": 54,
+        "owner": "guide-nist-800-171-onboarding-process",
+        "sha256": "8a5375b61a8e7a9ab7467d493a8b983e5fed6da8b0cfb44481f7621fa0b67a93"
+      },
+      {
+        "first": 56,
+        "last": 56,
+        "owner": "guide-nist-800-171-questions",
+        "sha256": "60cc6f1a0163ec5db1883d378e359be39ad4efa513fa05f14cd526a4e8debd0e"
+      },
+      {
+        "first": 58,
+        "last": 58,
+        "owner": "guide-nist-800-171-questions",
+        "sha256": "2300ce0e1965e3ca05e018ed62fd6f335dd10c911e9c02ed49a98133854a3a8d"
+      },
+      {
+        "first": 60,
+        "last": 60,
+        "owner": "guide-nist-800-171-questions",
+        "sha256": "a49b464314f251f4dd0a306e14cf6a8c4446bc536d7b63dda349de034d96a209"
+      }
+    ]
+  },
+  "legacy": {
+    "/system/": {
+      "section": "system",
+      "fragments": {
+        "narrow-wysiwyg-1": "narrow-wysiwyg-1",
+        "narrow-wysiwyg-2": "narrow-wysiwyg-2",
+        "technical-summary": "guide-system-technical-summary",
+        "system-information": "guide-system-system-information",
+        "hardware-specifications": "guide-system-hardware-specifications",
+        "available-nodes-at-tscc": "guide-system-available-nodes-at-tscc"
+      }
+    },
+    "/access/": {
+      "section": "access",
+      "fragments": {
+        "narrow-wysiwyg-3": "narrow-wysiwyg-3",
+        "acceptable-use-policy": "guide-access-acceptable-use-policy",
+        "acceptable-use-policy-for-cuicad--nist-800-171compliant-operations": "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+        "getting-a-trial-account": "guide-access-getting-a-trial-account",
+        "joining-the-condo-program": "guide-access-joining-the-condo-program",
+        "joining-the-hotel-program": "guide-access-joining-the-hotel-program",
+        "logging-in-for-general-use": "guide-access-logging-in-for-general-use",
+        "logging-in-to-the-cuinist-sp-800-171-compliant-environment": "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
+        "set-up-multiplexing-for-tscc-host": "guide-access-set-up-multiplexing-for-tscc-host",
+        "linux-or-mac": "guide-access-linux-or-mac",
+        "windows": "guide-access-windows"
+      }
+    },
+    "/storage/": {
+      "section": "storage",
+      "fragments": {
+        "narrow-wysiwyg-4": "narrow-wysiwyg-4",
+        "tscc-file-system": "guide-storage-tscc-file-system",
+        "home-file-system-overview": "guide-storage-home-file-system-overview",
+        "location-and-environment-variable": "guide-storage-location-and-environment-variable",
+        "storage-limitations-and-quota": "guide-storage-storage-limitations-and-quota",
+        "what-to-store-in-the-home-directory": "guide-storage-what-to-store-in-the-home-directory",
+        "what-not-to-do": "guide-storage-what-not-to-do",
+        "parallel-lustre-file-system": "guide-storage-parallel-lustre-file-system",
+        "project-storage-and-local-scratch": "guide-storage-project-storage-and-local-scratch",
+        "node-local-nvme-based-scratch-file-system": "guide-storage-node-local-nvme-based-scratch-file-system",
+        "data-transfer-fromto-external-sources": "guide-storage-data-transfer-fromto-external-sources"
+      }
+    },
+    "/software/": {
+      "section": "software",
+      "fragments": {
+        "narrow-wysiwyg-5": "narrow-wysiwyg-5",
+        "tscc-software": "guide-software-tscc-software",
+        "installed-and-supported-software": "guide-software-installed-and-supported-software",
+        "singularity": "guide-software-singularity",
+        "requesting-additional-software": "guide-software-requesting-additional-software",
+        "environment-modules": "guide-software-environment-modules",
+        "default-modules": "guide-software-default-modules",
+        "upgraded-software-stack": "guide-software-upgraded-software-stack",
+        "upgraded-environment-modules": "guide-software-upgraded-environment-modules",
+        "useful-modules-commands": "guide-software-useful-modules-commands",
+        "loading-and-unloading-modules": "guide-software-loading-and-unloading-modules",
+        "searching-for-a-particular-package": "guide-software-searching-for-a-particular-package",
+        "compiling-codes": "guide-software-compiling-codes",
+        "using-the-intel-compilers": "guide-software-using-the-intel-compilers",
+        "using-the-pgi-compilers": "guide-software-using-the-pgi-compilers",
+        "using-the-gnu-compiler": "guide-software-using-the-gnu-compiler",
+        "notes-and-hints": "guide-software-notes-and-hints"
+      }
+    },
+    "/jobs/allocations/": {
+      "section": "allocations",
+      "fragments": {
+        "narrow-wysiwyg-6": "narrow-wysiwyg-6",
+        "cwos": "guide-allocations-cwos",
+        "running-jobs": "guide-allocations-running-jobs",
+        "allocations": "guide-allocations-allocations",
+        "hotel-allocation": "guide-allocations-hotel-allocation",
+        "condo-allocation": "guide-allocations-condo-allocation",
+        "checking-available-allocations": "guide-allocations-checking-available-allocations",
+        "partitions": "guide-allocations-partitions",
+        "quality-of-service-qos": "guide-allocations-quality-of-service-qos",
+        "how-to-specify-partitions-and-qos-in-your-job-script": "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+        "cpu-nodes": "guide-allocations-cpu-nodes",
+        "gpu-nodes": "guide-allocations-gpu-nodes",
+        "job-charging-in-condo": "guide-allocations-job-charging-in-condo",
+        "calculation": "guide-allocations-calculation",
+        "result": "guide-allocations-result",
+        "job-charging-in-hotel": "guide-allocations-job-charging-in-hotel",
+        "total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60": "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+        "calculation-1": "guide-allocations-calculation-1"
+      }
+    },
+    "/jobs/submit/": {
+      "section": "submit-jobs",
+      "fragments": {
+        "running-jobs-in-tscc": "guide-submit-jobs-running-jobs-in-tscc",
+        "slurm-job-partition": "guide-submit-jobs-slurm-job-partition",
+        "slurm-job-quality-of-service-qos": "guide-submit-jobs-slurm-job-quality-of-service-qos",
+        "checking-available-quality-of-service": "guide-submit-jobs-checking-available-quality-of-service",
+        "hotel-qos-configuration": "guide-submit-jobs-hotel-qos-configuration",
+        "condo-qos-configuration": "guide-submit-jobs-condo-qos-configuration",
+        "hcq-hcp-and-hca-qos-configuration": "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+        "multi-category-security-mcs-labelling": "guide-submit-jobs-multi-category-security-mcs-labelling",
+        "using-srun-for-interactive-job-submission": "guide-submit-jobs-using-srun-for-interactive-job-submission",
+        "example-requesting-a-compute-node": "guide-submit-jobs-example-requesting-a-compute-node",
+        "gpu-jobs": "guide-submit-jobs-gpu-jobs",
+        "submitting-batch-jobs-using-sbatch": "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+        "examples": "guide-submit-jobs-examples",
+        "example-1-submitting-to-hotel-partition": "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+        "example-2-submitting-to-hotel-gpu-partition": "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+        "example-3-openmp-job": "guide-submit-jobs-example-3-openmp-job",
+        "breakdown-of-the-script": "guide-submit-jobs-breakdown-of-the-script",
+        "example-4-gpu-job": "guide-submit-jobs-example-4-gpu-job",
+        "example-application-scripts": "guide-submit-jobs-example-application-scripts",
+        "important-note-on-submitting-jobs": "guide-submit-jobs-important-note-on-submitting-jobs",
+        "checking-job-status": "guide-submit-jobs-checking-job-status",
+        "canceling-jobs": "guide-submit-jobs-canceling-jobs",
+        "information-on-the-partitions": "guide-submit-jobs-information-on-the-partitions",
+        "checking-available-allocation": "guide-submit-jobs-checking-available-allocation"
+      }
+    },
+    "/jobs/slurm/": {
+      "section": "slurm",
+      "fragments": {
+        "narrow-wysiwyg-8": "narrow-wysiwyg-8",
+        "common-commands-in-slurm": "guide-slurm-common-commands-in-slurm",
+        "tscc-usage-monitoring-with-slurm": "guide-slurm-tscc-usage-monitoring-with-slurm"
+      }
+    },
+    "/account/": {
+      "section": "account",
+      "fragments": {
+        "narrow-wysiwyg-7": "narrow-wysiwyg-7",
+        "cwos": "guide-account-cwos",
+        "tscc_client_2": "guide-account-tscc_client_2",
+        "managing-user-account": "guide-account-managing-user-account",
+        "find-accounts-by-description-substring-match": "guide-account-find-accounts-by-description-substring-match",
+        "important-note": "guide-account-important-note"
+      }
+    },
+    "/open-ondemand/": {
+      "section": "open-ondemand",
+      "fragments": {
+        "narrow-wysiwyg-9": "narrow-wysiwyg-9",
+        "open-ondemand-on-tscc": "guide-open-ondemand-open-ondemand-on-tscc",
+        "logging-in-to-the-tscc-portal": "guide-open-ondemand-logging-in-to-the-tscc-portal",
+        "running-jupyter-on-tscc": "guide-open-ondemand-running-jupyter-on-tscc"
+      }
+    },
+    "/citations/": {
+      "section": "citations",
+      "fragments": {
+        "narrow-wysiwyg-10": "narrow-wysiwyg-10",
+        "citations--publications": "guide-citations-citations--publications",
+        "how-to-cite-the-tscc": "guide-citations-how-to-cite-the-tscc",
+        "example": "guide-citations-example",
+        "publications": "guide-citations-publications"
+      }
+    },
+    "/condo/": {
+      "section": "condo",
+      "fragments": {
+        "narrow-wysiwyg-1": "guide-condo-narrow-wysiwyg-1",
+        "narrow-wysiwyg-2": "guide-condo-narrow-wysiwyg-2",
+        "cpu": "guide-condo-cpu",
+        "gpu": "guide-condo-gpu",
+        "narrow-wysiwyg-3": "guide-condo-narrow-wysiwyg-3",
+        "narrow-wysiwyg-4": "guide-condo-narrow-wysiwyg-4",
+        "narrow-wysiwyg-6": "guide-condo-narrow-wysiwyg-6",
+        "tscc-condo-computing-program": "guide-condo-tscc-condo-computing-program",
+        "compute-resources-available-for-purchase": "guide-condo-compute-resources-available-for-purchase",
+        "service-fees": "guide-condo-service-fees",
+        "indirect-costs-idc-for-uc-san-diego-users": "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+        "warranty": "guide-condo-warranty",
+        "time-sharing-on-condo-nodes": "guide-condo-time-sharing-on-condo-nodes",
+        "join-the-condo-program": "guide-condo-join-the-condo-program"
+      }
+    },
+    "/hotel/": {
+      "section": "hotel",
+      "fragments": {
+        "narrow-wysiwyg-1": "guide-hotel-narrow-wysiwyg-1",
+        "narrow-wysiwyg-2": "guide-hotel-narrow-wysiwyg-2",
+        "narrow-wysiwyg-3": "guide-hotel-narrow-wysiwyg-3",
+        "tscc-hotel-computing-program": "guide-hotel-tscc-hotel-computing-program",
+        "compute-resources-available-for-purchase": "guide-hotel-compute-resources-available-for-purchase",
+        "indirect-costs-idc-for-uc-san-diego-users": "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+        "join-the-hotel-program": "guide-hotel-join-the-hotel-program"
+      }
+    },
+    "/nist-800-171/": {
+      "section": "nist-800-171",
+      "fragments": {
+        "narrow-wysiwyg-1": "guide-nist-800-171-narrow-wysiwyg-1",
+        "narrow-wysiwyg-2": "guide-nist-800-171-narrow-wysiwyg-2",
+        "narrow-wysiwyg-4": "guide-nist-800-171-narrow-wysiwyg-4",
+        "who-should-use-this-environment": "guide-nist-800-171-who-should-use-this-environment",
+        "how-to-request-access": "guide-nist-800-171-how-to-request-access",
+        "available-usage-models": "guide-nist-800-171-available-usage-models",
+        "rates": "guide-nist-800-171-rates",
+        "indirect-costs-idc-for-uc-san-diego-users": "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+        "onboarding-process": "guide-nist-800-171-onboarding-process",
+        "questions": "guide-nist-800-171-questions"
+      }
+    }
+  },
+  "rootIds": [
+    "guide-title",
+    "guide-contents",
+    "system",
+    "narrow-wysiwyg-1",
+    "guide-system-technical-summary",
+    "narrow-wysiwyg-2",
+    "guide-system-system-information",
+    "guide-system-hardware-specifications",
+    "guide-system-available-nodes-at-tscc",
+    "access",
+    "narrow-wysiwyg-3",
+    "guide-access-acceptable-use-policy",
+    "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+    "guide-access-getting-a-trial-account",
+    "guide-access-joining-the-condo-program",
+    "guide-access-joining-the-hotel-program",
+    "guide-access-logging-in-for-general-use",
+    "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
+    "guide-access-set-up-multiplexing-for-tscc-host",
+    "guide-access-linux-or-mac",
+    "guide-access-windows",
+    "storage",
+    "narrow-wysiwyg-4",
+    "guide-storage-tscc-file-system",
+    "guide-storage-home-file-system-overview",
+    "guide-storage-location-and-environment-variable",
+    "guide-storage-storage-limitations-and-quota",
+    "guide-storage-what-to-store-in-the-home-directory",
+    "guide-storage-what-not-to-do",
+    "guide-storage-parallel-lustre-file-system",
+    "guide-storage-project-storage-and-local-scratch",
+    "guide-storage-node-local-nvme-based-scratch-file-system",
+    "guide-storage-data-transfer-fromto-external-sources",
+    "software",
+    "narrow-wysiwyg-5",
+    "guide-software-tscc-software",
+    "guide-software-installed-and-supported-software",
+    "guide-software-singularity",
+    "guide-software-requesting-additional-software",
+    "guide-software-environment-modules",
+    "guide-software-default-modules",
+    "guide-software-upgraded-software-stack",
+    "guide-software-upgraded-environment-modules",
+    "guide-software-useful-modules-commands",
+    "guide-software-loading-and-unloading-modules",
+    "guide-software-searching-for-a-particular-package",
+    "guide-software-compiling-codes",
+    "guide-software-using-the-intel-compilers",
+    "guide-software-using-the-pgi-compilers",
+    "guide-software-using-the-gnu-compiler",
+    "guide-software-notes-and-hints",
+    "allocations",
+    "narrow-wysiwyg-6",
+    "guide-allocations-running-jobs",
+    "guide-allocations-allocations",
+    "guide-allocations-hotel-allocation",
+    "guide-allocations-condo-allocation",
+    "guide-allocations-cwos",
+    "guide-allocations-checking-available-allocations",
+    "guide-allocations-partitions",
+    "guide-allocations-quality-of-service-qos",
+    "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+    "guide-allocations-cpu-nodes",
+    "guide-allocations-gpu-nodes",
+    "guide-allocations-job-charging-in-condo",
+    "guide-allocations-calculation",
+    "guide-allocations-result",
+    "guide-allocations-job-charging-in-hotel",
+    "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+    "guide-allocations-calculation-1",
+    "submit-jobs",
+    "guide-submit-jobs-running-jobs-in-tscc",
+    "guide-submit-jobs-slurm-job-partition",
+    "guide-submit-jobs-slurm-job-quality-of-service-qos",
+    "guide-submit-jobs-checking-available-quality-of-service",
+    "guide-submit-jobs-hotel-qos-configuration",
+    "guide-submit-jobs-condo-qos-configuration",
+    "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+    "guide-submit-jobs-multi-category-security-mcs-labelling",
+    "guide-submit-jobs-using-srun-for-interactive-job-submission",
+    "guide-submit-jobs-example-requesting-a-compute-node",
+    "guide-submit-jobs-gpu-jobs",
+    "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+    "guide-submit-jobs-examples",
+    "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+    "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+    "guide-submit-jobs-example-3-openmp-job",
+    "guide-submit-jobs-breakdown-of-the-script",
+    "guide-submit-jobs-example-4-gpu-job",
+    "guide-submit-jobs-example-application-scripts",
+    "guide-submit-jobs-important-note-on-submitting-jobs",
+    "guide-submit-jobs-checking-job-status",
+    "guide-submit-jobs-canceling-jobs",
+    "guide-submit-jobs-information-on-the-partitions",
+    "guide-submit-jobs-checking-available-allocation",
+    "slurm",
+    "narrow-wysiwyg-8",
+    "guide-slurm-common-commands-in-slurm",
+    "guide-slurm-tscc-usage-monitoring-with-slurm",
+    "account",
+    "narrow-wysiwyg-7",
+    "guide-account-managing-user-account",
+    "guide-account-cwos",
+    "guide-account-find-accounts-by-description-substring-match",
+    "guide-account-tscc_client_2",
+    "guide-account-important-note",
+    "open-ondemand",
+    "narrow-wysiwyg-9",
+    "guide-open-ondemand-open-ondemand-on-tscc",
+    "guide-open-ondemand-logging-in-to-the-tscc-portal",
+    "guide-open-ondemand-running-jupyter-on-tscc",
+    "citations",
+    "narrow-wysiwyg-10",
+    "guide-citations-citations--publications",
+    "guide-citations-how-to-cite-the-tscc",
+    "guide-citations-example",
+    "guide-citations-publications",
+    "condo",
+    "guide-condo-narrow-wysiwyg-1",
+    "guide-condo-tscc-condo-computing-program",
+    "guide-condo-narrow-wysiwyg-2",
+    "guide-condo-compute-resources-available-for-purchase",
+    "guide-condo-cpu",
+    "guide-condo-gpu",
+    "guide-condo-narrow-wysiwyg-3",
+    "guide-condo-service-fees",
+    "guide-condo-narrow-wysiwyg-4",
+    "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+    "guide-condo-narrow-wysiwyg-6",
+    "guide-condo-warranty",
+    "guide-condo-time-sharing-on-condo-nodes",
+    "guide-condo-join-the-condo-program",
+    "hotel",
+    "guide-hotel-narrow-wysiwyg-1",
+    "guide-hotel-tscc-hotel-computing-program",
+    "guide-hotel-narrow-wysiwyg-2",
+    "guide-hotel-compute-resources-available-for-purchase",
+    "guide-hotel-narrow-wysiwyg-3",
+    "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+    "guide-hotel-join-the-hotel-program",
+    "nist-800-171",
+    "guide-nist-800-171-narrow-wysiwyg-1",
+    "guide-nist-800-171-who-should-use-this-environment",
+    "guide-nist-800-171-how-to-request-access",
+    "guide-nist-800-171-available-usage-models",
+    "guide-nist-800-171-rates",
+    "guide-nist-800-171-narrow-wysiwyg-2",
+    "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+    "guide-nist-800-171-narrow-wysiwyg-4",
+    "guide-nist-800-171-onboarding-process",
+    "guide-nist-800-171-questions"
+  ],
+  "rendered": {
+    "system": {
+      "scripts": [],
+      "tables": [
+        " ",
+        " Condo ",
+        " Hotel ",
+        " CPU node[2] ",
+        " Gold[1] Intel Xeon Gold 36-core 256GB ",
+        " Platinum[1] Intel Xeon Platinum 64-core 1 TB ",
+        " Intel Xeon Gold 28-core , 196 GB "
+      ],
+      "images": [
+        "TSCC topology. Users connect to login nodes, and Slurm schedules the Condo and Hotel clusters. Their 25G switches and shared storage connect through a 100G switch and the SDSC data center core to the campus network and Internet2/CENIC."
+      ],
+      "proseSha256": "af71be817af88edba8ad8f38135cc6c503afc28534850ead3d7ff673c082c12a"
+    },
+    "access": {
+      "scripts": [
+        "#TSCC Account\n  Host tscc\n\n  HostName login.tscc.sdsc.edu\n  User YOUR_USER_NAME\n  ControlPath ~/.ssh/%r@%h:%p\n         ControlMaster auto\n         ControlPersist 10"
+      ],
+      "tables": [],
+      "images": [
+        "In PuTTY, select the saved TSCC session, choose Load, and then open the SSH settings category.",
+        "PuTTY SSH settings showing the connection sharing option.",
+        "PuTTY Session screen for saving the updated connection settings."
+      ],
+      "proseSha256": "655e2369113c3558634e3ef919e2b60d940278a411399f6c40d6eb09f0d36802"
+    },
+    "storage": {
+      "scripts": [],
+      "tables": [],
+      "images": [],
+      "proseSha256": "06e4231c0d57c80ba380d95737f450355c26e33720807a5bb5c4703cd530838a"
+    },
+    "software": {
+      "scripts": [],
+      "tables": [
+        " Command ",
+        " Description ",
+        " module list ",
+        " List the modules that are currently loaded ",
+        " module avail ",
+        " List the modules that are available in environment ",
+        " module spider ",
+        " List of the modules and extensions currently available ",
+        " module display <module_name> ",
+        " Show the environment variables used by <module name> and how they are affected ",
+        " module unload <module name> ",
+        " Remove <module name> from the environment ",
+        " module load <module name> ",
+        " Load <module name> into the environment ",
+        " module swap <module one> <module two> ",
+        " Replace <module one> with <module two> in the environment ",
+        "  ",
+        " Serial ",
+        " MPI ",
+        " OpenMP ",
+        " MPI+OpenMP ",
+        " Fortran ",
+        " ifort ",
+        " mpif90 ",
+        " ifort -qopenmp ",
+        " mpif90 -qopenmp ",
+        " C ",
+        " icc ",
+        " mpicc ",
+        " icc -qopenmp ",
+        " mpicc -qopenmp ",
+        " C++ ",
+        " icpc ",
+        " mpicxx ",
+        " icpc -qopenmp ",
+        " mpicxx –qopenmp ",
+        "  ",
+        " Serial ",
+        " MPI ",
+        " OpenMP ",
+        " MPI+OpenMP ",
+        " Fortran ",
+        " pgf90 ",
+        " mpif90 ",
+        " pgf90 -mp ",
+        " mpif90 -mp ",
+        " C ",
+        " pgcc ",
+        " mpicc ",
+        " pgcc -mp ",
+        " mpicc -mp ",
+        " C++ ",
+        " pgCC ",
+        " mpicxx ",
+        " pgCC -mp ",
+        " mpicxx -mp ",
+        "  ",
+        " Serial ",
+        " MPI ",
+        " OpenMP ",
+        " MPI+OpenMP ",
+        " Fortran ",
+        " gfortran ",
+        " mpif90 ",
+        " gfortran -fopenmp ",
+        " mpif90 -fopenmp ",
+        " C ",
+        " gcc ",
+        " mpicc ",
+        " gcc -fopenmp ",
+        " mpicc -fopenmp ",
+        " C++ ",
+        " g++ ",
+        " mpicxx ",
+        " g++ -fopenmp ",
+        " mpicxx -fopenmp "
+      ],
+      "images": [],
+      "proseSha256": "7e1a4d0e0ec28b982d601def9be29a457ed29338753f9aea2c6494de40bc1050"
+    },
+    "allocations": {
+      "scripts": [],
+      "tables": [
+        " GPU ",
+        " Allocation factor ",
+        "  ",
+        "  ",
+        " A40 ",
+        " 10 ",
+        " RTX A6000 ",
+        " 30 ",
+        " RTX3090 ",
+        " 20 ",
+        " Partition Name ",
+        " Max Walltime ",
+        " Allowed QOS ",
+        " hotel ",
+        "  7 days ",
+        " hotel ",
+        " gold ",
+        " 14 Days ",
+        " condo, hcg- <project-name> ",
+        " platinum ",
+        " 14 Days ",
+        " condo, hcp- <project-name> ",
+        " Partition Name ",
+        " Max Walltime ",
+        " Allowed QOS ",
+        " hotel_gpu ",
+        " 48 Hrs ",
+        " hotel-gpu ",
+        " rtx3090 ",
+        "  7 Days ",
+        " condo-gpu, hca -<project-name> ",
+        " a40 ",
+        "  7 Days ",
+        " condo-gpu,hca-<project> "
+      ],
+      "images": [
+        "Sample scontrol show partition output for Hotel, showing its allowed QOS, seven-day time limit, node counts, and billing weights."
+      ],
+      "proseSha256": "413fe5ed43c29eb3ffd842dbcbe66d91184602d5f90e117a77bc72199e28cf16"
+    },
+    "submit-jobs": {
+      "scripts": [
+        "#!/bin/bash\n\n #SBATCH --partition=hotel\n #SBATCH --nodes=1\n #SBATCH --ntasks-per-node=1\n #SBATCH --time=00:10:00\n #SBATCH --account=your_account\n #SBATCH --qos=hotel\n\n # Load Python module (adjust as necessary for your setup)\n module load python/3.8\n\n # Execute simple Python Hello World script\n python -c \"print('Hello, World!')\"",
+        "#!/bin/bash\n #SBATCH --partition=hotel-gpu\n #SBATCH --nodes=1\n #SBATCH --ntasks-per-node=1\n #SBATCH --time=00:10:00\n #SBATCH --account=your_account\n #SBATCH --gpus=1\n #SBATCH --qos=hotel-gpu\n # Load Python and TensorFlow modules\n module load singularity\n module load python/3.8\n # Execute simple TensorFlow Python script\n singularity exec -nv     tensorflow2.9.sif    python tensorflowtest.py",
+        "import tensorflow as tf\n print(\"TensorFlow version:\", tf.__version__)\n hello = tf.constant(\"Hello, TensorFlow!\")\n print(hello.numpy().decode())",
+        "!/bin/bash\n#SBATCH --job-name  openmp-slurm          #Optional, short for --job-name #SBATCH --output slurm-%j.out-%N            # Standard output file\n#SBATCH --output slurm-%j.err-%N        # Optional, for separating standard error\n#SBATCH --partition hotel                                   # Partition name\n#SBATCH --qos hotel                                          # QOS name\n#SBATCH --nodes 1                                            # Number of nodes\n#SBATCH --ntasks 1                                           # Total number of tasks\n#SBATCH --cpus-per-task 8                                 # Number of CPU cores per task\n#SBATCH --allocation <allocation>                       # Allocation name\n#SBATCH --export=ALL                       #Optional, Export all environment variables\n#SBATCH --time 01:00:00                                     # Walltime limit\n#SBATCH --mail-type END                       #Optional, Send mail when the job ends\n#SBATCH --mail-user <email>                #Optional, Send mail to this address\n# GCC environment\nmodule purge                                            # Purge all loaded modules\nmodule load slurm                                       # Load the SLURM module\nmodule load cpu                                         # Load the CPU module\nmodule load gcc                                        # Load the GCC compiler module\n\n# Set the number of OpenMP threads\nexport OMP_NUM_THREADS=8\n# Run the OpenMP job\n./pi_openmp",
+        "#!/bin/bash #SBATCH -J amber-slurm            #Optional, short for --job-name\n #SBATCH -N 1                       #Number of nodes\n #SBATCH -n 1                       #Number of tasks per node\n #SBATCH -G 1                       #Short for --gpus Number of GPUs\n #SBATCH -t 00:10:00                #Short for --time walltime limit\n #SBATCH -o slurm-%j.out-%N         #standard output name\n #SBATCH -p hotel-gpu               #Partition name\n #SBATCH -q hotel-gpu               #QOS name\n #SBATCH -A <allocation>            #Allocation name\n module purge\n module load gpu slurm gcc/8.5.0 intel-mpi amber\n exe=`which pmemd.cuda.MPI`\n export I_MPI_PMI_LIBRARY=/cm/shared/apps/slurm/current/lib64/libpmi2.so\n export FI_PROVIDER=tcp\n export OMP_NUM_THREADS=1\n srun  -n 1 --mpi=pmi2 $exe -O -i mdin -c md12.x -o output </dev/null"
+      ],
+      "tables": [
+        " Program ",
+        " Partitions ",
+        " Hotel ",
+        " hotel, hotel-gpu ",
+        " Condo ",
+        " condo, gold, platinum, a40, rtx3090, rtx6000 ",
+        " Program ",
+        " QOS ",
+        " Hotel ",
+        " hotel, hotel-gpu ",
+        " Condo ",
+        " condo, condo-gpu, hcg-<...>, hcp-<...>, hca-<...> ",
+        " QOS ",
+        " Partition ",
+        " hotel ",
+        " hotel ",
+        " hotel-gpu ",
+        " hotel-gpu ",
+        " condo ",
+        " condo ",
+        " hcp-<...> ",
+        " platinum ",
+        " hcg-<...> ",
+        " gold ",
+        " condo-gpu ",
+        " a40,rtx6000,rtx3090 ",
+        " hca-<...> ",
+        "  the partition where your group’s GPU node is in ",
+        " QOS ",
+        " Max Time/ Job ",
+        " Max Jobs submitted/Group* ",
+        " Max CPU,node,GPU /Group ",
+        " Max CPU,node,GPU/ User ",
+        " hotel ",
+        " 7-00:00:00 ",
+        " 196 ",
+        " ",
+        " cpu=196,node=4 ",
+        " hotel-gpu ",
+        " 2-00:00:00 ",
+        " 196 ",
+        " cpu=160,gpu=16,node=4 ",
+        " cpu=40,gpu=4,node=1 ",
+        " QOS ",
+        " Max Time / Job (defined in condo and GPU partitions) ",
+        " Max node/user ",
+        " condo ",
+        " 14-00:00:00 ",
+        " 4 ",
+        " condo-gpu ",
+        " 7-00:00:00 ",
+        " 4 ",
+        " Partition ",
+        " Max CPU per Node ",
+        " hotel ",
+        " 28 ",
+        " condo ",
+        " 64 ",
+        " gold ",
+        " 36 ",
+        " platinum ",
+        " 64 ",
+        " Partition ",
+        " Max memory (GB) in --mem ",
+        " hotel ",
+        " 187 ",
+        " hotel-gpu ",
+        " 755 ",
+        " condo ",
+        " 1007 ",
+        " gold ",
+        " 251* ",
+        " platinum ",
+        " 1007 ",
+        " a100/a40/rtx6000/rtx3090 ",
+        " 1007/125/251/251 "
+      ],
+      "images": [],
+      "proseSha256": "ed34ddc592839d8a9d1c5306ca35be480fc46585e93fa85e29f6319e62ee056b"
+    },
+    "slurm": {
+      "scripts": [],
+      "tables": [
+        " Action ",
+        " Slurm command ",
+        " Interactive Job submission ",
+        " srun ",
+        " Batch Job submission ",
+        " sbatch jobscript ",
+        " List user jobs and their nodes ",
+        " squeue –u $USER ",
+        " Job deletion ",
+        " scancel <job-id> ",
+        " Job status check ",
+        " scontrol show job <job-id> ",
+        " Node availability check ",
+        " sinfo ",
+        " Allocation availability check ",
+        " sacctmgr "
+      ],
+      "images": [],
+      "proseSha256": "acedec4dfebaae5c8317617f07ef31f9933bc01c5e6d27989914b64853e4d361"
+    },
+    "account": {
+      "scripts": [
+        "#!/bin/bash\n\n# Assuming user_ids.txt contains one user ID per line\n# And you want to grep \"Running Jobs\" from the tscc_client command output\n\nwhile read -r user_id; do\n  echo \"Checking jobs for user: $user_id\"\n  tscc_client some_command some_flags --user \"$user_id\" | grep \"Running Jobs\"\ndone < user_ids.txt"
+      ],
+      "tables": [],
+      "images": [
+        "Example output of the TSCC account usage client.",
+        "Example TSCC client report showing account allocation and usage.",
+        "Example TSCC client report for a selected reporting period.",
+        "Example TSCC client account report filtered by part of an account description."
+      ],
+      "proseSha256": "d8f67ec69164714cf256eeda8bbbd5df0cf19aa97451af964074a579752ab68a"
+    },
+    "open-ondemand": {
+      "scripts": [
+        "squeue -u $USER\nscancel <job-id>"
+      ],
+      "tables": [],
+      "images": [],
+      "proseSha256": "f26fb53c752e1f0ef8438e7334469d903fa753cdefbe184c6964583b1efd9e68"
+    },
+    "citations": {
+      "scripts": [],
+      "tables": [],
+      "images": [],
+      "proseSha256": "abfafe531c901437314b663ef5071fe394658a66f709dab649b049f0e6de683b"
+    },
+    "condo": {
+      "scripts": [],
+      "tables": [
+        "CPU model",
+        "CPU quantity",
+        "Memory",
+        "Estimated Cost",
+        "Intel Xeon 6724P 16-core 3.6 GHz",
+        "2",
+        "256 GB (8GB/core)",
+        "$27,000",
+        "Intel Xeon 6737P 32-core 2.9 GHz",
+        "2",
+        "1 TB (15GB/core)",
+        "$44,000",
+        "Memory size can be increased or decreased based on the requirements. Price will vary accordingly.",
+        "GPU model",
+        "GPU memory",
+        "GPU quantity",
+        "CPU model",
+        "CPU quantity",
+        "Memory",
+        "Estimated Cost",
+        "NVIDIA RTX 4500 Ada",
+        "24GB",
+        "8",
+        "Intel Xeon 4814Y 16-core 2 GHz",
+        "2",
+        "256 GB",
+        "$34,900",
+        "NVIDIA L40S",
+        "48GB",
+        "8",
+        "Intel Xeon Silver 4314 16-core 2.4 GHz",
+        "2",
+        "256 GB",
+        "$74,000",
+        "NVIDIA RTX Pro 6000 Blackwell",
+        "96GB",
+        "4",
+        "Intel Xeon 6960P 72-core 2.7 GHz",
+        "2",
+        "1TB",
+        "$96,000",
+        "Other GPU types will be added based on demand. Please contact us if you are looking to purchase a different model of GPU.",
+        "Service",
+        "Unit",
+        "UC Rate",
+        "Non-UC Rate",
+        " System Setup Fee one-time per node ",
+        "Installation",
+        "$2,519",
+        "$4,030",
+        " Condo Operations CPU ",
+        "Node/year",
+        "$1,417",
+        "$2,268",
+        " Condo Operations GPU ",
+        "Node/year",
+        "$4,668",
+        "$7,468",
+        "Extended Systems Support",
+        "Hour",
+        "$210",
+        "$336",
+        "Advanced User Support",
+        "Hour",
+        "$186",
+        "$297",
+        "Recharge rates are subject to change with approval from the UC San Diego Recharge Rate Committee. Exempt from UC San Diego IDC."
+      ],
+      "images": [],
+      "proseSha256": "afb718ce14fbdb6d3731a6a143b7dd8c14ac1def18bcf374c335e3df005d9fe4"
+    },
+    "hotel": {
+      "scripts": [],
+      "tables": [
+        "Service",
+        "Unit",
+        "UC Rate",
+        "Non-UC Rate",
+        "TSCC Cycle",
+        "SU",
+        "$0.0352",
+        "0.0563",
+        "Recharge rates are subject to change with approval from the UC San Diego Recharge Rate Committee. Exempt from UC San Diego IDC."
+      ],
+      "images": [],
+      "proseSha256": "8dea975687893c6b39a7aabbd10f7d90dad5e7a64800aba6d1ef17dbb2415402"
+    },
+    "nist-800-171": {
+      "scripts": [],
+      "tables": [
+        "Service",
+        "Unit",
+        "UC Rate",
+        "Non-UC Rate",
+        " NIST Node System Setup one time per node/server ",
+        "Installation",
+        "$5,039",
+        "$8,063",
+        " NIST Condo Operations CPU Node ",
+        "Node/year",
+        "$2,382",
+        "$3,812",
+        " NIST Condo Operations GPU Node ",
+        "Node/year",
+        "$7,889",
+        "$12,622",
+        " NIST Hotel purchase minimum 10K base core-hours or SUs ",
+        "SU",
+        "$0.1402",
+        "$0.2253",
+        "Recharge rates are subject to change with approval from the UC San Diego Recharge Rate Committee. Exempt from UC San Diego IDC."
+      ],
+      "images": [],
+      "proseSha256": "960c26a6498142a6db974d07ffdfdd20def00fac6c83cb080452f98e0a089749"
+    }
+  }
+}

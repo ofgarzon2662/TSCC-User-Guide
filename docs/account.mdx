@@ -21,9 +21,9 @@ import tsccImage3 from "@site/static/img/tscc/tscc_client_4.png";
 
 <p>The script requires the `sdsc` module, which is loaded by default. However, you can simply run:</p>
 
-<p><code>{"$ module load sdsc"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ module load sdsc"}</code></span></p>
 
-<p><code>{"$ which tscc_client"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ which tscc_client"}</code></span></p>
 
 <p><code>{"/cm/shared/apps/sdsc/1.0/bin/tscc_client"}</code></p>
 
@@ -31,7 +31,7 @@ import tsccImage3 from "@site/static/img/tscc/tscc_client_4.png";
 
 <p>To start understanding the usage of the client, simply run:</p>
 
-<p><code>{"$ tscc_client -h"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ tscc_client -h"}</code></span></p>
 
 <p><code>{"Activating Modules:\n1) slurm/tscc/23.02.7\n\nUsage: /cm/shared/apps/sdsc/1.0/bin/tscc_client [[-A account] [-u user|-a] [-i] [-s YYYY-mm-dd] [-e YYYY-mm-dd]"}</code></p>
 
@@ -39,7 +39,7 @@ import tsccImage3 from "@site/static/img/tscc/tscc_client_4.png";
 
 <p>To get information about balance and usage of an specific allocation, you can run:</p>
 
-<p><code>{"$ tscc_client -A <account>"}</code><code>{""}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ tscc_client -A <account>"}</code></span><code>{""}</code></p>
 
 <p>The code above should retrieve something like:</p>
 
@@ -63,13 +63,13 @@ import tsccImage3 from "@site/static/img/tscc/tscc_client_4.png";
 
 <p>The client also shows information by user:</p>
 
-<p><code>{"$ tscc_client -u user1"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ tscc_client -u user1"}</code></span></p>
 
 <p><img src={tsccImage1} alt={"Example TSCC client report showing account allocation and usage."} /><br /></p>
 
 When using the `-a` flag, the client will list all the users in the allocation you're currently part of. It is also possible to request by time range like this:
 
-<code>{"$ tscc_client -a -s 2024-01-01 -e 2024-06-30"}</code>
+<span className="command-line" tabIndex={0}><code>{"$ tscc_client -a -s 2024-01-01 -e 2024-06-30"}</code></span>
 
 <code>{""}</code>
 
@@ -99,11 +99,11 @@ to include dates prior to the reset in their reporting output.
 
 Both start and end date are required only if user wishes to completely bound the time period of the report. If start is not specified then the default (2024-09-23T00:00:00) is used. If end is not specified then end of the most recent full hour is used. For more information on meaning of start and end see
 
-<code>{"$ tscc_client -h"}</code>
+<span className="command-line" tabIndex={0}><code>{"$ tscc_client -h"}</code></span>
 
 and/or
 
-<code>{"$ man sreport"}</code>
+<span className="command-line" tabIndex={0}><code>{"$ man sreport"}</code></span>
 
 .
 
@@ -115,7 +115,7 @@ and/or
 
 <p>Let's say you want to filter results by partial substrings of account names. You can get useful information by running:</p>
 
-<p><code>{"$ tscc_client -d account_1"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ tscc_client -d account_1"}</code></span></p>
 
 <img src={tsccImage3} alt={"Example TSCC client account report filtered by part of an account description."} />
 

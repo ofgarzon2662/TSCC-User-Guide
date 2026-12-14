@@ -1,7 +1,6 @@
 import {defineConfig, devices} from "@playwright/test";
 
-const repository = (process.env.GITHUB_REPOSITORY ?? "ofgarzon2662/tscc-docs").split("/")[1];
-const localhost = `http://127.0.0.1:43179/${repository}/`;
+const localhost = "http://127.0.0.1:43179/TSCC-User-Guide/";
 
 export default defineConfig({
   testDir: "./e2e",

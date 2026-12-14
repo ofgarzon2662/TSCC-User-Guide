@@ -1,0 +1,12 @@
+.documents {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  padding: .65rem var(--ifm-navbar-padding-horizontal);
+  background: var(--guide-panel);
+  border-bottom: 1px solid var(--guide-border);
+}
+.documents a { text-decoration: underline; text-underline-offset: .15em; }
+.documents [aria-current="page"] { font-weight: 700; }
+.documents small { white-space: nowrap; }

@@ -19,17 +19,17 @@ slug: /jobs/slurm
 
 <ol><li><strong>Account Balances</strong>: On TSCC (SLURM):</li></ol>
 
-<p><code>{"$ sreport user top usage User=<user_name>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sreport user top usage User=<user_name>"}</code></span></p>
 
 <p>Please note that SLURM relies on a combination of sacctmgr and sreport for comprehensive usage details.</p>
 
 <ol start={2}><li><strong>Activity Summary</strong>:</li></ol>
 
-<p><code>{"$ sacct -u <user_name> --starttime=YYYY-MM-DD --endtime=YYYY-MM-DD"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacct -u <user_name> --starttime=YYYY-MM-DD --endtime=YYYY-MM-DD"}</code></span></p>
 
 <p>For group-level summaries on TSCC:</p>
 
-<p><code>{"sreport cluster AccountUtilizationByUser start=YYYY-MM-DD end=YYYY-MM-DD format=Account,User,TotalCPU"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"sreport cluster AccountUtilizationByUser start=YYYY-MM-DD end=YYYY-MM-DD format=Account,User,TotalCPU"}</code></span></p>
 
 <p>(Note: Adjust the YYYY-MM-DD placeholders with the desired date range. This command will display account utilization by users within the specified period. Filter the output to view specific group or account details.)</p>
 

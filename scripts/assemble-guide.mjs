@@ -1,26 +1,47 @@
-import {mkdir, readFile, writeFile} from "node:fs/promises";
+import {mkdir, readFile, writeFile, rm} from "node:fs/promises";
+import {resolveGuideLink} from "./guide-links.mjs";
 import {createSlugger} from "@docusaurus/utils";
 import {load} from "cheerio";
-import {guideSections} from "../src/guide-sections.mjs";
+import {guideDocuments, sectionOutline} from "../src/guide-sections.mjs";
 
 const format = text => text.replace(/\r\n/g, "\n");
 const intro = format(await readFile("docs/index.mdx", "utf8"));
 const introduction = /^---\n([\s\S]+?)\n---\n([\s\S]*)$/.exec(intro);
 if (!introduction) throw new Error("The guide introduction needs Docusaurus front matter.");
 
-const imports = ['import GuideContents from "@site/src/components/GuideContents";'];
 const manifest = JSON.parse(await readFile("source-manifest.json", "utf8"));
 const anchors = new Set(Object.values(manifest.guide_fragments));
-const sections = [];
-const redirects = {};
-for (const {id, title, path} of guideSections) {
+await rm(".guide-build", {recursive: true, force: true});
+await mkdir(".guide-build", {recursive: true});
+for (const document of guideDocuments) {
+  await assembleDocument(document);
+}
+
+async function assembleDocument(document) {
+  const parts = [];
+  const headings = [];
+  const imports = ['import GuideContents from "@site/src/components/GuideContents";', 'import GuideCode from "@site/src/components/GuideCode";'];
+  for (const section of document.sections) {
+    parts.push(await assembleSection(section, document, imports, headings));
+  }
+  const titleId = document.id === "index" ? "guide-title" : document.id;
+  const front = ["---", `id: ${document.id}`, `title: ${JSON.stringify(document.title)}`, `slug: ${document.path}`, "hide_title: true", "hide_table_of_contents: true", "pagination_next: null", "pagination_prev: null", "---"].join("\n");
+  const hero = document.id === "index" ? introduction[2].trim() : `<header className="guide-hero"><h1 id="${titleId}">${document.title}</h1></header>`;
+  const output = [front, ...imports, hero, '<div className="guide-layout" id="guide-contents">', `<GuideContents headings={${JSON.stringify(headings)}} />`, '<div className="guide-reading">', ...parts, "</div>", "</div>"].join("\n\n");
+  await writeFile(`.guide-build/${document.id}.mdx`, output + "\n");
+}
+
+async function assembleSection({id, title, path}, document, imports, headings) {
+  const isCore = document.id === "index";
+  const outline = sectionOutline(id, isCore ? 2 : 1);
+  if (isCore) headings.push({id, title, level: 2});
   const raw = format(await readFile(`docs/${id}.mdx`, "utf8"));
   const source = raw.replace(/^---\n[\s\S]*?\n---\n/, "");
   if (source === raw) throw new Error(`Missing source front matter for ${id}`);
   const aliases = new Map();
   let hardwareDiagramAlias;
   const slugger = createSlugger();
-  const fragments = {};
+
   const namespace = `guide-${id}-`;
 
   for (const declaration of source.match(/^import .*;\s*$/gm) ?? []) {
@@ -52,40 +73,27 @@ for (const {id, title, path} of guideSections) {
   }).replace(/\bid=(?:"([A-Za-z0-9_-]+)"|\{"([A-Za-z0-9_-]+)"\})/g, (_, literal, expression) => {
     const old = literal ?? expression;
     const next = anchors.has(`${path}#${old}`) ? old : namespace + old;
-    fragments[old] = next;
+
     return `id="${next}"`;
   }).replace(/^(#{2,6})\s+(.+)$/gm, (_, depth, label) => {
     const plain = load(label, {xml: false}, false).text().replace(/[*`]/g, "");
     const old = slugger.slug(plain);
     if (!old) throw new Error(`Cannot generate a heading link in ${id}`);
     const next = namespace + old;
-    fragments[old] = next;
-    return `${"#".repeat(Math.min(depth.length + 1, 6))} ${label} {/* #${next} */}`;
-  }).replace(/<Link to=\{("(?:[^"\\]|\\.)*")\}>/g, (_, token) => {
-    const [url, fragment] = JSON.parse(token).split("#");
-    const section = guideSections.find(candidate => candidate.path === url);
-    const target = fragment ? fragment : section?.id ?? (url === "/" ? "guide-title" : null);
-    if (!target) throw new Error(`Unmapped guide link in ${id}: ${token}`);
-    return `<a href={${JSON.stringify("#" + target)}}>`;
-  }).replaceAll("</Link>", "</a>").trim();
 
-  redirects[path] = {section: id, fragments};
-  sections.push(`<section className="guide-section" data-guide-section="${id}" aria-labelledby="${id}">\n\n## ${title} {/* #${id} */}\n\n${content}\n\n</section>`);
+    const heading = outline.get(next);
+    if (!heading) throw new Error(`Unmapped heading in ${id}: ${label}`);
+    if (heading.body) return `<p id="${next}">{${JSON.stringify(heading.title)}}</p>`;
+    return `${"#".repeat(heading.level)} ${label} {/* #${next} */}`;
+  }).replace(/<Link to=\{("(?:[^"\\]|\\.)*")\}>([\s\S]*?)<\/Link>/g, (_, token, text) => {
+    const {href, newTab} = resolveGuideLink(JSON.parse(token), {sourcePath: path, document, anchors});
+    return newTab
+      ? `<a href="${href}" target="_blank" rel="noopener">${text} (opens in new tab)</a>`
+      : `<a href="${href}">${text}</a>`;
+  }).replace(/(<pre(?: [^>]*)?>)<code>(\{[^\n]*?\})<\/code><\/pre>/g, "$1<GuideCode>$2</GuideCode></pre>").trim();
+  for (const item of outline.values()) {
+    if (!item.body) headings.push({id: item.id, title: item.title, level: item.level});
+  }
+  const heading = isCore ? `## ${title} {/* #${id} */}\n\n` : "";
+  return `<section className="guide-section" data-guide-section="${id}" aria-labelledby="${id}">\n\n${heading}${content}\n\n</section>`;
 }
-
-const assembled = [
-  `---\n${introduction[1]}\n---`,
-  imports.join("\n"),
-  introduction[2].trim(),
-  '<div className="guide-layout">',
-  "<GuideContents />",
-  '<div className="guide-reading">',
-  ...sections,
-  "</div>",
-  "</div>",
-].join("\n\n") + "\n";
-
-await mkdir(".guide-build", {recursive: true});
-await writeFile(".guide-build/index.mdx", assembled, "utf8");
-await writeFile(".guide-build/redirects.json", JSON.stringify(redirects, null, 2), "utf8");
-console.log(`Assembled one continuous guide with ${guideSections.length} sections.`);
