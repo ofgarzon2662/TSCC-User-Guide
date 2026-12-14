@@ -1,6 +1,6 @@
 # TSCC User Guide Constitution
 
-**Status** Draft for maintainer review, 2026-12-14.
+**Version** 1.0.0 · **Ratified** 2026-12-14
 
 ## Purpose and scope
 
