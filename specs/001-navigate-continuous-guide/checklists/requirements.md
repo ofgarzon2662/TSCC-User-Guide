@@ -10,8 +10,8 @@
 - [x] Reading defaults, sidebar controls, keyboard and screen-reader behavior, and new-tab expectations are specified.
 - [x] Inline commands and multiline examples have theme-specific brand colors, a non-color cue, and a measurable contrast requirement.
 - [x] Desktop reading width, standalone commands, and narrow-screen reflow have a concrete Lustre quota acceptance scenario.
-- [x] Canonical addresses and legacy bookmark outcomes are distinguished.
-- [x] Constitution v2.0.0, Principle 2, supports the proposed page split, local search across all four documents, and preservation of existing bookmarks.
+- [x] The specification defines the single production address, migration of maintained links and cutover retirement of the preproduction URL.
+- [ ] Approve the narrow preproduction bookmark exception to Constitution v2.0.0 before cutover. The four-document structure already satisfies Principle 2.
 - [ ] Proposed behavior has been implemented and evaluated. This is future release evidence.
 
 ## Historical baseline review

@@ -15,7 +15,7 @@ Keep core instructions for sign-in and job submission under their tasks, includi
 
 The parent column names the proposed immediate owner. Range boundaries follow source headings, while the proposed nesting reflects the material. An overview repeating the topic title can introduce the topic without a second visible heading. Preserve its fragment as an alias. Convert formula or note headings into content where indicated, keeping the old address beside that passage. Validate heading labels and nesting with the content owner before applying changes.
 
-Each old topic route under `/tscc-docs/` maps to the indicated destination. For each heading the table gives the existing continuous-guide fragment to retain. A bare heading slug on its old topic route resolves through the baseline redirect table. The alias list below each table includes the remaining non-heading targets. Preserve these at their corresponding source blocks, including when an alias precedes the following heading.
+The old URLs below identify references to update before retirement. All published links use the new base. Each old topic route under `/tscc-docs/` maps to the indicated destination. For each heading the table gives the existing continuous-guide fragment to retain. A bare heading slug on its old topic route resolves through the baseline redirect table. The alias list below each table includes the remaining non-heading targets. Preserve these at their corresponding source blocks, including when an alias precedes the following heading.
 
 ## Introduction
 
