@@ -206,9 +206,32 @@ function renderNode(node, state) {
   return `<${tag}${attrs}>${body}</${tag}>`;
 }
 
-function flattenFlow(nodes) {
-  return nodes.flatMap(node => node.name === "div" && !node.attribs?.id
-    ? flattenFlow(node.children ?? []) : [node]);
+const inlineTags = new Set([
+  "a", "abbr", "b", "br", "code", "del", "em", "i", "img", "kbd", "s", "samp",
+  "span", "strong", "sub", "sup", "u",
+]);
+
+// Adjacent phrasing nodes share a paragraph, including their boundary whitespace.
+function paragraphFlow(nodes) {
+  const blocks = [];
+  let inline = [];
+  function flush() {
+    if (inline.some(node => node.type !== "text" || node.data.trim())) {
+      blocks.push({name: "p", children: inline});
+    }
+    inline = [];
+  }
+  for (const node of nodes) {
+    if (node.type === "text" || inlineTags.has(node.name)) {
+      inline.push(node);
+    } else if (node.type !== "comment" && !drop.has(node.name)) {
+      flush();
+      if (node.name === "div" && !node.attribs?.id) blocks.push(...paragraphFlow(node.children ?? []));
+      else blocks.push(node);
+    }
+  }
+  flush();
+  return blocks;
 }
 
 function renderPage(id, chunks, source) {
@@ -221,7 +244,7 @@ function renderPage(id, chunks, source) {
       state.ids.add(anchor);
       blocks.push(`<span id="${anchor}" />`);
     }
-    for (const node of flattenFlow(nodes)) {
+    for (const node of paragraphFlow(nodes)) {
       const heading = /^h([2-6])$/.exec(node.name ?? "");
       if (heading && !node.attribs?.id) {
         const label = escapeText(textOf(node).replace(/\s+/g, " ").trim());
@@ -277,7 +300,7 @@ export function convertSources(html) {
     if (element.attribs.id !== anchor) throw new Error(`Unexpected source section at position ${index + 1}`);
     const nodes = contentNodes(guide, element);
     if (id === "allocations") {
-      const flow = flattenFlow(nodes);
+      const flow = paragraphFlow(nodes);
       const boundary = flow.findIndex(node => node.name === "h2" && /^running jobs in tscc$/i.test(textOf(node).trim()));
       if (boundary < 1) throw new Error("Could not find the TSCC job submission heading");
       add(id, {anchor, nodes: flow.slice(0, boundary)});

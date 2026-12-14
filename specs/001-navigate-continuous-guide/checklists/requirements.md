@@ -6,6 +6,7 @@
 ## Proposed revision review
 
 - [x] NAV-01 through NAV-09 each have observable acceptance scenarios.
+- [x] UX-01 through UX-03 specify logo size and clear space, responsive article and sidebar placement, visual review, and the indirect-costs paragraph.
 - [x] The content inventory, hierarchy, and preservation criteria cover the core guide and the three companions.
 - [x] Reading defaults, sidebar controls, keyboard and screen-reader behavior, and new-tab expectations are specified.
 - [x] Inline commands and multiline examples have theme-specific brand colors, a non-color cue, and a measurable contrast requirement.

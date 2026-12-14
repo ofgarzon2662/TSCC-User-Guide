@@ -55,7 +55,7 @@ for (const document of guideDocuments) {
     const section = $(`[data-guide-section="${id}"]`);
     assert.equal(section.length, 1, id);
     const expected = baseline.rendered[id];
-    const text = selector => section.find(selector).map((_, el) => $(el).text().replaceAll(" (opens in new tab)", "")).get();
+    const text = selector => section.find(selector).map((_, el) => $(el).text()).get();
     assert.deepEqual(text("pre"), expected.scripts, `Scripts changed in ${id}`);
     assert.deepEqual(text("th,td"), expected.tables, `Table cells changed in ${id}`);
     assert.deepEqual(section.find("img").map((_, el) => $(el).attr("alt")).get(), expected.images);
@@ -65,7 +65,20 @@ for (const document of guideDocuments) {
     const prose = section.clone();
     prose.find("h2,h3,h4,h5,h6").remove();
     for (const heading of outline.filter(h => h.body)) prose.find(`[id="${heading.id}"]`).remove();
-    const normalized = prose.text().replaceAll(" (opens in new tab)", "").replace(/\s+/g, " ").trim();
+    if (["condo", "hotel", "nist-800-171"].includes(id)) {
+      const lead = "When developing budgets for new research proposals, include these costs in the exclusions for";
+      const label = "modified total direct costs (MTDC)";
+      const href = "https://blink.ucsd.edu/research/sra/preparing-proposals/budgets/indirect.html#Modified-Total-Direct-Costs-(MT";
+      const link = prose.find("p > strong > a").filter((_, el) => $(el).text() === label);
+      assert.equal(link.length, 1, id);
+      assert.equal(link.attr("href"), href, id);
+      const paragraph = link.closest("p");
+      assert.equal(paragraph.text().replace(/\s+/g, " ").trim(), `${lead} ${label}.`, id);
+      // The historical text hash concatenated the old paragraph and anchor without a space.
+      // Restore only that boundary in the verification copy after checking the corrected DOM.
+      paragraph.text(`${lead}${label}.`);
+    }
+    const normalized = prose.text().replace(/\s+/g, " ").trim();
     assert.equal(createHash("sha256").update(normalized).digest("hex"), expected.proseSha256, `Reader text changed in ${id}`);
     const headings = outline.filter(h => !h.body);
     const actual = section.find("h2,h3,h4,h5,h6").map((_, el) => [[$(el).attr("id"), Number(el.name.slice(1))]]).get();

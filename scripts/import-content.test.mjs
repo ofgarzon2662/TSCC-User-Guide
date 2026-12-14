@@ -63,3 +63,20 @@ test("keeps images inside source code tags and gives tables and code usable mark
   assert.match(page.mdx, /<th scope=\{"col"\}>Service<\/th>/);
   assert.match(page.mdx, /<figcaption>Shell example<\/figcaption><pre tabIndex=\{0\}><code>\{"first\\nsecond"\}/);
 });
+
+test("imports the companion budget instruction as one paragraph with its original link and period", () => {
+  const lead = "When developing budgets for new research proposals, include these costs in the exclusions for";
+  const href = "https://blink.ucsd.edu/research/sra/preparing-proposals/budgets/indirect.html#Modified-Total-Direct-Costs-(MT";
+  const label = "modified total direct costs (MTDC)";
+  const fixture = sourceFixture();
+  for (const id of ["condo", "hotel", "nist"]) {
+    fixture[id] = fixture[id].replace("<p>Companion content</p>",
+      `<div>Previous paragraph.</div><div>\n${lead}&#160;<strong><a href="${href}">${label}</a></strong>.\n</div><p>Next paragraph.</p>`);
+  }
+  const pages = convertSources(fixture);
+  for (const id of ["condo", "hotel", "nist-800-171"]) {
+    assert(pages[id].mdx.includes(
+      `<p>Previous paragraph.</p>\n\n<p> ${lead}\u00a0<strong><a href={"${href}"}>${label}</a></strong>. </p>\n\n<p>Next paragraph.</p>`,
+    ), id);
+  }
+});

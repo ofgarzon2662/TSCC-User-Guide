@@ -25,7 +25,13 @@ test("Four unique documents own every reviewed topic and heading", () => {
 
 test("Reviewed content matches the pinned blocks including literal code whitespace", async () => {
   for (const [section, blocks] of Object.entries(baseline.sources)) {
-    const lines = (await readFile(`docs/${section}.mdx`, "utf8")).replaceAll("\r\n", "\n").split("\n");
+    let sourceText = (await readFile(`docs/${section}.mdx`, "utf8")).replaceAll("\r\n", "\n");
+    if (section === "index") {
+      // Compare the original title and context inside the new presentation wrapper.
+      sourceText = sourceText.replace(/^  <div className="guide-title-band">\n(    <p[^\n]*\n    <h1[^\n]*\n)  <\/div>\n/m,
+        (_, title) => title.replace(/^  /gm, ""));
+    }
+    const lines = sourceText.split("\n");
     let end = 0;
     for (const block of blocks) {
       assert(lines.slice(end, block.first - 1).every(line => !line.trim()), section);

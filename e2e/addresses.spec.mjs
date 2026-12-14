@@ -12,6 +12,8 @@ for (const [name, route, section] of companions) {
     await page.getByRole("button", {name: /switch between dark and light mode/i}).first().press("Enter");
     const directory = page.getByRole("navigation", {name: "TSCC documents"});
     const link = directory.getByRole("link", {name: name + " (opens in new tab)", exact: true});
+    await expect(link).toHaveText(name);
+    await expect(link.locator("svg")).toBeVisible();
     await link.focus();
     const original = await page.evaluate(() => ({href: location.href, scroll: scrollY}));
     const pending = context.waitForEvent("page");
@@ -31,5 +33,18 @@ for (const [name, route, section] of companions) {
     expect(await page.evaluate(() => ({href: location.href, scroll: scrollY}))).toEqual(original);
     await page.goto(route + "#" + section);
     await expect(page.locator("#" + section)).toBeVisible();
+    const costs = page.getByRole("link", {name: "modified total direct costs (MTDC)"});
+    const sameLine = await costs.evaluate(link => {
+      const end = link.lastChild;
+      const period = link.closest("strong").nextSibling;
+      if (end?.nodeType !== Node.TEXT_NODE || period?.textContent !== ".") return false;
+      const mark = new Range();
+      mark.setStart(end, end.length - 1);
+      mark.setEnd(end, end.length);
+      const close = mark.getBoundingClientRect();
+      mark.selectNodeContents(period);
+      return Math.abs(mark.getBoundingClientRect().bottom - close.bottom) < 2;
+    });
+    expect(sameLine).toBe(true);
   });
 }

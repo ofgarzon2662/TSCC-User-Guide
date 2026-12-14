@@ -1,40 +1,47 @@
 import React from "react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import Navbar from "@theme-original/Navbar";
-
 import {useLocation} from "@docusaurus/router";
+import NavbarColorModeToggle from "@theme/Navbar/ColorModeToggle";
+import SearchBar from "@theme/SearchBar";
 import DocumentLink from "../../components/DocumentLink";
 import styles from "./documents.module.css";
 
 const documents = [
-  ["", "TSCC User Guide"], ["condo/", "TSCC Condo"], ["hotel/", "TSCC Hotel"],
-  ["nist-800-171/", "TSCC NIST 800-171"],
+  ["", "User Guide"], ["condo/", "Condo"], ["hotel/", "Hotel"],
+  ["nist-800-171/", "NIST 800-171"],
 ];
 
-export default function BrandedNavbar(props) {
+export default function BrandedNavbar() {
   const base = useBaseUrl("/");
   const {pathname} = useLocation();
   const sdsc = useBaseUrl("/img/brand/sdsc-wordmark.svg");
   const hsdsc = useBaseUrl("/img/brand/ucsd-hsdsc-logo.svg");
+
   return (
     <>
       <header className="tscc-masthead">
         <a href="https://www.sdsc.edu/">
-          <img src={sdsc} width="220" height="40" alt="San Diego Supercomputer Center" />
+          <img src={sdsc} width="225" height="41" alt="San Diego Supercomputer Center" />
         </a>
         <a href="https://hsdsc.ucsd.edu/">
-          <img src={hsdsc} width="208" height="55" alt="UC San Diego Halıcıoğlu School of Data Science and Computing" />
+          <img src={hsdsc} width="160" height="42" alt="UC San Diego Halıcıoğlu School of Data Science and Computing" />
         </a>
       </header>
-      <Navbar {...props} />
-      <nav className={styles.documents} aria-label="TSCC documents">
-        {documents.map(([path, title]) => {
-          const href = base + path;
-          return pathname.replace(/\/$/, "") === href.replace(/\/$/, "")
-            ? <span aria-current="page" key={path}>{title}</span>
-            : <DocumentLink href={href} key={path}>{title}</DocumentLink>;
-        })}
-      </nav>
+      <div className={styles.toolbar}>
+        <nav className={styles.documents} aria-label="TSCC documents">
+          {documents.map(([path, title]) => {
+            const href = base + path;
+            const label = <span><span className={styles.prefix}>TSCC </span>{title}</span>;
+            return pathname.replace(/\/$/, "") === href.replace(/\/$/, "")
+              ? <span aria-current="page" key={path}>{label}</span>
+              : <DocumentLink href={href} key={path}>{label}</DocumentLink>;
+          })}
+        </nav>
+        <nav className={styles.tools} aria-label="Main">
+          <SearchBar />
+          <NavbarColorModeToggle />
+        </nav>
+      </div>
     </>
   );
 }

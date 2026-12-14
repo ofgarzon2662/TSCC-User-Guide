@@ -15,6 +15,8 @@ for (const [query, route, id] of [
     await expect(page.getByRole("heading", {level: 1})).toContainText(query);
     const result = page.locator(`main a[href*="#${id}"]`).first();
     await expect(result).toHaveAccessibleName(/opens in new tab/);
+    await expect(result).not.toContainText(/opens in new tab/i);
+    await expect(result.locator("svg")).toBeVisible();
     if (route === "") await expectAccessible(page, testInfo, "results");
     const pending = page.waitForEvent("popup");
     await result.press("Enter");

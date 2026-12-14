@@ -61,5 +61,7 @@ test("quota and SSH commands occupy their own readable line", async ({page}) => 
   await quota.scrollIntoViewIfNeeded();
   await page.emulateMedia({media: "print"});
   await expect(quota).toBeVisible();
+  await expect(page.locator(".guide-reading p").first()).toHaveCSS("color", "rgb(0, 0, 0)");
+  await expect(page.locator("body")).toHaveCSS("background-color", "rgb(255, 255, 255)");
   await expect(page.getByRole("navigation", {name: "Guide contents"})).toHaveCount(0);
 });

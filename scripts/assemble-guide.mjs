@@ -20,14 +20,21 @@ for (const document of guideDocuments) {
 async function assembleDocument(document) {
   const parts = [];
   const headings = [];
-  const imports = ['import GuideContents from "@site/src/components/GuideContents";', 'import GuideCode from "@site/src/components/GuideCode";'];
+  const imports = ['import DocumentLink from "@site/src/components/DocumentLink";', 'import GuideCode from "@site/src/components/GuideCode";'];
+  if (document.showContents) imports.push('import GuideContents from "@site/src/components/GuideContents";');
   for (const section of document.sections) {
     parts.push(await assembleSection(section, document, imports, headings));
   }
   const titleId = document.id === "index" ? "guide-title" : document.id;
   const front = ["---", `id: ${document.id}`, `title: ${JSON.stringify(document.title)}`, `slug: ${document.path}`, "hide_title: true", "hide_table_of_contents: true", "pagination_next: null", "pagination_prev: null", "---"].join("\n");
-  const hero = document.id === "index" ? introduction[2].trim() : `<header className="guide-hero"><h1 id="${titleId}">${document.title}</h1></header>`;
-  const output = [front, ...imports, hero, '<div className="guide-layout" id="guide-contents">', `<GuideContents headings={${JSON.stringify(headings)}} />`, '<div className="guide-reading">', ...parts, "</div>", "</div>"].join("\n\n");
+  const hero = document.id === "index" ? introduction[2].trim() :
+    `<header className="guide-hero"><div className="guide-title-band"><h1 id="${titleId}">${document.title}</h1></div></header>`;
+  const layout = document.showContents ? "guide-layout" : "guide-layout guide-layout--article";
+  const output = [
+    front, ...imports, hero, `<div className="${layout}" id="guide-contents">`,
+    ...(document.showContents ? [`<GuideContents headings={${JSON.stringify(headings)}} />`] : []),
+    '<div className="guide-reading">', ...parts, "</div>", "</div>",
+  ].join("\n\n");
   await writeFile(`.guide-build/${document.id}.mdx`, output + "\n");
 }
 
@@ -62,7 +69,12 @@ async function assembleSection({id, title, path}, document, imports, headings) {
       throw new Error(`Unexpected import in ${id}`);
     }
   }
-  const content = source.replace(/^import .*;\s*$/gm, "")
+  // The reviewed companion snapshots split this instruction at both inline boundaries.
+  const joinedSource = source.replace(
+    /^(When developing budgets for new research proposals, include these costs in the exclusions for)\n\n(<strong><a href=\{[^\n]+?\}>modified total direct costs \(MTDC\)<\/a><\/strong>)\n\n\.$/m,
+    "<p>$1 $2.</p>",
+  );
+  const content = joinedSource.replace(/^import .*;\s*$/gm, "")
     .replace(/<img src=\{(tsccImage\d+)\}[^>]*\/>/g, (markup, alias) =>
       alias === hardwareDiagramAlias ? "<HardwareDiagram />" : markup,
     )
@@ -88,7 +100,7 @@ async function assembleSection({id, title, path}, document, imports, headings) {
   }).replace(/<Link to=\{("(?:[^"\\]|\\.)*")\}>([\s\S]*?)<\/Link>/g, (_, token, text) => {
     const {href, newTab} = resolveGuideLink(JSON.parse(token), {sourcePath: path, document, anchors});
     return newTab
-      ? `<a href="${href}" target="_blank" rel="noopener">${text} (opens in new tab)</a>`
+      ? `<DocumentLink href="${href}">${text}</DocumentLink>`
       : `<a href="${href}">${text}</a>`;
   }).replace(/(<pre(?: [^>]*)?>)<code>(\{[^\n]*?\})<\/code><\/pre>/g, "$1<GuideCode>$2</GuideCode></pre>").trim();
   for (const item of outline.values()) {

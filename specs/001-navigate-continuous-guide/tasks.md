@@ -77,7 +77,16 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | NAV-08 code color and contrast | T009, T013, T022, T023 |
 | NAV-09 prose and technical layout | T008, T009, T012, T013, T023 |
 
+## Visual revision from maintainer review
+
+- [x] T027 Apply UX-01 and UX-02 to the shared masthead, document switcher, title area and contents tree. Verify both authentic marks, clear space, theme visibility and responsive layout.
+- [x] T028 Apply NAV-03 and NAV-05 to all four page layouts and cross-document links. Verify sidebar presence on core and NIST, its absence on Condo and Hotel, accessible new-tab names, visual icons and native tab behavior.
+- [x] T029 Correct the shared indirect-costs sentence and check the final paragraph, link and period on the three companion pages under UX-03.
+- [x] T030 Compare rendered desktop and phone views in both themes, run content fidelity, Playwright and axe checks, and record candidate evidence. Human visual acceptance and the existing reader evaluation remain open.
+
 ## Candidate verification
+
+The visual revision passed the production build, nine unit tests and the 40-case desktop/mobile Playwright suite locally. Direct review compared the official guide with the revised pages at 320, 375 and 1440 CSS pixels in both themes. At 320 the two 150-pixel marks stack. At 375 they fit side by side. The MTDC link and its period share a line, short companions have a single reading column, and the desktop core and NIST trees occupy the right rail. The dark-theme print check yielded black body text on white. Visual acceptance by the maintainer and the T023 reader checks remain open. [Current verification and screenshot report](https://github.com/ofgarzon2662/tscc-docs/pull/5/checks)
 
 GitHub Actions verified commit `9b7fd84dd94340572d622b698d101884f1b056f3` on a clean Ubuntu runner. Eight unit tests and 30 desktop/mobile Playwright tests passed. Both npm audits reported zero vulnerabilities. The workflow retained the built site and the accessibility reports as PR artifacts. [Verification run](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49412532959)
 

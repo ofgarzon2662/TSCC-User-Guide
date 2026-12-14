@@ -26,8 +26,8 @@ export const guideSections = guideGroups.flatMap(group => group.sections);
 
 const programs = guideGroups.at(-1).sections;
 export const guideDocuments = [
-  {id: "index", title: "TSCC User Guide", path: "/", sections: guideSections.filter(section => !programs.includes(section))},
-  ...programs.map(section => ({...section, sections: [section]})),
+  {id: "index", title: "TSCC User Guide", path: "/", showContents: true, sections: guideSections.filter(section => !programs.includes(section))},
+  ...programs.map(section => ({...section, showContents: section.id === "nist-800-171", sections: [section]})),
 ];
 
 export function sectionOutline(sectionId, rootLevel) {
