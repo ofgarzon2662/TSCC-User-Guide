@@ -13,6 +13,9 @@ for (const route of [".", "condo/", "hotel/", "nist-800-171/", "search/"]) {
     const skip = page.getByRole("link", {name: /skip to main content/i});
     await expect(skip).toBeFocused();
     await skip.press("Enter");
+    await page.keyboard.press("Tab");
+    // The empty search page has no action in main. Its next link is in the footer.
+    await expect(page.locator(route === "search/" ? "footer :focus" : "main :focus")).toHaveCount(1);
     await expectAccessible(page, testInfo, "light");
     const toggle = page.getByRole("button", {name: /switch between dark and light mode/i}).first();
     await toggle.press("Enter");
@@ -20,6 +23,8 @@ for (const route of [".", "condo/", "hotel/", "nist-800-171/", "search/"]) {
     await page.reload();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
     await expectAccessible(page, testInfo, "dark");
+    await toggle.press("Enter");
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
     expect(errors).toEqual([]);
   });
 }

@@ -25,6 +25,10 @@ test("contents disclosures preserve reading and focus at the selected subsection
   expect(context.pages()).toHaveLength(1);
   await page.goBack();
   await expect(page).toHaveURL(new RegExp("#" + quotaId + "$"));
+  await page.goForward();
+  await expect(page).toHaveURL(/#guide-storage-home-file-system-overview$/);
+  if (isMobile) await mobileToggle.press("Enter");
+  await expect(home).toHaveAttribute("aria-current", "location");
 });
 
 test("quota and SSH commands occupy their own readable line", async ({page}) => {
@@ -42,6 +46,15 @@ test("quota and SSH commands occupy their own readable line", async ({page}) => 
     const style = await quota.evaluate(el => ({font: getComputedStyle(el).fontFamily, display: getComputedStyle(el.parentElement).display}));
     expect(style.font).toMatch(/mono|consolas|courier/i);
     expect(style.display).toBe("block");
+    const dark = theme === "dark";
+    const accent = dark ? "rgb(212, 98, 173)" : "rgb(0, 98, 155)";
+    const background = dark ? "rgb(0, 0, 0)" : "rgb(245, 240, 230)";
+    const script = page.locator("pre code").filter({hasText: "#SBATCH"}).first();
+    await expect(quota).toHaveCSS("color", accent);
+    await expect(quota).toHaveCSS("background-color", background);
+    await expect(script).toHaveCSS("background-color", background);
+    await expect(script).toHaveCSS("color", dark ? "rgb(245, 240, 230)" : "rgb(24, 43, 73)");
+    await expect(script.locator(".code-key").first()).toHaveCSS("color", accent);
   }
   await page.setViewportSize({width: 320, height: 720});
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

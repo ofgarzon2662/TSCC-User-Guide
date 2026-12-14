@@ -5,6 +5,7 @@ import {load} from "cheerio";
 import {routes} from "./routes.mjs";
 import assert from "node:assert/strict";
 import baseline from "./fixtures/guide-baseline.json" with {type: "json"};
+import siteConfig from "../docusaurus.config.mjs";
 import {guideDocuments, sectionOutline} from "../src/guide-sections.mjs";
 
 const canonicalRoutes = routes;
@@ -75,16 +76,19 @@ for (const document of guideDocuments) {
 for (const id of baseline.rootIds) assert(migratedIds.has(id), `Missing published target: ${id}`);
 
 const base = `/${project}/`;
-const origin = "https://docs.invalid";
+const origin = siteConfig.url;
 const checkedFiles = new Set();
 for (const [route, $] of pages) {
-  for (const tag of $("a[href], img[src], script[src]").toArray()) {
+  const canonical = new URL(base + route.slice(1), origin).href;
+  assert.deepEqual($('link[rel="canonical"]').map((_, el) => el.attribs.href).get(), [canonical]);
+  for (const tag of $("a[href], link[href], img[src], script[src]").toArray()) {
     const ref = tag.attribs.href ?? tag.attribs.src;
     const target = new URL(ref, `${origin}${base}${route.slice(1)}`);
     if (tag.name === "script" && target.origin !== origin) {
       throw new Error(`Unexpected external script from ${route}: ${ref}`);
     }
-    if (target.origin !== origin || !target.pathname.startsWith(base)) continue;
+    if (target.origin !== origin) continue;
+    assert(target.pathname.startsWith(base), `Reference outside the canonical project from ${route}: ${ref}`);
     const relative = `/${target.pathname.slice(base.length)}`;
     const targetPage = pages.get(relative);
     if (targetPage) {

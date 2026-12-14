@@ -53,7 +53,7 @@ Branch `codex/spec-kit-foundation`. Inputs: [current requirements](spec.md), [pl
 
 ## Phase 7 · Accessibility, release and recovery
 
-- [ ] T022 Exercise [quickstart.md](quickstart.md) on a clean candidate. Run build checks, both audit gates and the Playwright/axe matrix on the built site in GitHub Actions with results attached via `.github/workflows/ci.yml`. Include open and closed tree states, search, new tabs and code contrast. Record commit and run URL.
+- [x] T022 Exercise [quickstart.md](quickstart.md) on a clean candidate. Run build checks, both audit gates and the Playwright/axe matrix on the built site in GitHub Actions with results attached via `.github/workflows/ci.yml`. Include open and closed tree states, search, new tabs and code contrast. Record commit and run URL.
 - [ ] T023 Carry out the manual checks in [quickstart.md](quickstart.md): keyboard, touch, screen-reader hierarchy, expansion state and announcements, browser Find, print preview and grayscale. Observe a reader finding a home quota and a Hotel policy. Record results per NAV ID, remediate failures and rerun affected cases.
 - [ ] T024 Rehearse fallback at the final prefix per [research.md](research.md). Identify and verify the distinct fallback build, source SHA, artifact digest and retrieval location; test deployment failure and application regression recovery separately, verify exact repository-name availability, rename and Pages permissions, protection settings, and deployment controls. Check T002, T003, T022 and T023 before scheduling the cutover.
 - [ ] T025 At authorized cutover, follow [research.md](research.md) to rename the existing repository once to `TSCC-User-Guide`, update its Git remote, verify settings and deploy the tested SHA using `.github/workflows/ci.yml`. Record the deployment URL and SHA.
@@ -78,6 +78,8 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | NAV-09 prose and technical layout | T008, T009, T012, T013, T023 |
 
 ## Candidate verification
+
+GitHub Actions verified commit `9b7fd84dd94340572d622b698d101884f1b056f3` on a clean Ubuntu runner. Eight unit tests and 30 desktop/mobile Playwright tests passed. Both npm audits reported zero vulnerabilities. The workflow retained the built site and the accessibility reports as PR artifacts. [Verification run](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49412532959)
 
 The four-document production build passed locally at the canonical base. The build checks covered the original rendered prose, tables, code examples, image descriptions and migrated targets against the frozen baseline. Desktop and mobile Playwright covered the four-document search index, new-tab behavior and opener isolation, keyboard selection, mobile navigation, theme persistence, 320-pixel reflow, and axe scans.
 
