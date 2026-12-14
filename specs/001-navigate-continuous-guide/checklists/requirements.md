@@ -3,14 +3,25 @@
 **Feature** [Reading and navigating the continuous TSCC guide](../spec.md)
 **Reviewed** 2026-12-14
 
-## Content quality
+## Proposed revision review
+
+- [x] NAV-01 through NAV-07 each have observable acceptance scenarios.
+- [x] The content inventory, hierarchy, and preservation criteria cover the core guide and the three companions.
+- [x] Reading defaults, sidebar controls, keyboard and screen-reader behavior, and new-tab expectations are specified.
+- [x] Canonical addresses and legacy bookmark outcomes are distinguished.
+- [x] The conflict with constitution principle 2 is recorded for amendment before implementation.
+- [ ] Proposed behavior has been implemented and evaluated. This is future release evidence.
+
+## Historical baseline review
+
+### Content quality
 
 - [x] The requirements describe observable behavior without prescribing implementation.
 - [x] Each story identifies a reader task or need.
 - [x] Examples use visible controls, headings, and destinations.
 - [x] All mandatory specification sections are complete.
 
-## Requirement completeness
+### Requirement completeness
 
 - [x] No consequential clarification is open for this as-built scope.
 - [x] Each requirement maps to an acceptance scenario.
@@ -21,7 +32,7 @@
 - [x] Scope is bounded to reading and navigation at the pinned revision.
 - [x] Dependencies and assumptions identify the guide root, indexed content, and scripting behavior.
 
-## Feature readiness
+### Feature readiness
 
 - [x] All seven requirements have acceptance criteria and evidence references.
 - [x] Scenarios cover continuous reading, contents, shared links, search, keyboard and mobile use, and theme persistence.

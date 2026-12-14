@@ -1,13 +1,44 @@
-# Reading and navigating the continuous TSCC guide
+# Reading and navigating the TSCC User Guide
 
-**Status** Draft for maintainer review · **Created** 2026-12-14
-**Feature branch** `codex/spec-kit-foundation` · **As-built revision** [`1ab4bae`](https://github.com/ofgarzon2662/tscc-docs/tree/1ab4bae559328a75ff5cc5d9fe6ab0fce9351d06)
+**Status** Proposed navigation revision for maintainer review · **Updated** 2026-12-14
 
-A researcher can read from cluster access through program policy in one document, jump to a known topic, or find it by searching. This baseline describes the published guide at the pinned revision.
+## Proposed reader experience
 
-## User Scenarios & Testing
+On entry, show the core guide as a continuous article with its text, commands, examples, and warnings visible. Readers can skim headings, read a procedure in sequence, use browser Find, or print it without opening panels. Use expandable branches in the sidebar to give readers an overview and let them choose how much detail to see. This design follows guidance on hidden content and accessible disclosure navigation. [GOV.UK accordion guidance](https://design-system.service.gov.uk/components/accordion/) · [W3C disclosure navigation example](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation/)
 
-### User story 1 — Read continuously and jump between topics (P1)
+### Content analysis and boundaries
+
+Before rearranging the material, inventory every existing heading and content block across the guide and three companions. For each, record its source location, destination page, proposed heading path, and existing bookmark destinations. Read the surrounding material to decide where a topic starts and ends. A change in task, subject, or prerequisite can justify a section boundary. Keep procedures in execution order and keep warnings, examples, tables, figures, and captions with the passages they qualify.
+
+Use one descriptive page title, then headings for topics, sections, and subsections according to their relationship. Nest a heading exactly one level below its parent. Treat a descriptive subtitle as introductory text unless it introduces a distinct section. Use the source terminology for labels and keep the substantive wording, commands, values, and policy statements intact. Record unclear placements for editorial review. For example, in the storage material, “Storage Limitations and Quota” describes the home file system and belongs beneath its heading. “Parallel Lustre File System” introduces a sibling storage subject. Confirm the complete outline against the source before building it.
+
+### Address and page ownership
+
+Use the current host with the case-sensitive public base path `/TSCC-User-Guide/`. The core guide occupies that address. Publish the full TSCC Condo, TSCC Hotel, and TSCC NIST 800-171 Compliant Environment content on standalone pages at `condo/`, `hotel/`, and `nist-800-171/` under that base. Give each its own page title, section addresses, and link back to the guide. Keep operational examples involving those programs with the core procedures they explain. Label the three companion destinations separately from the core guide’s “On this page” tree.
+
+### Requirements and acceptance scenarios for the proposed change
+
+| ID | Required behavior | How a reader or reviewer verifies it |
+| --- | --- | --- |
+| NAV-01 | Each source block has an owning page and a logical heading path. The text outline and navigation tree agree on labels, order, and nesting. | Compare the proposed map to all four source documents. Account for every block, check commands and tables against the source, and trace a storage quota and a Slurm example from their parent topics to the corresponding passages. |
+| NAV-02 | All reading content on the current page is visible on entry. Opening or closing a navigation branch only changes the outline. | With every sidebar branch closed, find a command in a nested subsection using browser Find, scroll to its surrounding instructions, and locate it in print preview. |
+| NAV-03 | The sidebar displays a graphical hierarchy using indentation, visible branch guides, and expand/collapse indicators. Show top-level topics initially and reveal the active heading’s ancestors on arrival at a deep link. Mark the current location using a visible cue in addition to color. | Open a storage subsection directly. Identify its topic, parent, and current heading in both themes. Expand another branch without navigating. Select a heading and verify that its shareable address and active marker follow the selection. |
+| NAV-04 | The same hierarchy is usable by keyboard, touch, and screen reader. Expansion and navigation are distinct actions. On narrow screens a labeled contents control opens the outline on demand. | At 320 pixels wide, open contents, expand a branch, and select a subsection. Verify readable text, visible focus at the destination, and no page-wide sideways scrolling. With a screen reader, verify nested levels, link names, current location, and expanded state. |
+| NAV-05 | A link to a different documentation page opens a new tab and warns readers visibly and accessibly before activation. Links within the current page navigate in the same tab. | From a subsection, open each companion by keyboard and pointer. Confirm its own title and canonical address in the new tab. Close it and resume at the original guide position. Follow an in-page heading and confirm the tab count stays the same. Apply the cross-page rule also to links back to the guide and search-result links to another document. |
+| NAV-06 | Preserve old project addresses and mapped fragments across the public path change, including topics that move to companion pages. Direct entry or an automatic redirect resolves in the tab the reader already opened. | Verify `/tscc-docs/` reaches `/TSCC-User-Guide/`. Both `/tscc-docs/hotel/` and `/tscc-docs/#hotel` reach `/TSCC-User-Guide/hotel/`. Repeat for Condo and NIST. Test a mapped subsection on each moved page, the old Technical Summary bookmark on the core guide, and an unknown fragment falling back to its owning topic or companion page. |
+| NAV-07 | Preserve local search across all four documents, keyboard access to main content, and theme choice across the guide and companions. | Search for Open OnDemand and a companion-page heading, activate each matching result, and verify the destination. In dark mode open Hotel, reload, and check that dark mode persists. Exercise the skip link on each document. |
+
+**Verification before release.** Exercise the proposed journeys on desktop and mobile, in light and dark themes, with Playwright and axe. Directly inspect heading relationships, reading order, screen-reader announcements, and the new-tab warning. Evaluate findability by asking a reader to locate a home storage quota and a Hotel policy from the landing page and observing which branch or page they choose. Record results against NAV-01 through NAV-07.
+
+**Constitution dependency.** Principle 2 of the ratified constitution currently places the core and companion material in one continuous reading experience. Before implementing NAV-05 and the page split, adopt an amendment that guarantees continuous reading within each document, local search across all four, and durable section links. The address requirement concerns the public URL. Repository naming and the mechanism for retaining the old Pages paths are planning decisions.
+
+## Historical baseline at revision 1ab4bae
+
+The following stories, FR identifiers, success criteria, and evidence describe the earlier deployment. NAV-01 through NAV-07 above govern the proposed revision wherever the two differ.
+
+### User Scenarios & Testing
+
+#### User story 1 — Read continuously and jump between topics (P1)
 
 A researcher comparing access options needs to move between the operating guide and program descriptions without losing their place.
 
@@ -16,7 +47,7 @@ A researcher comparing access options needs to move between the operating guide 
 3. Given a reader navigating with a keyboard, when they tab from the start, then they can reach and activate **Skip to main content**. On mobile they can expand **On this page** with Enter and activate the Hotel link.
 4. Given a 320-pixel-wide viewport, when the reader opens the storage subsection or job submission section, then the document fits the viewport without page-wide horizontal scrolling.
 
-### User story 2 — Follow a shared or saved address (P1)
+#### User story 2 — Follow a shared or saved address (P1)
 
 A researcher returning from an older training handout needs its bookmark to open the relevant passage.
 
@@ -24,23 +55,23 @@ A researcher returning from an older training handout needs its bookmark to open
 2. Given any of the 13 former topic addresses, when opened without a fragment, then the reader arrives at that topic in the continuous guide.
 3. Given the old bookmark `system/#technical-summary`, when opened, then it resolves to `#guide-system-technical-summary` and the heading reads **Technical Summary**.
 
-### User story 3 — Find a topic by name (P2)
+#### User story 3 — Find a topic by name (P2)
 
 Given a reader who knows the service name but not its location, when they enter **Open OnDemand** in **Search documentation** and press Enter, then a search results page offers a matching section. Activating that result opens the guide at the **Open OnDemand** heading.
 
-### User story 4 — Keep a reading preference (P2)
+#### User story 4 — Keep a reading preference (P2)
 
 Given a fresh visit in light mode, when the reader activates the theme switch with Enter, then the guide changes to dark mode. Reloading and opening the search page retain dark mode. Activating the switch again restores light mode.
 
-### Edge cases
+#### Edge cases
 
 - A former topic address with an unrecognized fragment returns the reader to the corresponding topic heading. For example, `system/#missing-heading` resolves to `#system`.
 - With browser scripting disabled, an old subsection address offers the containing topic as its destination. This describes the redirect only.
 - A wide table or command example may need its own horizontal scrolling area. The narrow-screen criterion applies to the page as a whole.
 
-## Requirements
+### Requirements
 
-### Functional requirements
+#### Functional requirements
 
 | ID | Reader-facing requirement | Acceptance scenario |
 | --- | --- | --- |
@@ -52,18 +83,18 @@ Given a fresh visit in light mode, when the reader activates the theme switch wi
 | FR-006 | When a reader searches the local guide for a documented service, selecting its matching section result shall open that section. | Story 3 |
 | FR-007 | A reader shall be able to switch between light and dark with the keyboard and retain the selected mode across reload and navigation to search. | Story 4 |
 
-## Success Criteria
+### Success Criteria
 
 - A reader can reach all 13 topics by scrolling one document and use a keyboard to jump to Hotel on desktop and mobile.
 - All 13 former topic addresses lead to their matching topics. The Technical Summary bookmark reaches its subsection, and an unknown fragment on the former system page still reaches System.
 - One search for **Open OnDemand** followed by selection of the matching result reaches the named guide heading.
 - Both narrow-screen examples fit at 320 pixels. A dark-mode reader can reload, search, and switch back to light.
 
-## Assumptions
+### Assumptions
 
 Bookmark examples are relative to the published guide root. Local search covers guide content. External portals, policy documents, changes to cluster operations, search ranking guarantees, and new navigation features are outside this baseline.
 
-## Evidence at the pinned revision
+### Evidence at the pinned revision
 
 | Requirements | Implementation | Verification evidence and limits |
 | --- | --- | --- |
