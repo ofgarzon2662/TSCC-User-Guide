@@ -68,6 +68,17 @@ async function assembleSection({id, title, path}, document, imports, headings) {
   const raw = format(await readFile(`docs/${id}.mdx`, "utf8"));
   let source = raw.replace(/^---\n[\s\S]*?\n---\n/, "");
   if (source === raw) throw new Error(`Missing source front matter for ${id}`);
+  // The importer appends one credit per topic. Keep the archival MDX and
+  // provenance manifest intact, and exclude only that exact trailing link.
+  const key = isCore ? "guide" : id === "nist-800-171" ? "nist" : id;
+  const credit = "\n\n[Source on the SDSC website](" + manifest.sources[key].url + ")";
+  source = source.trimEnd();
+  if (source.endsWith(credit)) source = source.slice(0, -credit.length);
+  if (id === "system" || id === "software") {
+    const label = id === "system" ? "Node type" : "Language";
+    source = source.replace(/(<tbody><tr><th scope=\{"col"\}>)(\s+)(<\/th>)/g,
+      '$1<span className="guide-table-label">' + label + '</span>$2$3');
+  }
   source = repairReadingFlow(id, source);
   if (id === "allocations") {
     // The imported GPU allocation table had a two-cell spacer below its header.

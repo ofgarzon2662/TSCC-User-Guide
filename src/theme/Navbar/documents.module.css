@@ -5,6 +5,10 @@
 }
 
 .toolbar {
+  /* At combined zoom and text enlargement the controls can exceed a
+     full screen. Keep the article reachable and every control scrollable. */
+  max-height: 50dvh;
+  overflow-y: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -13,6 +17,10 @@
   padding: .5rem var(--guide-gutter);
   background: var(--guide-nav-surface);
   border-bottom: 1px solid var(--guide-border);
+}
+
+.toolbar :is(a, button, input) {
+  scroll-margin: 8px;
 }
 
 .documents,
@@ -51,6 +59,8 @@
 }
 
 .tools {
+  min-width: 0;
+  max-width: 100%;
   gap: .65rem;
 }
 
@@ -96,7 +106,8 @@
     display: grid;
     grid-template-columns: auto auto;
     justify-content: start;
-    gap: .1rem 1.5rem;
+    gap: .1rem min(1.5rem, 5vw);
+    max-width: 100%;
   }
 
   .tools {
@@ -107,6 +118,18 @@
   .documents > * {
     justify-self: start;
     min-height: 2rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .tools {
+    flex-wrap: wrap;
+  }
+
+  /* Give search a row of its own when enlarged text crowds the input. */
+  .toolbar .tools :global(.tscc-search) {
+    flex: 1 1 9rem;
+    min-width: 0;
   }
 }
 

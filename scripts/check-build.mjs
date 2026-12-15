@@ -38,6 +38,10 @@ if (!searchIndex.includes("open-ondemand") || !searchIndex.includes("submit-jobs
   throw new Error("The continuous guide sections are missing from the search index.");
 }
 
+const credit = "Source on the SDSC website";
+const lead = "Get access, prepare your data";
+for (const removed of [credit, lead]) assert(!searchIndex.includes(removed), removed);
+
 const sitemap = await readFile("build/sitemap.xml", "utf8");
 const project = "TSCC-User-Guide";
 for (const route of canonicalRoutes) {
@@ -66,6 +70,9 @@ for (const document of guideDocuments) {
   assert.equal(ids.length, new Set(ids).size, `Duplicate ID on ${document.path}`);
   ids.forEach(id => migratedIds.add(id));
   assert.equal($("main h1").text(), document.title);
+  assert.equal($(".guide-hero > :not(.guide-title-band)").length, 0, document.path);
+  assert.equal($(".guide-hero + .guide-layout").length, 1, document.path);
+  for (const removed of [credit, lead]) assert(!$("main").text().includes(removed), removed);
   assert(!($('meta[name="robots"]').attr("content") ?? "").includes("noindex"), document.path);
   for (const {id, path} of document.sections) {
     const section = $(`[data-guide-section="${id}"]`);
@@ -85,6 +92,11 @@ for (const document of guideDocuments) {
       assert.deepEqual(text(".command-line > code, code.inline-command"), reviewed, `Command spacing in ${id}`);
     }
     assert.equal(section.find("p:empty, strong:empty").length, 0, `Empty text wrapper in ${id}`);
+    const labels = id === "system" ? ["Node type"] : id === "software" ? Array(3).fill("Language") : [];
+    assert.deepEqual(text("th:first-child > .guide-table-label"), labels, id);
+    assert(text("th").every(value => value.trim()), "Empty table heading in " + id);
+    // Compare all original cells and prose after verifying the added accessible names.
+    section.find("th:first-child > .guide-table-label").remove();
     const cells = expected.tables.slice();
     if (id === "allocations") {
       assert.deepEqual(cells.slice(0, 6), [" GPU ", " Allocation factor ", "  ", "  ", " A40 ", " 10 "]);
@@ -205,7 +217,8 @@ for (const document of guideDocuments) {
     }
     verifyReadingFlow(id, prose, $);
     verifyCommandFlow(id, prose, $);
-    const normalized = verifyProseSpacing(id, prose.text().replace(/\s+/g, " ").trim());
+    // Only the comparison copy includes the imported source credit.
+    const normalized = verifyProseSpacing(id, (prose.text() + credit).replace(/\s+/g, " ").trim());
     assert.equal(sha256(normalized), expected.proseSha256, `Reader text changed in ${id}`);
     const headings = outline.filter(h => !h.body);
     const actual = section.find("h2,h3,h4,h5,h6").map((_, el) => [[$(el).attr("id"), Number(el.name.slice(1))]]).get();

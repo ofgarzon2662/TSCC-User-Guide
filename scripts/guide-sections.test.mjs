@@ -32,11 +32,26 @@ test("Four unique documents own every reviewed topic and heading", () => {
 
 test("Reviewed content matches the pinned blocks including literal code whitespace", async () => {
   for (const [section, blocks] of Object.entries(baseline.sources)) {
-    let sourceText = (await readFile(`docs/${section}.mdx`, "utf8")).replaceAll("\r\n", "\n");
+    const sourceText = (await readFile(`docs/${section}.mdx`, "utf8")).replaceAll("\r\n", "\n");
     if (section === "index") {
-      // Compare the original title and context inside the new presentation wrapper.
-      sourceText = sourceText.replace(/^  <div className="guide-title-band">\n(    <p[^\n]*\n    <h1[^\n]*\n)  <\/div>\n/m,
-        (_, title) => title.replace(/^  /gm, ""));
+      // UX-15 retires the promotional lead and shortcuts. Pin the full
+      // replacement title, keeping all imported block hashes unchanged.
+      assert.equal(sourceText.trim(), `---
+id: index
+title: TSCC User Guide
+slug: /
+description: A searchable guide to cluster access, storage, software, Slurm jobs, and TSCC programs.
+hide_title: true
+hide_table_of_contents: true
+---
+
+<header className="guide-hero">
+  <div className="guide-title-band">
+    <p className="guide-context">Triton Shared Computing Cluster</p>
+    <h1 id="guide-title">TSCC User Guide</h1>
+  </div>
+</header>`);
+      continue;
     }
     const lines = sourceText.split("\n");
     let end = 0;

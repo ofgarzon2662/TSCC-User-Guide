@@ -1,10 +1,11 @@
-const [owner, repository] = (process.env.GITHUB_REPOSITORY ?? "ofgarzon2662/tscc-docs").split("/");
+const owner = process.env.GITHUB_REPOSITORY_OWNER ?? "ofgarzon2662";
+const repository = "TSCC-User-Guide";
 
 export default {
   title: "TSCC User Guide",
   tagline: "Triton Shared Computing Cluster",
   url: `https://${owner}.github.io`,
-  baseUrl: "/TSCC-User-Guide/",
+  baseUrl: `/${repository}/`,
   favicon: "img/brand/sdsc-tab.png",
   organizationName: owner,
   projectName: repository,

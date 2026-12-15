@@ -1,6 +1,6 @@
 # Implementation plan · Reading and navigating the TSCC User Guide
 
-**Status** Revised after maintainer review, 2026-12-14. **Branch** `codex/spec-kit-foundation`. **Input** [NAV-01–09 and UX-01–14](spec.md). The single-page reference is `1ab4bae`. The four-page reviews used `18c1d94` and `073f1e2`.
+**Status** Revised after maintainer review, 2026-12-14. **Branch** `codex/spec-kit-foundation`. **Input** [NAV-01–09 and UX-01–15](spec.md). The single-page reference is `1ab4bae`. The four-page reviews used `18c1d94` and `073f1e2`.
 
 ## Summary
 
@@ -64,6 +64,8 @@ For UX-14, scan every rendered article and compare flagged passages with the imp
 
 For T044, restrict assembly changes to the five reviewed job submission examples and the Linux or Mac SSH configuration. Remove the imported single-space indentation and stray argument gaps, restore the GPU and OpenMP directive line breaks, and align the five SSH properties under their host. The sole non-whitespace change in these examples restores the missing `#` in the OpenMP script’s first line, `#!/bin/bash`, consistent with [Slurm’s batch script validation](https://github.com/SchedMD/slurm/blob/master/src/sbatch/sbatch.c#L661-L670). Compare each copied example with an independently reviewed, character-for-character expectation. Retain the original MDX, screenshots and baseline fixtures.
 
+For UX-15 remove the lead and common-task navigation in `docs/index.mdx` and retire their styles. Suppress only the generated source credit at the end of each section during assembly. Keep imported snapshots and the manifest intact. Label the four blank leading headers for assistive technology. Compare the remaining text, data and anchors to the frozen inventory. Close the mobile disclosure on focus exit and let narrow search controls wrap with enlarged text. Bound the pinned toolbar to half the viewport when even the controls cannot fit. Keep aria-current and include the location in the active link’s accessible name for readers that skip the state during continuous reading.
+
 ## Verification matrix
 
 | Requirement | Evidence needed before release |
@@ -84,12 +86,13 @@ For T044, restrict assembly changes to the five reviewed job submission examples
 | UX-12 | Compare the explanation to the dated `user_13` row. Check the period, displayed percentage, spelling and account bookmark mapping from `#cwos` to `#guide-account-cwos` at `18005006 − 8923 = 17996083`. Confirm all numbers, instructions and the job charge example are unchanged. |
 | UX-13 | Check both paths and both commands by exact text in the production build and by copying in the browser. At 320 CSS pixels, check the intact socket path, attached punctuation, single SSH line and absence of page overflow. Compare configuration values, `MaxSessions` and surrounding wording with the baseline, allowing the indentation specified in T044. |
 | UX-14 | Automate checks for markup leaks, empty elements, accidental spacing, broken inline text and detached punctuation across all four articles. Verify copy text and source fidelity. Inspect representative passages on each page at 320 CSS pixels and desktop width in both themes, including line wraps and page overflow. |
+| UX-15 | Check all four articles, the index, the direct transition from title to content, the unchanged destinations, table header names, Tab exit on core and NIST, and typed search at 200% text. |
 | Findability | Give a reader two tasks from the landing page: find the home storage quota and a Hotel policy. Record the path taken, any wrong turns, and whether they reached the right passage without prompting. Resolve misleading labels before release. |
 
 ## Security, rollback and completion
 
-The December 3 review in `SECURITY-REVIEW.md` describes an earlier advisory snapshot. On December 14 the PR’s full npm audit reported 20 high and 14 moderate findings; the job stopped there. Dependabot separately listed two high alerts for websocket-driver. These counts come from different tools. Inspect the dependency paths, remediate with reviewed upgrades or targeted overrides, refresh the lockfile and security record, rerun full and production high-threshold audits and the entire browser suite. Keep the required check enforced. [Observed CI failure](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49406306175/job/152069312634)
+On December 14 the earlier PR run stopped at the full audit with 20 high and 14 moderate findings. The separate local review of the previous lockfile recorded 19 high findings in the full audit and 20 in production. See [the December 14 security review](../../SECURITY-REVIEW.md) for the reviewed overrides and clean installation. Both high-threshold audits remain required in CI. [Observed CI failure](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49406306175/job/152069312634)
 
 Keep Actions pinned, verification read-only and Pages/OIDC writes scoped to the canonical deployment job. Prepare and verify rollback at the final prefix before retiring the old name. See [release and recovery](research.md).
 
-**Review exit:** approve content ownership and the hosting design, then derive tasks from this plan and run the cross-artifact analysis. Deployment and acceptance results belong to the subsequent implementation.
+Track verification, release and recovery evidence against [the tasks](tasks.md).

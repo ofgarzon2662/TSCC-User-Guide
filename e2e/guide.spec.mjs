@@ -8,6 +8,13 @@ for (const route of [".", "condo/", "hotel/", "nist-800-171/", "search/"]) {
     expect((await page.goto(route)).ok()).toBeTruthy();
     const main = page.getByRole("main");
     await expect(main.getByRole("heading", {level: 1})).toBeVisible();
+    await expect(main).not.toContainText("Source on the SDSC website");
+    if (route === ".") {
+      await expect(main.locator(".guide-hero + .guide-layout")).toHaveCount(1);
+      await expect(main.locator(".guide-lead, .guide-shortcuts")).toHaveCount(0);
+      await expect(main.getByRole("columnheader", {name: "Node type", exact: true})).toHaveCount(1);
+      await expect(main.getByRole("columnheader", {name: "Language", exact: true})).toHaveCount(3);
+    }
     await page.keyboard.press("Tab");
     if (await page.evaluate(() => document.activeElement === document.body)) await page.keyboard.press("Tab");
     const skip = page.getByRole("link", {name: /skip to main content/i});

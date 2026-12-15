@@ -85,6 +85,7 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | UX-12 account usage explanation | T040 |
 | UX-13 multiplexing paths, punctuation and commands | T041 |
 | UX-14 formatting audit across all four articles and technical examples | T042–T044 |
+| UX-15 direct entry and accessible controls | T045 and the convergence checks below |
 
 ## Visual revision from maintainer review
 
@@ -112,18 +113,37 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 - [x] T043 UX-14 After T042, run automated build and browser regression checks across all four documents. Verify copied examples and inspect representative passages on each page at 320 CSS pixels and desktop width in both themes. Record the results and any unresolved cases.
 - [x] T044 UX-14 Repair the reviewed spacing and line breaks in the two Hotel scripts, TensorFlow, OpenMP, GPU job and SSH configuration. Restore the missing leading `#` in the OpenMP script and verify its first line is `#!/bin/bash`. Independently verify exact copied text, options, comments, strings and deliberate separators. Keep all source fixtures and original images unchanged.
 
-## Candidate verification
+## Earlier candidate verification
 
 The six technical examples were compared character by character after selection in both Playwright projects. All four Bash examples passed syntax-only checks with `bash -n`. The TensorFlow example parsed with Python 3.11 using `ast.parse`. No cluster connection, job submission or runtime validation was performed. The OpenMP source uses `--output` twice. This pass preserves those options for a TSCC maintainer to review.
 
 The reading and navigation follow-up at [b6d9b63](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49426207074) passed the production build, nine unit tests and 54 desktop and mobile Playwright cases locally, including axe scans. Both npm audits found zero vulnerabilities. Review at 320 and 1440 CSS pixels covered all four documents in light and dark. The toolbar stayed in reach, the title scrolled away, and Back to top restored heading focus. At 320 × 256 the logo row can scroll away. The navigation and article remain usable. Both tab preferences loaded the same official navy-on-white SDSC image.
 
-The whitespace audit checked inline punctuation and page overflow across all four pages at 86 viewport widths from 320 through 1440 CSS pixels. It found a stranded path comma and separated new-tab indicators. The repeat scan passed after the repairs. The build verifies five transcripts, 18 groups of imported terminal lines, the original commands and the reviewed changes to the first account explanation. The only removed table row was a blank spacer below the GPU allocation factor header. Empty cells within populated rows retain their original positions. T023–T026 remain open.
+The whitespace audit checked inline punctuation and page overflow across all four pages at 86 viewport widths from 320 through 1440 CSS pixels. It found a stranded path comma and separated new-tab indicators. The repeat scan passed after the repairs. The build verifies five transcripts, 18 groups of imported terminal lines, the original commands and the reviewed changes to the first account explanation. The only removed table row was a blank spacer below the GPU allocation factor header. Empty cells within populated rows retain their original positions. See the release review below.
 
-The earlier visual revision passed the production build, nine unit tests and the 40-case desktop/mobile Playwright suite locally. Direct review compared the official guide with the revised pages at 320, 375 and 1440 CSS pixels in both themes. At 320 the two 150-pixel marks stack. At 375 they fit side by side. The MTDC link and its period share a line, short companions have a single reading column, and the desktop core and NIST trees occupy the right rail. The dark-theme print check yielded black body text on white. Visual acceptance by the maintainer and the T023 reader checks remain open. [Current verification and screenshot report](https://github.com/ofgarzon2662/tscc-docs/pull/5/checks)
+The earlier visual revision passed the production build, nine unit tests and the 40-case desktop/mobile Playwright suite locally. Direct review compared the official guide with the revised pages at 320, 375 and 1440 CSS pixels in both themes. At 320 the two 150-pixel marks stack. At 375 they fit side by side. The MTDC link and its period share a line, short companions have a single reading column, and the desktop core and NIST trees occupy the right rail. The dark-theme print check yielded black body text on white. The next review covers the T023 checks. [Current verification and screenshot report](https://github.com/ofgarzon2662/tscc-docs/pull/5/checks)
 
 GitHub Actions verified commit `9b7fd84dd94340572d622b698d101884f1b056f3` on a clean Ubuntu runner. Eight unit tests and 30 desktop/mobile Playwright tests passed. Both npm audits reported zero vulnerabilities. The workflow retained the built site and the accessibility reports as PR artifacts. [Verification run](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49412532959)
 
 The four-document production build passed locally at the canonical base. The build checks covered the original rendered prose, tables, code examples, image descriptions and migrated targets against the frozen baseline. Desktop and mobile Playwright covered the four-document search index, new-tab behavior and opener isolation, keyboard selection, mobile navigation, theme persistence, 320-pixel reflow, and axe scans.
 
-Direct visual checks covered the storage page on desktop and at 320 pixels, grayscale code recognition, browser Find, and print rendering. Accessibility-tree inspection exposed nested disclosure buttons, current location, heading focus, and new-tab notices in both themes. Actual screen-reader speech and an observed reader finding a home quota and a Hotel policy remain open under T023. T024–T026 belong to the later authorized cutover.
+Direct visual checks covered the storage page on desktop and at 320 pixels, grayscale code recognition, browser Find, and print rendering. Accessibility-tree inspection exposed nested disclosure buttons, current location, heading focus, and new-tab notices in both themes. See the release review below for updated screen-reader and navigation evidence.
+
+## Maintainer review at `9c9cab9`
+
+- [x] T045 Apply UX-15 to the opening layout and all 13 generated source credits. Check the four built articles, search and unchanged source inventory, operational text and destinations.
+
+**Analysis.** The lead, shortcuts and generated credits are presentation elements outside the imported operational material. NAV-01 and principle 1 retain the source record. NAV-04 and UX-07 require visible keyboard focus even after leaving the outline. The table labels describe existing data. No constitutional amendment or production URL change is required for these edits.
+
+## Phase 8: Convergence
+
+- [x] T046 CRITICAL Close mobile contents when keyboard focus leaves the outline and verify the next target is visible on core and NIST per Constitution 3, NAV-04 and UX-07 (partial)
+- [x] T047 CRITICAL Restore a usable search field at 200% text and 320 CSS pixels and check for overflow per Constitution 3 and UX-15 (partial)
+- [x] T048 Name the empty node and compiler table headers without changing data or the visible wording per UX-15 (missing)
+- [x] T049 Exercise expanded contents and populated search with axe in both themes in CI per Principle 3 and NAV-07 (partial)
+- [x] T050 Distinguish historical CI counts from the December 14 lockfile review and record current gates per plan security review and T002 (partial)
+- [x] T051 Follow up on T023 and T047. Verify current-section speech during continuous reading and focus, and retain article access with combined zoom and enlarged text per UX-07 and UX-15.
+
+## Release review · December 14, 2026
+
+The [verification record](release.md) separates the checks performed on this candidate from the deployment and reader evidence. Use the linked CI run for the exact tested source revision. The production prefix is activated only by the authorized repository rename and a verified main build.

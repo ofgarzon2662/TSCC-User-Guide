@@ -101,6 +101,7 @@ html.docs-wrapper {
 
 .tscc-masthead {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
@@ -176,16 +177,6 @@ html.docs-wrapper {
   .tscc-search input {
     flex: 1;
     min-width: 0;
-  }
-
-  .guide-hero .guide-lead {
-    margin-block-start: 1rem;
-    font-size: 1rem;
-  }
-
-  .guide-hero .guide-shortcuts {
-    column-gap: .75rem;
-    font-size: .9375rem;
   }
 }
 
@@ -348,12 +339,6 @@ html.docs-wrapper {
   }
 }
 
-.guide-layout,
-.guide-lead,
-.guide-shortcuts {
-  margin-inline: var(--guide-gutter);
-}
-
 .guide-hero .guide-context {
   margin: 0 0 .2rem;
   font-size: 1rem;
@@ -388,27 +373,17 @@ html.docs-wrapper {
   }
 }
 
-.guide-lead {
-  margin-block: 1.5rem .5rem;
-  max-width: 75ch;
-  font-size: 1.125rem;
-}
-
-.guide-shortcuts {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .25rem 1.3rem;
-}
-
-.guide-shortcuts a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.5rem;
-  font-weight: 600;
+.guide-table-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .guide-layout {
+  margin-inline: var(--guide-gutter);
   display: grid;
   grid-template-areas: "article outline";
   grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
@@ -687,8 +662,7 @@ footer :focus-visible {
   }
 
   .guide-contents-desktop,
-  .guide-contents-mobile,
-  .guide-shortcuts {
+  .guide-contents-mobile {
     display: none;
   }
 

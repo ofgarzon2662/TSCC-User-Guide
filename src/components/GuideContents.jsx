@@ -24,6 +24,7 @@ function Branch({nodes, expanded, active, toggle, select}) {
         <span aria-hidden="true" className="outline-chevron" />
       </button>}
       <a href={`#${node.id}`} aria-current={active === node.id ? "location" : undefined}
+        aria-label={active === node.id ? `${node.title}, current section` : undefined}
         onClick={event => select(event, node.id)}>{node.title}</a>
     </div>
     {expanded.has(node.id) && node.children.length > 0 &&
@@ -113,6 +114,12 @@ export default function GuideContents({headings}) {
     setActive(id);
   }
 
+  function closeOnExit({currentTarget, relatedTarget}) {
+    // Keep the tree open between its controls, but never cover the next
+    // link when the reader tabs out in either direction.
+    if (relatedTarget && !currentTarget.contains(relatedTarget)) currentTarget.open = false;
+  }
+
   // Keep a reading marker on the nearest visible ancestor without opening
   // branches the reader has deliberately collapsed.
   let current = byId.get(active);
@@ -124,6 +131,9 @@ export default function GuideContents({headings}) {
   </nav>;
   return <>
     <div className="guide-contents-desktop"><p className="contents-heading">On this page</p>{contents}</div>
-    <details ref={mobile} className="guide-contents-mobile"><summary>On this page</summary>{contents}</details>
+    <details ref={mobile} className="guide-contents-mobile" onBlur={closeOnExit}>
+      <summary>On this page</summary>
+      {contents}
+    </details>
   </>;
 }

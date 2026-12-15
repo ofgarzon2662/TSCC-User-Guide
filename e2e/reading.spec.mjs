@@ -57,13 +57,34 @@ test("short viewports retain navigation and reading space after the title scroll
   await expect(page.locator(".guide-context")).toBeInViewport({ratio: 1});
 });
 
+test("Tab leaves the mobile contents for an unobscured article control on the guide and NIST", async ({page, isMobile}) => {
+  await page.setViewportSize(isMobile ? {width: 320, height: 740} : {width: 568, height: 320});
+  for (const route of ["./#guide-access-logging-in-for-general-use", "nist-800-171/#guide-nist-800-171-rates"]) {
+    await page.goto(route);
+    const contents = page.locator(".guide-contents-mobile");
+    await contents.locator("summary").press("Enter");
+    const last = contents.getByRole("link").last();
+    await last.focus();
+    await expect(last).toBeFocused();
+    await page.keyboard.press("Tab");
+    await expect(contents).toHaveJSProperty("open", false);
+    const next = page.locator(".guide-reading :focus");
+    await expect(next).toHaveCount(1);
+    await expect.poll(() => next.evaluate(el => {
+      const box = el.getBoundingClientRect();
+      const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+      return el.contains(hit);
+    })).toBe(true);
+  }
+});
+
 test("contents disclosures preserve reading and focus at the selected subsection", async ({page, isMobile, context}, testInfo) => {
   const quotaId = "guide-storage-storage-limitations-and-quota";
   await page.goto("./#" + quotaId);
   const mobileToggle = page.locator(".guide-contents-mobile summary");
   if (isMobile) await mobileToggle.press("Enter");
   const tree = page.getByRole("navigation", {name: "Guide contents"});
-  const quota = tree.getByRole("link", {name: "Storage Limitations and Quota", exact: true});
+  const quota = tree.locator(`a[href="#${quotaId}"]`);
   await expect(quota).toBeVisible();
   await expect(page.locator("#" + quotaId)).toBeVisible();
   const collapse = tree.getByRole("button", {name: "Collapse Storage and data transfer", exact: true});
@@ -74,8 +95,19 @@ test("contents disclosures preserve reading and focus at the selected subsection
   await tree.getByRole("button", {name: "Expand Storage and data transfer", exact: true}).press("Enter");
   await expect(quota).toBeVisible();
   await expect(quota).toHaveAttribute("aria-current", "location");
-  await expectAccessible(page, testInfo, "expanded");
-  const home = tree.getByRole("link", {name: "Home File System Overview", exact: true});
+  await expect(quota).toHaveAccessibleName("Storage Limitations and Quota, current section");
+  for (const theme of ["light", "dark"]) {
+    if (theme === "dark") {
+      await page.getByRole("button", {name: /switch between dark and light mode/i}).first().press("Enter");
+      // Leaving the mobile tree to change theme can close the disclosure.
+      if (isMobile && !await tree.isVisible()) await mobileToggle.press("Enter");
+    }
+    await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
+    await expect(quota).toBeVisible();
+    await expectAccessible(page, testInfo, `expanded-${theme}`);
+  }
+  const home = tree.locator('a[href="#guide-storage-home-file-system-overview"]');
+  await expect(home).toHaveText("Home File System Overview");
   await home.press("Enter");
   const heading = page.locator("#guide-storage-home-file-system-overview");
   await expect(heading).toBeFocused();
@@ -87,6 +119,7 @@ test("contents disclosures preserve reading and focus at the selected subsection
   await expect(page).toHaveURL(/#guide-storage-home-file-system-overview$/);
   if (isMobile) await mobileToggle.press("Enter");
   await expect(home).toHaveAttribute("aria-current", "location");
+  await expect(home).toHaveAccessibleName("Home File System Overview, current section");
 });
 
 test("quota and SSH commands occupy their own readable line", async ({page}) => {
