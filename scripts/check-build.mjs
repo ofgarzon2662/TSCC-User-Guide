@@ -5,6 +5,7 @@ import {load} from "cheerio";
 import {routes} from "./routes.mjs";
 import {verifyReadingFlow, verifyProseSpacing} from "./reading-flow.mjs";
 import {verifyCommandFlow} from "./command-flow.mjs";
+import {formatScript} from "./script-format.mjs";
 import {verifyTerminalSpacing} from "./terminal-spacing.mjs";
 import assert from "node:assert/strict";
 import baseline from "./fixtures/guide-baseline.json" with {type: "json"};
@@ -111,7 +112,12 @@ for (const document of guideDocuments) {
       $(el).replaceWith(id === "allocations" ? " " : "");
     });
     verifyTerminalSpacing(id, prose, $);
-    assert.deepEqual(prose.find("pre").map((_, el) => $(el).text()).get(), expected.scripts, `Scripts changed in ${id}`);
+    const scripts = prose.find("pre");
+    const reviewedScripts = expected.scripts.map(script => formatScript(id, script));
+    assert.deepEqual(scripts.map((_, el) => $(el).text()).get(), reviewedScripts, `Scripts changed in ${id}`);
+    scripts.each((index, el) => {
+      if (reviewedScripts[index] !== expected.scripts[index]) $(el).text(expected.scripts[index]);
+    });
     // Check each repaired DOM boundary before reconstructing the original
     // reader text strictly in the copy used for the frozen prose hash.
     if (id === "account") {

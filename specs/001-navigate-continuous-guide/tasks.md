@@ -84,7 +84,7 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | UX-10–11 punctuation and copyable code | T038–T039 |
 | UX-12 account usage explanation | T040 |
 | UX-13 multiplexing paths, punctuation and commands | T041 |
-| UX-14 formatting audit across all four articles | T042–T043 |
+| UX-14 formatting audit across all four articles and technical examples | T042–T044 |
 
 ## Visual revision from maintainer review
 
@@ -107,13 +107,16 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 - [x] T038 UX-10 Attach punctuation to the two command introductions during assembly. Check the rendered passages, exact command text, `and/or`, sample output and ellipses against the unchanged source and baseline.
 - [x] T039 UX-11 Repair the three inline references, remove eight empty code elements and any wrappers left empty, and convert nonbreaking spaces one for one in the 15 affected displayed command strings after UX-05. Verify exact copying, indentation, arguments, placeholders and unchanged surrounding prose.
 - [x] T040 UX-12 Clarify only the usage period and displayed percentage and correct “remainins” in the first Account/User explanation. Check the dated report, numeric values, account bookmark mapping from `#cwos` to `#guide-account-cwos` and unchanged remainder against the baseline.
-- [x] T041 UX-13 Keep the permissions example inline, join the socket path and trim the file path and SSH example. Check exact copies, 320-pixel reflow and the built guide against the unchanged configuration and prose.
+- [x] T041 UX-13 Keep the permissions example inline, join the socket path and trim the file path and SSH example. Check exact copies, 320-pixel reflow and the built guide against the original configuration values and prose, allowing the indentation specified in T044.
 - [x] T042 UX-14 Scan all four rendered articles for stray spacing, broken inline text, detached punctuation, blank or break-only labels and wrappers, empty code and visible markup. Compare findings with the source and fix confirmed formatting defects while preserving wording, IDs and meaningful line breaks and alignment.
 - [x] T043 UX-14 After T042, run automated build and browser regression checks across all four documents. Verify copied examples and inspect representative passages on each page at 320 CSS pixels and desktop width in both themes. Record the results and any unresolved cases.
+- [x] T044 UX-14 Repair the reviewed spacing and line breaks in the two Hotel scripts, TensorFlow, OpenMP, GPU job and SSH configuration. Restore the missing leading `#` in the OpenMP script and verify its first line is `#!/bin/bash`. Independently verify exact copied text, options, comments, strings and deliberate separators. Keep all source fixtures and original images unchanged.
 
 ## Candidate verification
 
-The reading and navigation follow-up passed the production build, nine unit tests and 54 desktop and mobile Playwright cases locally, including axe scans. Both npm audits found zero vulnerabilities. Review at 320 and 1440 CSS pixels covered all four documents in light and dark. The toolbar stayed in reach, the title scrolled away, and Back to top restored heading focus. At 320 × 256 the logo row can scroll away. The navigation and article remain usable. Both tab preferences loaded the same official navy-on-white SDSC image.
+The six technical examples were compared character by character after selection in both Playwright projects. All four Bash examples passed syntax-only checks with `bash -n`. The TensorFlow example parsed with Python 3.11 using `ast.parse`. No cluster connection, job submission or runtime validation was performed. The OpenMP source uses `--output` twice. This pass preserves those options for a TSCC maintainer to review.
+
+The reading and navigation follow-up at [b6d9b63](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49426207074) passed the production build, nine unit tests and 54 desktop and mobile Playwright cases locally, including axe scans. Both npm audits found zero vulnerabilities. Review at 320 and 1440 CSS pixels covered all four documents in light and dark. The toolbar stayed in reach, the title scrolled away, and Back to top restored heading focus. At 320 × 256 the logo row can scroll away. The navigation and article remain usable. Both tab preferences loaded the same official navy-on-white SDSC image.
 
 The whitespace audit checked inline punctuation and page overflow across all four pages at 86 viewport widths from 320 through 1440 CSS pixels. It found a stranded path comma and separated new-tab indicators. The repeat scan passed after the repairs. The build verifies five transcripts, 18 groups of imported terminal lines, the original commands and the reviewed changes to the first account explanation. The only removed table row was a blank spacer below the GPU allocation factor header. Empty cells within populated rows retain their original positions. T023–T026 remain open.
 

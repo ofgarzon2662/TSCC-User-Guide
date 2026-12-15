@@ -3,6 +3,7 @@ import {basename} from "node:path";
 import {resolveGuideLink} from "./guide-links.mjs";
 import {repairReadingFlow} from "./reading-flow.mjs";
 import {repairCommandFlow} from "./command-flow.mjs";
+import {formatScript} from "./script-format.mjs";
 import {repairTerminalSpacing} from "./terminal-spacing.mjs";
 import {createSlugger} from "@docusaurus/utils";
 import {load} from "cheerio";
@@ -103,8 +104,7 @@ async function assembleSection({id, title, path}, document, imports, headings) {
       const commands = JSON.parse(literal).trim().replace(/@\s+/, "@").replace(/\s+(?=\$ ssh -l )/, "\n");
       return `<code>{${JSON.stringify(commands)}}</code>`;
     });
-    // Restrict the import repairs to the Linux/Mac instructions. The SSH
-    // configuration block and its indentation must pass through untouched.
+    // Repair the inline Linux/Mac instructions separately from the SSH block.
     source = source.replace(/^### Linux or Mac:\n[\s\S]*?(?=^### Windows:)/m, passage => passage
       .replace('<code>{" ~/.ssh/config"}</code>', '<code>{"~/.ssh/config"}</code>')
       .replace(`(i.e.: ${commandLine("chmod 600 ~/.ssh/config")}) .`,
@@ -114,6 +114,9 @@ async function assembleSection({id, title, path}, document, imports, headings) {
       .replace(/<code>\{" +\$ ssh tscc(?:\\[nt])+"\}<\/code>/, '<code>{"$ ssh tscc"}</code>'));
   }
   source = repairCommandFlow(id, source);
+  // Format original script blocks before terminal output is assembled.
+  source = source.replace(/(<pre(?: [^>]*)?><code>)\{("(?:[^"\\]|\\.)*")\}<\/code><\/pre>/g,
+    (_, opening, literal) => `${opening}{${JSON.stringify(formatScript(id, JSON.parse(literal)))}}</code></pre>`);
   source = repairTerminalSpacing(id, source);
   source = cleanProseSpaces(source);
   const aliases = new Map();

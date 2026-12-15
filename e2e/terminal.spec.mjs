@@ -1,6 +1,35 @@
 import {readFile} from "node:fs/promises";
 import {test, expect} from "@playwright/test";
 
+// Use the original captured strings as the independent copy oracle. Keep
+// comments, blank separators, quoted arguments and option spelling intact.
+test("SSH and job examples copy without editor padding or joined directives", async ({page}) => {
+  const {rendered} = JSON.parse(await readFile("scripts/fixtures/guide-baseline.json", "utf8"));
+  const [cpu, gpu, , openmp, amber] = rendered["submit-jobs"].scripts;
+  const leftAlign = text => text.split("\n").map(line => line.trimStart()).join("\n");
+  const expected = [
+    [
+      "#TSCC Account", "Host tscc", "  HostName login.tscc.sdsc.edu", "  User YOUR_USER_NAME",
+      "  ControlPath ~/.ssh/%r@%h:%p", "  ControlMaster auto", "  ControlPersist 10",
+    ].join("\n"),
+    leftAlign(cpu),
+    leftAlign(gpu).replace(/singularity exec -nv.+$/, "singularity exec -nv tensorflow2.9.sif python tensorflowtest.py"),
+    [
+      "import tensorflow as tf", 'print("TensorFlow version:", tf.__version__)',
+      'hello = tf.constant("Hello, TensorFlow!")', "print(hello.numpy().decode())",
+    ].join("\n"),
+    "#" + openmp.replace(" #SBATCH --output slurm-%j.out", "\n#SBATCH --output slurm-%j.out"),
+    leftAlign(amber).replace("bash #SBATCH", "bash\n#SBATCH").replace("srun  -n", "srun -n"),
+  ];
+  await page.goto("./#guide-access-linux-or-mac");
+  const scripts = page.locator(':is([data-guide-section="access"], [data-guide-section="submit-jobs"]) pre:not([data-terminal-lines]) > code');
+  await expect(scripts).toHaveCount(expected.length);
+  for (const [i, text] of expected.entries()) {
+    await scripts.nth(i).selectText();
+    expect(await page.evaluate(() => getSelection().toString())).toBe(text);
+  }
+});
+
 test("command introductions, inline examples and account placeholders copy cleanly", async ({page}) => {
   await page.goto("./#account");
   const guide = page.locator(".guide-reading");
@@ -28,7 +57,8 @@ test("command introductions, inline examples and account placeholders copy clean
 
 test("account and partition reports support selection and keyboard scrolling at 320px", async ({page}) => {
   await page.setViewportSize({width: 320, height: 720});
-  await page.goto("./#allocations");
+  await page.goto("./");
+  await page.evaluate(() => document.fonts.ready);
   const blocks = page.locator("pre[data-terminal-lines]");
   await expect(blocks).toHaveCount(18);
   const lineCounts = await blocks.evaluateAll(items => items.every(el =>
@@ -48,8 +78,15 @@ test("account and partition reports support selection and keyboard scrolling at 
     await expect(pre).toHaveCSS("white-space", "pre");
     await expect(pre).toHaveCSS("overflow-x", "auto");
     await expect(pre).toHaveAttribute("tabindex", "0");
-    await pre.press("ArrowRight");
+    // End the previous text selection before using the arrow for scrolling.
+    // Otherwise the browser can use the first key to collapse the selection.
+    await page.evaluate(() => getSelection().removeAllRanges());
+    await pre.scrollIntoViewIfNeeded();
+    await pre.focus();
     await expect(pre).toBeFocused();
+    await expect(pre).toBeInViewport();
+    expect(await pre.evaluate(el => el.scrollWidth > el.clientWidth)).toBe(true);
+    await page.keyboard.press("ArrowRight");
     await expect.poll(() => pre.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
     const sample = pre.locator("samp");
     await sample.selectText();
