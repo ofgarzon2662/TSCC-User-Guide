@@ -21,7 +21,7 @@ function Branch({nodes, expanded, active, toggle, select}) {
       {node.children.length > 0 && <button type="button"
         aria-label={`${expanded.has(node.id) ? "Collapse" : "Expand"} ${node.title}`}
         aria-expanded={expanded.has(node.id)} onClick={() => toggle(node.id)}>
-        <span aria-hidden="true">{expanded.has(node.id) ? "▾" : "▸"}</span>
+        <span aria-hidden="true" className="outline-chevron" />
       </button>}
       <a href={`#${node.id}`} aria-current={active === node.id ? "location" : undefined}
         onClick={event => select(event, node.id)}>{node.title}</a>
@@ -66,7 +66,8 @@ export default function GuideContents({headings}) {
         frame = 0;
         const first = elements[0];
         if (!first) return;
-        const top = (parseFloat(getComputedStyle(first).scrollMarginTop) || 80) + 2;
+        const pinned = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+        const top = pinned + parseFloat(getComputedStyle(first).scrollMarginTop) + 2;
         // Near the end of a short page the selected heading cannot always
         // align to the sticky header. Keep that visible deep link selected.
         const target = elements.find(el => "#" + el.id === window.location.hash);
@@ -112,7 +113,15 @@ export default function GuideContents({headings}) {
     setActive(id);
   }
 
-  const contents = <nav aria-label="Guide contents"><Branch nodes={roots} {...{expanded, active, toggle, select}} /></nav>;
+  // Keep a reading marker on the nearest visible ancestor without opening
+  // branches the reader has deliberately collapsed.
+  let current = byId.get(active);
+  for (let parent = current?.parent; parent?.id; parent = parent.parent) {
+    if (!expanded.has(parent.id)) current = parent;
+  }
+  const contents = <nav aria-label="Guide contents">
+    <Branch nodes={roots} active={current?.id} {...{expanded, toggle, select}} />
+  </nav>;
   return <>
     <div className="guide-contents-desktop"><p className="contents-heading">On this page</p>{contents}</div>
     <details ref={mobile} className="guide-contents-mobile"><summary>On this page</summary>{contents}</details>

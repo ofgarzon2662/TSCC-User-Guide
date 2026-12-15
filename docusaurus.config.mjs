@@ -5,6 +5,7 @@ export default {
   tagline: "Triton Shared Computing Cluster",
   url: `https://${owner}.github.io`,
   baseUrl: "/TSCC-User-Guide/",
+  favicon: "img/brand/sdsc-tab.png",
   organizationName: owner,
   projectName: repository,
   trailingSlash: true,
@@ -42,6 +43,7 @@ export default {
       items: [],
     },
     footer: {
+      copyright: `© ${new Date().getFullYear()}, Regents of the University of California`,
       links: [
         {
           title: "TSCC resources",

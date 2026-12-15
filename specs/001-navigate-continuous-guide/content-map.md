@@ -4,7 +4,7 @@ Review draft based on site revision `1ab4bae`. Canonical paths below are relativ
 
 ## Proposed outline
 
-- **Core guide** — Introduction; Get started (system, sign-in, storage, software); Use the cluster (allocations, job submission, Slurm, account, Open OnDemand, citations). The two group names organize the sidebar. Their children are article topics.
+- **Core guide** — The introduction precedes ten topics. This map groups them editorially under **Get started** (system, sign-in, storage, software) and **Use the cluster** (allocations, job submission, Slurm, account, Open OnDemand, citations). The sidebar lists the ten article topics directly.
 - **TSCC Condo** — Program overview, resources and fees, indirect costs, warranty, time-sharing, and joining.
 - **TSCC Hotel** — Program overview, compute resources, indirect costs, and joining.
 - **TSCC NIST 800-171 Compliant Environment** — Audience, access request, usage models, rates, indirect costs, onboarding, and questions.
@@ -42,13 +42,16 @@ Source [docs/access.mdx](../../docs/access.mdx). Old topic `/access/` → `#acce
 | Lines | Source heading or block | Proposed parent | Fragment |
 | --- | --- | --- | --- |
 | 1–15 | Introduction and source setup | Get access and sign in | `#access` |
-| 16–19 | Acceptable Use Policy | Get access and sign in | `#guide-access-acceptable-use-policy` |
-| 20–31 | Acceptable Use Policy for CUI/CAD / NIST 800-171–Compliant Operations: | Get access and sign in | `#guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations` |
-| 32–41 | Getting a trial account: | Get access and sign in | `#guide-access-getting-a-trial-account` |
-| 42–45 | Joining the Condo Program | Get access and sign in | `#guide-access-joining-the-condo-program` |
-| 46–49 | Joining the Hotel Program | Get access and sign in | `#guide-access-joining-the-hotel-program` |
-| 50–67 | Logging In for general use | Get access and sign in | `#guide-access-logging-in-for-general-use` |
-| 68–71 | Logging in to the CUI/NIST SP 800-171 compliant environment | Get access and sign in | `#guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment` |
+| Group | Access policies | Get access and sign in | `#guide-access-policies` |
+| 16–19 | Acceptable Use Policy | Access policies | `#guide-access-acceptable-use-policy` |
+| 20–31 | Acceptable Use Policy for CUI/CAD / NIST 800-171–Compliant Operations: | Access policies | `#guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations` |
+| Group | Account options | Get access and sign in | `#guide-access-account-options` |
+| 32–41 | Getting a trial account: | Account options | `#guide-access-getting-a-trial-account` |
+| 42–45 | Joining the Condo Program | Account options | `#guide-access-joining-the-condo-program` |
+| 46–49 | Joining the Hotel Program | Account options | `#guide-access-joining-the-hotel-program` |
+| Group | Sign-in methods | Get access and sign in | `#guide-access-sign-in-methods` |
+| 50–67 | Logging In for general use | Sign-in methods | `#guide-access-logging-in-for-general-use` |
+| 68–71 | Logging in to the CUI/NIST SP 800-171 compliant environment | Sign-in methods | `#guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment` |
 | 72–77 | Set up multiplexing for TSCC Host | Get access and sign in | `#guide-access-set-up-multiplexing-for-tscc-host` |
 | 78–91 | Linux or Mac: | Set up multiplexing for TSCC Host | `#guide-access-linux-or-mac` |
 | 92–106 | Windows: | Set up multiplexing for TSCC Host | `#guide-access-windows` |

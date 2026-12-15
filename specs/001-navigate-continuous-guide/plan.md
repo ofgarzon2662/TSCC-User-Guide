@@ -1,6 +1,6 @@
 # Implementation plan · Reading and navigating the TSCC User Guide
 
-**Status** Revised after maintainer review, 2026-12-14. **Branch** `codex/spec-kit-foundation`. **Input** [NAV-01–09 and UX-01–03](spec.md). The single-page reference is `1ab4bae`. The four-page preview used for visual review is `18c1d94`.
+**Status** Revised after maintainer review, 2026-12-14. **Branch** `codex/spec-kit-foundation`. **Input** [NAV-01–09 and UX-01–14](spec.md). The single-page reference is `1ab4bae`. The four-page reviews used `18c1d94` and `073f1e2`.
 
 ## Summary
 
@@ -42,6 +42,26 @@ Extend the existing shared header, link component, document model and reading st
 
 The visual reference uses a compact full-width title band, a common left edge for headings and body text, and a quiet sand panel to the right of the article. Use those relationships on wide screens. Place the mobile contents disclosure before the article. Preserve the shared theme control, local search, visible focus and bounded line length. The maintainer reviews representative screenshots against the official site to judge the final visual result.
 
+## Reading and navigation follow-up
+
+Use the existing document model for the three access group headings and the order of their children. The article and nested navigation derive from the same outline. New structural headings have their own IDs and preserve all historical targets. Keep the eight access titles and the two platform instructions in their existing order. Differentiate heading levels in shared styles and replace boxed controls with directional chevrons. Track the active article heading independently of expansion. Apply the current-location marker to its nearest visible ancestor while its branch is collapsed.
+
+Keep the original migration inventory and images as provenance. Use reviewed text transcriptions in place of five terminal screenshots at their existing positions, with exact output checks independent of the original image count. Limit SSH whitespace repair to the two general-use commands. Validate the new text explicitly, then verify the surrounding prose against the original baseline. These reviewed substitutions supersede the visual image count at T009.
+
+Keep the blue title band, including the H1 and any context line, in normal article flow at the top of every document. Pin only the shared masthead and toolbar. Measure the pinned rows to position heading targets, mobile disclosures, focus and the desktop contents panel. Retain both rows at 568 × 320 CSS pixels. If the compact header would consume the reading area at high zoom, allow the logo row to scroll away and adjust the offsets. Preserve both marks at the page start. Keep one Back to top control in the pinned toolbar. Reproduce the official footer through the Docusaurus footer override, local assets and ordinary links. Preserve TSCC support and repository access. No change to the publication workflow.
+
+Serve the unmodified [official SDSC 180 × 180 icon](https://www.sdsc.edu/_files/images/apple-touch-icon.png) locally as `img/brand/sdsc-tab.png` through the shared Docusaurus `favicon` setting. Its white background keeps the navy mark visible even when the browser color preference differs from the actual tab color.
+
+During assembly, match only the two affected passages in `account` and `submit-jobs`. End each introduction with a colon and remove the isolated period after `$ man sreport` and colon after `$ top`. Verify those two substitutions explicitly before comparing the remaining prose with the frozen baseline. Leave imported sources and reference fixtures unchanged.
+
+During assembly, unwrap the three backtick-quoted code elements in `account` and `access` so their contents render as inline code. Remove eight empty code elements across `account`, `software` and `submit-jobs`, including any paragraph or emphasis wrapper left empty. After the UX-05 repair, replace each U+00A0 with one U+0020 only in displayed `.command-line` examples, including indented continuations. Review other spacing separately under UX-14.
+
+Limit UX-12 to three wording changes in the paragraph immediately below the [first account report](../../docs/terminal/TSCC_CLIENT_12.txt). Its dates bound the usage period. The ratio `8923 / 18005006 × 100` is approximately `0.049558%`, while the report displays `0.049%`. Attribute the displayed figure to the report without recalculating the published value. Correct the spelling of “remaining”. Verify each change separately before comparing all other text with the frozen baseline.
+
+Scope UX-13 to the Linux or Mac passage in `access`. Treat the parenthetical permissions example as an inline reference under NAV-09 and keep its closing punctuation attached. Join the two fragments of the control socket path into one inline code element. Trim only the imported padding around the introductory file path and the separate SSH command. Verify these repairs against the unchanged source and baseline.
+
+For UX-14, scan every rendered article and compare flagged passages with the imported sources. Check text across inline element boundaries, punctuation beside links or code, empty or break-only wrappers, and accidental breaks around labels. Inspect the browser layout for punctuation stranded by wrapping. Repair confirmed defects in assembly or shared styles. Keep deliberate label breaks, literal placeholders, meaningful ellipses, command continuations, output spacing and bookmark targets. Verify each substitution against the unchanged sources and fixtures. Avoid blanket whitespace changes in technical examples.
+
 ## Verification matrix
 
 | Requirement | Evidence needed before release |
@@ -54,6 +74,14 @@ The visual reference uses a compact full-width title band, a common left edge fo
 | NAV-07 | Search for Open OnDemand and a heading unique to each companion. Follow results to their owning documents, check skip links on each and persistent theme in a new tab and after reload. |
 | NAV-08–09 | Check computed contrast of every styled code token against its surface (at least 4.5:1), grayscale recognition, exact copy text and indentation. At desktop widths measure the prose cap and available width for technical blocks. At 320 pixels check page width and local scrolling. |
 | UX-01–03 | Check the two actual logo images, their aspect ratios, light/dark visibility and mobile fit. Check the four-way sidebar matrix and single-column geometry, the MTDC paragraph and its punctuation, and visual results at phone and desktop widths. Compare representative screenshots with the official guide. |
+| UX-04–06 | Compare five text outputs with the reference images, assert the literal SSH lines and CUI example, and verify the access heading tree, keyboard disclosures, fragment entry and existing IDs. |
+| UX-07–08 | Inspect desktop, narrow and landscape scroll positions. Exercise heading selection, search, footer destination groups, print, keyboard return and axe in both themes. |
+| UX-09 | Test both browser color preferences on all four documents and search. Confirm a single unconditional icon at the project base path and compare its served bytes with the official SHA-256 hash. |
+| UX-10 | Check both introductions and the absence of stray punctuation after the examples. Confirm `and/or`, all three command strings, the output and meaningful ellipses remain intact. |
+| UX-11 | Check all three inline values and the exact copied allocation command. Inspect the rendered articles for leaked code tags, empty code elements and empty wrappers. Compare the affected command lines with the expected one-for-one space substitutions, including indentation. Check arguments, placeholders and surrounding text against the source. |
+| UX-12 | Compare the explanation to the dated `user_13` row. Check the period, displayed percentage, spelling and account bookmark mapping from `#cwos` to `#guide-account-cwos` at `18005006 − 8923 = 17996083`. Confirm all numbers, instructions and the job charge example are unchanged. |
+| UX-13 | Check both paths and both commands by exact text in the production build and by copying in the browser. At 320 CSS pixels, check the intact socket path, attached punctuation, single SSH line and absence of page overflow. Compare the configuration, `MaxSessions` and surrounding wording with the baseline. |
+| UX-14 | Automate checks for markup leaks, empty elements, accidental spacing, broken inline text and detached punctuation across all four articles. Verify copy text and source fidelity. Inspect representative passages on each page at 320 CSS pixels and desktop width in both themes, including line wraps and page overflow. |
 | Findability | Give a reader two tasks from the landing page: find the home storage quota and a Hotel policy. Record the path taken, any wrong turns, and whether they reached the right passage without prompting. Resolve misleading labels before release. |
 
 ## Security, rollback and completion

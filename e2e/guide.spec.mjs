@@ -29,7 +29,7 @@ for (const route of [".", "condo/", "hotel/", "nist-800-171/", "search/"]) {
   });
 }
 
-test("the hardware diagram enlarges and all migrated images load", async ({page}) => {
+test("the hardware diagram enlarges and all four retained images load", async ({page}) => {
   let images = 0;
   for (const path of [".", "condo/", "hotel/", "nist-800-171/"]) {
     await page.goto(path);
@@ -40,7 +40,7 @@ test("the hardware diagram enlarges and all migrated images load", async ({page}
       images++;
     }
   }
-  expect(images).toBe(9);
+  expect(images).toBe(4);
   await page.goto("./#guide-system-hardware-specifications");
   const link = page.getByRole("link", {name: "View full-size diagram of the TSCC hardware"});
   await expect(link).toHaveAttribute("href", "/TSCC-User-Guide/img/tscc/tscc-hardware-topology.svg");

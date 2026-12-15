@@ -1,6 +1,62 @@
 import {test, expect} from "@playwright/test";
 import {expectAccessible} from "./accessibility.mjs";
 
+test("access headings and tree agree, and anchored links clear the pinned rows", async ({page, isMobile}, testInfo) => {
+  if (isMobile) await page.setViewportSize({width: 320, height: 740});
+  const id = "guide-access-logging-in-for-general-use";
+  await page.goto("./#" + id);
+  const access = page.locator('[data-guide-section="access"]');
+  await expect(access.locator("h3")).toHaveText([
+    "Access policies", "Account options", "Sign-in methods", "Set up multiplexing for TSCC Host",
+  ]);
+  await expect(access.locator("h4")).toHaveCount(9);
+  const visibleBelowHeader = locator => locator.evaluate(el => {
+    const bottom = selector => document.querySelector(selector).getBoundingClientRect().bottom;
+    const top = Math.max(bottom("header:has(.tscc-masthead)"), bottom(".guide-contents-mobile"));
+    const bounds = el.getBoundingClientRect();
+    return bounds.y >= top && bounds.bottom <= innerHeight;
+  });
+  await expect.poll(() => visibleBelowHeader(access.locator("#" + id))).toBe(true);
+  await expect(page.locator(".guide-title-band")).not.toBeInViewport();
+  if (isMobile) await page.locator(".guide-contents-mobile summary").press("Enter");
+  const tree = page.getByRole("navigation", {name: "Guide contents"});
+  const group = tree.getByRole("button", {name: "Collapse Sign-in methods"});
+  await expect(group).toHaveAttribute("aria-expanded", "true");
+  await expect(group).toHaveCSS("border-top-width", "0px");
+  const box = await group.boundingBox();
+  expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(24);
+  await expect(tree.locator(`a[href="#${id}"]`)).toHaveAttribute("aria-current", "location");
+  await tree.getByRole("button", {name: "Expand Access policies"}).press("Space");
+  await tree.getByRole("link", {name: "Acceptable Use Policy", exact: true}).press("Enter");
+  const policy = access.locator("#guide-access-acceptable-use-policy");
+  await expect(policy).toBeFocused();
+  await expect.poll(() => visibleBelowHeader(policy)).toBe(true);
+  await testInfo.attach("access-hierarchy", {body: await page.screenshot(), contentType: "image/png"});
+  await page.getByRole("button", {name: "Back to top"}).click();
+  await expect.poll(() => page.evaluate(() => [scrollY, location.hash])).toEqual([0, ""]);
+  await expect(page.locator(".guide-title-band")).toBeInViewport({ratio: 1});
+  await expect(page.locator(".guide-context")).toBeInViewport({ratio: 1});
+});
+
+test("short viewports retain navigation and reading space after the title scrolls away", async ({page, isMobile}) => {
+  await page.setViewportSize(isMobile ? {width: 320, height: 256} : {width: 568, height: 320});
+  const target = page.locator("#guide-access-logging-in-for-general-use");
+  await page.goto("./#guide-access-logging-in-for-general-use");
+  const back = page.getByRole("button", {name: "Back to top"});
+  await expect(back).toBeInViewport({ratio: 1});
+  await expect(page.locator(".guide-title-band")).not.toBeInViewport();
+  await expect.poll(() => target.evaluate(el => {
+    const header = document.querySelector("header:has(.tscc-masthead)").getBoundingClientRect();
+    const contents = document.querySelector(".guide-contents-mobile").getBoundingClientRect();
+    const heading = el.getBoundingClientRect();
+    return Math.abs(contents.top - header.bottom) <= 1 && heading.top >= contents.bottom &&
+      heading.bottom <= innerHeight && document.documentElement.scrollWidth <= innerWidth;
+  })).toBe(true);
+  await back.press("Enter");
+  await expect(page.locator(".guide-title-band")).toBeInViewport({ratio: 1});
+  await expect(page.locator(".guide-context")).toBeInViewport({ratio: 1});
+});
+
 test("contents disclosures preserve reading and focus at the selected subsection", async ({page, isMobile, context}, testInfo) => {
   const quotaId = "guide-storage-storage-limitations-and-quota";
   await page.goto("./#" + quotaId);
@@ -13,9 +69,11 @@ test("contents disclosures preserve reading and focus at the selected subsection
   const collapse = tree.getByRole("button", {name: "Collapse Storage and data transfer", exact: true});
   await collapse.press("Enter");
   await expect(quota).toHaveCount(0);
+  await expect(tree.locator('[aria-current="location"]')).toHaveText("Storage and data transfer");
   await expect(page.locator("#" + quotaId)).toBeVisible();
   await tree.getByRole("button", {name: "Expand Storage and data transfer", exact: true}).press("Enter");
   await expect(quota).toBeVisible();
+  await expect(quota).toHaveAttribute("aria-current", "location");
   await expectAccessible(page, testInfo, "expanded");
   const home = tree.getByRole("link", {name: "Home File System Overview", exact: true});
   await home.press("Enter");

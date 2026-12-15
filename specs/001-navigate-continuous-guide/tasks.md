@@ -76,6 +76,15 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | NAV-07 search, skip and theme | T018–T022, T026 |
 | NAV-08 code color and contrast | T009, T013, T022, T023 |
 | NAV-09 prose and technical layout | T008, T009, T012, T013, T023 |
+| UX-01–03 branding, page layouts and indirect costs | T027–T030 |
+| UX-04–05 terminal output and SSH | T031–T032, T036 |
+| UX-06–07 headings, contents and pinned controls | T033–T034, T036 |
+| UX-08 institutional footer | T035–T036 |
+| UX-09 single SDSC icon for light and dark tabs | T037 |
+| UX-10–11 punctuation and copyable code | T038–T039 |
+| UX-12 account usage explanation | T040 |
+| UX-13 multiplexing paths, punctuation and commands | T041 |
+| UX-14 formatting audit across all four articles | T042–T043 |
 
 ## Visual revision from maintainer review
 
@@ -84,9 +93,31 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 - [x] T029 Correct the shared indirect-costs sentence and check the final paragraph, link and period on the three companion pages under UX-03.
 - [x] T030 Compare rendered desktop and phone views in both themes, run content fidelity, Playwright and axe checks, and record candidate evidence. Human visual acceptance and the existing reader evaluation remain open.
 
+## Reading and navigation follow-up
+
+**Analysis.** The previous image count in T009 described the imported guide. Keep all nine source assets for comparison, then verify four rendered images and five text examples. The three added access headings group existing sections without moving source passages or changing their bookmarks. UX-07 accounts for the space the two marks need at high zoom. These changes preserve the four-document release scope and the T023 reader checks.
+
+- [x] T031 [P] UX-04 Transcribe the four account reports and the partition output, verify against the five source assets, and replace their rendered images with accessible text in the assembly and build checks. Check the retained images separately.
+- [x] T032 UX-05 Correct general-use SSH wrapping. Verify the two complete lines and preserve the independent CUI command and prose baseline.
+- [x] T033 UX-06 Update the access hierarchy in the content map, heading model, assembly and navigation. Check existing hashes, nesting, keyboard operation and heading differentiation on both layouts.
+- [x] T034 [P] UX-07 Pin the masthead and toolbar. Keep the blue title band in the article so it scrolls out of view. Reserve space for the pinned rows and add a persistent keyboard-accessible return control. Check the page start, deep links, mobile disclosure, footer, return focus and print on all four documents.
+- [x] T035 [P] UX-08 Implement the shared footer from the official reference with accessible links and local marks. Check the destinations and the responsive layout.
+- [x] T036 After T031–035, run the production build, tests, desktop/mobile Playwright and axe checks. Inspect the integrated site and record results. Retain the release evaluation under T023.
+- [x] T037 [P] UX-09 Use one official navy-on-white SDSC icon through the shared Docusaurus favicon setting. Verify a single unconditional local icon and its hash for both browser color preferences on each document and search.
+- [x] T038 UX-10 Attach punctuation to the two command introductions during assembly. Check the rendered passages, exact command text, `and/or`, sample output and ellipses against the unchanged source and baseline.
+- [x] T039 UX-11 Repair the three inline references, remove eight empty code elements and any wrappers left empty, and convert nonbreaking spaces one for one in the 15 affected displayed command strings after UX-05. Verify exact copying, indentation, arguments, placeholders and unchanged surrounding prose.
+- [x] T040 UX-12 Clarify only the usage period and displayed percentage and correct “remainins” in the first Account/User explanation. Check the dated report, numeric values, account bookmark mapping from `#cwos` to `#guide-account-cwos` and unchanged remainder against the baseline.
+- [x] T041 UX-13 Keep the permissions example inline, join the socket path and trim the file path and SSH example. Check exact copies, 320-pixel reflow and the built guide against the unchanged configuration and prose.
+- [x] T042 UX-14 Scan all four rendered articles for stray spacing, broken inline text, detached punctuation, blank or break-only labels and wrappers, empty code and visible markup. Compare findings with the source and fix confirmed formatting defects while preserving wording, IDs and meaningful line breaks and alignment.
+- [x] T043 UX-14 After T042, run automated build and browser regression checks across all four documents. Verify copied examples and inspect representative passages on each page at 320 CSS pixels and desktop width in both themes. Record the results and any unresolved cases.
+
 ## Candidate verification
 
-The visual revision passed the production build, nine unit tests and the 40-case desktop/mobile Playwright suite locally. Direct review compared the official guide with the revised pages at 320, 375 and 1440 CSS pixels in both themes. At 320 the two 150-pixel marks stack. At 375 they fit side by side. The MTDC link and its period share a line, short companions have a single reading column, and the desktop core and NIST trees occupy the right rail. The dark-theme print check yielded black body text on white. Visual acceptance by the maintainer and the T023 reader checks remain open. [Current verification and screenshot report](https://github.com/ofgarzon2662/tscc-docs/pull/5/checks)
+The reading and navigation follow-up passed the production build, nine unit tests and 54 desktop and mobile Playwright cases locally, including axe scans. Both npm audits found zero vulnerabilities. Review at 320 and 1440 CSS pixels covered all four documents in light and dark. The toolbar stayed in reach, the title scrolled away, and Back to top restored heading focus. At 320 × 256 the logo row can scroll away. The navigation and article remain usable. Both tab preferences loaded the same official navy-on-white SDSC image.
+
+The whitespace audit checked inline punctuation and page overflow across all four pages at 86 viewport widths from 320 through 1440 CSS pixels. It found a stranded path comma and separated new-tab indicators. The repeat scan passed after the repairs. The build verifies five transcripts, 18 groups of imported terminal lines, the original commands and the reviewed changes to the first account explanation. The only removed table row was a blank spacer below the GPU allocation factor header. Empty cells within populated rows retain their original positions. T023–T026 remain open.
+
+The earlier visual revision passed the production build, nine unit tests and the 40-case desktop/mobile Playwright suite locally. Direct review compared the official guide with the revised pages at 320, 375 and 1440 CSS pixels in both themes. At 320 the two 150-pixel marks stack. At 375 they fit side by side. The MTDC link and its period share a line, short companions have a single reading column, and the desktop core and NIST trees occupy the right rail. The dark-theme print check yielded black body text on white. Visual acceptance by the maintainer and the T023 reader checks remain open. [Current verification and screenshot report](https://github.com/ofgarzon2662/tscc-docs/pull/5/checks)
 
 GitHub Actions verified commit `9b7fd84dd94340572d622b698d101884f1b056f3` on a clean Ubuntu runner. Eight unit tests and 30 desktop/mobile Playwright tests passed. Both npm audits reported zero vulnerabilities. The workflow retained the built site and the accessibility reports as PR artifacts. [Verification run](https://github.com/ofgarzon2662/tscc-docs/actions/runs/49412532959)
 

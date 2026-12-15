@@ -14,7 +14,14 @@ test("Four unique documents own every reviewed topic and heading", () => {
       seen.add(section.id);
       const outline = sectionOutline(section.id, doc.id === "index" ? 2 : 1);
       const old = baseline.legacy[section.path].fragments;
-      for (const id of outline.keys()) assert(Object.values(old).includes(id), id);
+      for (const heading of outline.values()) {
+        if (heading.group) {
+          assert.equal(section.id, "access");
+          assert([...outline.values()].some(child => child.parent === heading.id));
+        } else {
+          assert(Object.values(old).includes(heading.id), heading.id);
+        }
+      }
     }
   }
   assert.equal(seen.size, 13);

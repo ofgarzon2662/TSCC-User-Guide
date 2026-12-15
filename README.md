@@ -26,6 +26,8 @@ Run `npm run import` to refresh the source snapshot. It fetches the four public 
 
 Review source order, legacy fragments, code examples, table captions and headers, image descriptions, and operational instructions with TSCC maintainers. Check the source of any pricing or access guidance before publishing. The build reads from the checkout and indexes that content for search.
 
+The four account reports and the Hotel partition example use text from [docs/terminal](docs/terminal). Keep the original PNGs and MDX image references for comparison. If an example changes, compare its matching `.txt` file with the source image, including dates, placeholders and column alignment. After review, update the expected transcript hash in [the build checks](scripts/check-build.mjs). The hash covers the rendered text with LF line endings and no final newline.
+
 The masthead pairs the [official SDSC wordmark](https://www.sdsc.edu/_files/images/SDSC-logo.svg) with the [official UC San Diego Halıcıoğlu School logo](https://www.sdsc.edu/_files/images/ucsdlogo-hsdsc-bluegold.svg), as shown on the SDSC website. The files are stored unmodified in `static/img/brand/`. [SDSC Brand Guide](https://www.sdsc.edu/about/brand.html) · [UC San Diego Web and Digital](https://brand.ucsd.edu/using-the-brand/web-and-digital/index.html)
 
 ## GitHub Pages

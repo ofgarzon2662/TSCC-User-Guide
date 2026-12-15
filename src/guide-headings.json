@@ -23,38 +23,56 @@
   ],
   "access": [
     [
-      "guide-access-acceptable-use-policy",
+      "guide-access-policies",
       "access",
+      "Access policies",
+      "group"
+    ],
+    [
+      "guide-access-acceptable-use-policy",
+      "guide-access-policies",
       "Acceptable Use Policy"
     ],
     [
       "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
-      "access",
+      "guide-access-policies",
       "Acceptable Use Policy for CUI/CAD / NIST 800-171–Compliant Operations:"
     ],
     [
-      "guide-access-getting-a-trial-account",
+      "guide-access-account-options",
       "access",
+      "Account options",
+      "group"
+    ],
+    [
+      "guide-access-getting-a-trial-account",
+      "guide-access-account-options",
       "Getting a trial account:"
     ],
     [
       "guide-access-joining-the-condo-program",
-      "access",
+      "guide-access-account-options",
       "Joining the Condo Program"
     ],
     [
       "guide-access-joining-the-hotel-program",
-      "access",
+      "guide-access-account-options",
       "Joining the Hotel Program"
     ],
     [
-      "guide-access-logging-in-for-general-use",
+      "guide-access-sign-in-methods",
       "access",
+      "Sign-in methods",
+      "group"
+    ],
+    [
+      "guide-access-logging-in-for-general-use",
+      "guide-access-sign-in-methods",
       "Logging In for general use"
     ],
     [
       "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
-      "access",
+      "guide-access-sign-in-methods",
       "Logging in to the CUI/NIST SP 800-171 compliant environment"
     ],
     [

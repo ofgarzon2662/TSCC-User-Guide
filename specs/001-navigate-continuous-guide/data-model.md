@@ -11,3 +11,9 @@ This is a build-time model for static documentation. The [content map](content-m
 | Outline state | `OutlineState.currentDocument`, `OutlineState.currentHeading`, `OutlineState.expandedBranches`, `OutlineState.mobileDisclosureState`. Current document and heading, expanded branches, and mobile disclosure state. Theme preference remains shared on the origin. | Following a heading reveals ancestors. Manually expanding a branch only changes the tree. Tab focus and passive scroll are independent. |
 
 Generate table of contents, local links and migration metadata from the same reviewed ownership model. Validate the build against a **frozen legacy inventory** from the earlier release as well as the newly generated outline. This prevents accidental removal from both producer and verifier from appearing to pass.
+
+## Access headings and terminal examples
+
+- **UX-06** — A `group` entry in [the outline](../../src/guide-headings.json) inserts a structural heading before its first child. Under **Get access and sign in**, the three added groups are **Access policies**, **Account options** and **Sign-in methods**. The existing **Set up multiplexing for TSCC Host** heading owns the platform instructions. The article and contents use the same parent relationships. Existing source headings retain their IDs and order.
+- **UX-04** — Each transcribed figure keeps the source PNG filename as its key and the image description as its caption. The matching file in [docs/terminal](../../docs/terminal) supplies selectable output. The build checks the original image against the manifest, the output against its reviewed hash and the figure order against the source.
+- **UX-05** — Assembly removes the imported whitespace between `@` and the general-use SSH hostname and places the two commands on separate lines. The build checks both lines and the independent CUI command exactly before comparing the surrounding prose with the baseline.

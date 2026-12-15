@@ -17,7 +17,7 @@
   --guide-rail: var(--tscc-sand);
   --guide-width: 79rem;
   --guide-gutter: max(1rem, (100% - var(--guide-width)) / 2);
-  --guide-sticky-offset: 3.5rem;
+  --guide-sticky-offset: 0px;
   --guide-code: var(--tscc-blue);
   --guide-ink: var(--tscc-navy);
   --guide-surface: #fff;
@@ -104,7 +104,7 @@ html.docs-wrapper {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding: clamp(1rem, 2.25vw, 2rem) var(--guide-gutter);
+  padding: clamp(1rem, 1.4vw, 1.375rem) var(--guide-gutter);
   background: #fff;
   border-block-start: 3px solid var(--tscc-gold);
 }
@@ -128,12 +128,6 @@ html.docs-wrapper {
   .tscc-masthead {
     flex-direction: column;
     align-items: flex-start;
-  }
-}
-
-@media (max-width: 996px) {
-  :root {
-    --guide-sticky-offset: 0px;
   }
 }
 
@@ -289,8 +283,28 @@ html.docs-wrapper {
   color: var(--guide-code);
   background: var(--guide-panel);
 }
-.markdown pre code { color: var(--guide-ink); }
+.markdown pre :is(code, samp) {
+  font-family: inherit;
+  color: var(--guide-ink);
+}
+.terminal-output pre { line-height: 1.45; }
+.guide-reading pre[data-terminal-lines] { line-height: 1.45; }
+.guide-reading :not(pre) > code { word-break: normal; }
+/* Reserve the icon's width at the end of the last word. This keeps the
+   indicator and closing punctuation together even on a multiline link. */
+.guide-reading a[target="_blank"]:has(> svg) {
+  position: relative;
+  padding-inline-end: 1.15em;
+}
+.guide-reading a[target="_blank"] > svg {
+  position: absolute;
+  margin-block-start: .35em;
+}
 .markdown pre .code-key { color: var(--guide-code); font-weight: 600; }
+.guide-reading .inline-example {
+  display: inline-block;
+  max-width: 100%;
+}
 .guide-reading .command-line {
   display: block;
   min-width: 0;
@@ -317,22 +331,21 @@ html.docs-wrapper {
   outline-color: var(--tscc-blue);
 }
 
-.footer {
-  --ifm-footer-color: var(--guide-ink);
-  --ifm-footer-title-color: var(--guide-ink);
-  --ifm-footer-link-color: var(--guide-link);
-  background: var(--guide-panel);
-}
-
 .guide-hero {
   margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .guide-title-band {
-  padding: clamp(1.35rem, 3vw, 2.25rem) var(--guide-gutter);
+  padding: clamp(.65rem, 1vw, 1rem) var(--guide-gutter);
   color: #fff;
   /* The opening frame of the SDSC interior-page title banner. */
   background: linear-gradient(270deg, var(--tscc-blue), #5d8132, var(--tscc-blue)) 0% 50% / 800% 800%;
+}
+
+@media screen {
+  html {
+    scroll-padding-top: var(--guide-sticky-offset);
+  }
 }
 
 .guide-layout,
@@ -350,10 +363,29 @@ html.docs-wrapper {
 
 .guide-hero h1 {
   color: inherit;
-  font-size: clamp(1.875rem, 3vw, 2.375rem);
+  font-size: clamp(1.375rem, 2.5vw, 2rem);
   font-weight: 700;
   line-height: 1.12;
   margin: 0;
+}
+
+.guide-title-band h1:focus-visible {
+  outline-color: white;
+}
+
+@media (max-height: 560px) {
+  .guide-title-band {
+    padding-block: .35rem;
+  }
+
+  .guide-title-band .guide-context {
+    font-size: .875rem;
+    line-height: 1.25;
+  }
+
+  .guide-hero h1 {
+    font-size: 1.125rem;
+  }
 }
 
 .guide-lead {
@@ -417,6 +449,14 @@ html.docs-wrapper {
 .guide-contents-mobile summary {
   cursor: pointer;
   line-height: 1.5;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.guide-contents-mobile summary::-webkit-details-marker {
+  display: none;
 }
 
 .contents-heading {
@@ -434,35 +474,56 @@ html.docs-wrapper {
 }
 
 .markdown nav[aria-label="Guide contents"] ul ul {
-  margin: .125rem 0 .5rem .8rem;
-  padding-inline-start: .625rem;
+  margin: .125rem 0 .5rem .9rem;
+  padding-inline-start: .7rem;
   border-inline-start: 1px solid var(--guide-border);
 }
 
 .outline-row {
   display: flex;
-  align-items: baseline;
-  gap: .4rem;
+  align-items: flex-start;
+  gap: .2rem;
   padding-block: .1rem;
 }
 
 .outline-row button {
-  flex: 0 0 1.75rem;
-  min-height: 1.75rem;
+  flex: 0 0 1.875rem;
+  min-height: 2rem;
+  display: grid;
+  place-items: center;
   padding: 0;
-  border: 1px solid var(--guide-border);
-  border-radius: .3rem;
-  background: var(--guide-surface);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
   color: var(--guide-link);
-  font: inherit;
-  line-height: 1;
   cursor: pointer;
 }
 
-.outline-row button[aria-expanded="true"] {
-  background: var(--guide-control);
-  color: var(--guide-control-text);
-  border-color: var(--guide-control);
+.outline-row button:is(:hover, :focus-visible) {
+  background: var(--guide-surface);
+}
+
+.outline-chevron,
+.guide-contents-mobile summary::before {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+
+.outline-row button[aria-expanded="true"] .outline-chevron,
+.guide-contents-mobile[open] summary::before {
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.markdown nav[aria-label="Guide contents"] ul ul .outline-row a:only-child {
+  margin-inline-start: 1.25rem;
+}
+
+.markdown nav[aria-label="Guide contents"] ul:has(> li > .outline-row > button) > li > .outline-row a:only-child {
+  margin-inline-start: 2.075rem;
 }
 
 .markdown .outline-row a {
@@ -511,19 +572,46 @@ html.docs-wrapper {
 }
 
 .guide-section h2 {
-  font-size: clamp(1.625rem, 2.25vw, 1.875rem);
+  font-size: clamp(1.75rem, 2.4vw, 2rem);
+  font-weight: 700;
   line-height: 1.2;
   margin-block: 0 1rem;
 }
 
-.guide-section h3,
-.guide-section h4 {
-  margin-block: 1.75rem .6rem;
+.guide-section h3 {
+  font-size: clamp(1.4rem, 1.9vw, 1.55rem);
+  margin-block: 2rem .75rem;
+  line-height: 1.25;
+  font-weight: 650;
 }
 
-.guide-hero [id],
-.guide-section [id] {
-  scroll-margin-top: calc(var(--guide-sticky-offset) + 1rem);
+.guide-section :is(h4, h5, h6) {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-block: 1.45rem .5rem;
+  line-height: 1.35;
+}
+
+.guide-section h5 { font-size: 1.125rem; }
+.guide-section h6 { font-size: 1.0625rem; font-style: italic; }
+
+[data-guide-section="access"] > h3 {
+  border-inline-start: .2rem solid var(--tscc-gold);
+  padding-inline-start: .75rem;
+}
+
+[data-guide-section="access"] > :is(h4, p, ol, ul, figure) {
+  margin-inline-start: clamp(.4rem, 2vw, 1rem);
+}
+
+[data-guide-section="access"] > br {
+  display: none;
+}
+
+.guide-section [id],
+main :focus-visible,
+footer :focus-visible {
+  scroll-margin-top: 1rem;
 }
 
 @media (max-width: 760px) {
@@ -540,11 +628,13 @@ html.docs-wrapper {
   .guide-contents-mobile {
     display: block;
     position: sticky;
-    top: .25rem;
+    top: var(--guide-sticky-offset);
     z-index: 2;
-    max-height: 64dvh;
+    max-height: min(64dvh, 100dvh - var(--guide-sticky-offset) - 1rem);
     overflow: auto;
-    border: 1px solid var(--guide-border);
+    margin-inline: -1rem;
+    border-block: 1px solid var(--guide-border);
+    border-radius: 0;
     padding: .65rem 1rem;
   }
 
@@ -552,8 +642,31 @@ html.docs-wrapper {
     margin-top: .75rem;
   }
 
-  .guide-section [id] {
+  /* The sticky disclosure already clears the masthead. Applying the
+     article's focus margin here scrolls the selected heading out of place. */
+  .guide-contents-mobile summary:focus-visible {
+    scroll-margin-top: 0;
+  }
+
+  .guide-layout:has(.guide-contents-mobile) .guide-section :is([id], :focus-visible) {
     scroll-margin-top: 4.5rem;
+  }
+}
+
+/* In landscape and at high zoom, leave a full line of space for the
+   disclosure and reserve the rest of the viewport for the article. */
+@media screen and (max-width: 760px) and (max-height: 560px) {
+  .guide-contents-mobile {
+    padding-block: .25rem;
+  }
+
+  .guide-contents-mobile summary {
+    font-size: 1rem;
+    min-height: 1.5rem;
+  }
+
+  .guide-layout:has(.guide-contents-mobile) .guide-section :is([id], :focus-visible) {
+    scroll-margin-top: 3rem;
   }
 }
 
@@ -586,7 +699,7 @@ html.docs-wrapper {
   }
 
   .guide-reading pre,
-  .guide-reading pre code,
+  .guide-reading pre :is(code, samp),
   .command-line > code {
     white-space: pre-wrap;
     overflow-wrap: anywhere;

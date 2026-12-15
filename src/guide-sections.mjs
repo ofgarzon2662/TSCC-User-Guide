@@ -32,11 +32,11 @@ export const guideDocuments = [
 
 export function sectionOutline(sectionId, rootLevel) {
   const headings = new Map();
-  for (const [id, parent, title] of outline[sectionId]) {
+  for (const [id, parent, title, kind] of outline[sectionId]) {
     const body = id === "guide-submit-jobs-running-jobs-in-tscc" || id.startsWith("guide-allocations-total--coresjob");
     const level = (parent === sectionId ? rootLevel : headings.get(parent)?.level) + (body ? 0 : 1);
     if (!Number.isInteger(level) || level > 6 || headings.has(id)) throw new Error(`Invalid heading ${id}`);
-    headings.set(id, {id, parent, title, level, body});
+    headings.set(id, {id, parent, title, level, body, group: kind === "group"});
   }
   return headings;
 }
