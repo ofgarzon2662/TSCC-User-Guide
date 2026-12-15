@@ -1,17 +1,3 @@
-export const routes = [
-  "/",
-  "/system/",
-  "/access/",
-  "/storage/",
-  "/software/",
-  "/jobs/allocations/",
-  "/jobs/submit/",
-  "/jobs/slurm/",
-  "/account/",
-  "/open-ondemand/",
-  "/citations/",
-  "/condo/",
-  "/hotel/",
-  "/nist-800-171/",
-  "/search/",
-];
+import {guideDocuments} from "../src/guide-sections.mjs";
+
+export const routes = [...guideDocuments.map(document => document.path), "/search/"];

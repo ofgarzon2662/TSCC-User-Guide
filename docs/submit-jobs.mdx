@@ -19,7 +19,7 @@ slug: /jobs/submit
 
 <p>To get information about the partitions, please use:</p>
 
-<p><code>{"$ sinfo"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sinfo"}</code></span></p>
 
 <p><code>{"a100          up 7-00:00:00      1    mix tscc-gpu-14-27"}</code></p>
 
@@ -43,7 +43,7 @@ slug: /jobs/submit
 
 <p>To get specific information about one partition, please use:</p>
 
-<p><code>{"$ sinfo -p <partition_name>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sinfo -p <partition_name>"}</code></span></p>
 
 <p><code>{"PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST"}</code></p>
 
@@ -81,9 +81,9 @@ slug: /jobs/submit
 
 #### Checking available Quality of Service
 
-<p>To check your available Quality of Service (QOS) in SLURM, you can use the <code>{"$ sacctmgr show assoc"}</code> command:</p>
+<p>To check your available Quality of Service (QOS) in SLURM, you can use the <span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc"}</code></span> command:</p>
 
-<p><code>{"$ sacctmgr show assoc user=$USER format=account,user,qos%50"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc user=$USER format=account,user,qos%50"}</code></span></p>
 
 <p><code>{"   Account       User                                                QOS"}</code></p>
 
@@ -95,7 +95,7 @@ slug: /jobs/submit
 
 <p>Also, you can check further characteristics of any QOS by running:</p>
 
-<p><br /><code>{"$ sacctmgr show qos format=Name%20,priority,gracetime,PreemptExemptTime,maxwall,MaxTRES%30,GrpTRES%30 where qos=hotel"}</code></p>
+<p><br /><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show qos format=Name%20,priority,gracetime,PreemptExemptTime,maxwall,MaxTRES%30,GrpTRES%30 where qos=hotel"}</code></span></p>
 
 <p><code>{" Name   Priority  GraceTime   PreemptExemptTime     MaxWall                        MaxTRES                        GrpTRES"}</code></p>
 
@@ -179,7 +179,7 @@ slug: /jobs/submit
 
 <p>To request one regular compute node with 1 core in the hotel partition for 30 minutes, use the following command:</p>
 
-<p><code>{"$ srun --partition=hotel --pty --nodes=1 --ntasks-per-node=1 -t 00:30:00 -A xyz123 --qos=hotel --wait=0 --export=ALL /bin/bash"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ srun --partition=hotel --pty --nodes=1 --ntasks-per-node=1 -t 00:30:00 -A xyz123 --qos=hotel --wait=0 --export=ALL /bin/bash"}</code></span></p>
 
 <p>In this example:</p>
 
@@ -187,7 +187,7 @@ slug: /jobs/submit
 
 <p>A more advanced version of interactive jobs may include using MPI:</p>
 
-<p><code>{"$ srun --overlap -n 8 <mpi_executable>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ srun --overlap -n 8 <mpi_executable>"}</code></span></p>
 
 <p>where the --overlap flag is required for interactive + MPI, otherwise srun will hang.</p>
 
@@ -199,9 +199,9 @@ slug: /jobs/submit
 
 <p>For example, if you consider the submission of the two interactive jobs below, you will see that both will be able to start because each requests at most the maximum number of CPUs allowed by the partition:</p>
 
-<p><code>{"$ srun -N 2 -n 128 -c 1 -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ srun -N 2 -n 128 -c 1 -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></span></p>
 
-<p><code>{"$ srun -N 2 -n 2 -c 60  -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ srun -N 2 -n 2 -c 60  -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></span></p>
 
 <p>Both jobs request 2 nodes (<code>{"-N 2"}</code>), and each node is from a condo partition, which allows a maximum of 64 CPUs per node.</p>
 
@@ -209,7 +209,7 @@ slug: /jobs/submit
 
 <p>By the same logic, the next job submission should fail right away given that the amount of requested CPUs is larger than the one that can be provided by the requested nodes:</p>
 
-<p><code>{"$ srun -N 2 -n 129 -c 1 -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ srun -N 2 -n 129 -c 1 -p condo -q condo -A account_1 -t 8:00:00 --pty bash"}</code></span></p>
 
 <p>Requesting more nodes (<code>{"-N > 1"}</code>) can increase the maximum number of CPUs available to a job; however, you should ensure that your program can efficiently run across multiple nodes. It is generally recommended to use CPUs from the same node whenever possible. For example, if you need to use a total of 8 CPUs, it is not recommended to request <code>{"-N 2 -n 4"}</code>, which would distribute the tasks across two nodes. Instead, you should request <code>{"-N 1 -n 8"}</code> to use all 8 CPUs on a single node, optimizing resource usage and reducing unnecessary overhead.</p>
 
@@ -227,7 +227,7 @@ slug: /jobs/submit
 
 <p>To submit batch jobs, you will use the sbatch command followed by your SLURM script. Here is how to submit a batch job:</p>
 
-<p><code>{"$ sbatch mycode-slurm.sb"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sbatch mycode-slurm.sb"}</code></span></p>
 
 <p><code>{"> Submitted batch job 8718049"}</code></p>
 
@@ -281,7 +281,7 @@ slug: /jobs/submit
 
 <p>Navigate to:</p>
 
-<p><code>{"$ ls /cm/shared/examples/sdsc/tscc2/"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ ls /cm/shared/examples/sdsc/tscc2/"}</code></span></p>
 
 <p><code>{"abinit  amber  cp2k  cpmd  gamess  gaussian  gromacs  lammps  namd  nwchem  qchem  quantum-espresso  siesta  vasp openmp mpi"}</code></p>
 
@@ -293,7 +293,7 @@ slug: /jobs/submit
 
 <p><strong>You always must specify the allocation name in your job request</strong>, whether it is Condo or Hotel partition, interactive or batch job. Please, add --account=&lt;allocation_name&gt; (-A=&lt;allocation_name&gt;) to your srun command, or #SBATCH --account=&lt;allocation_name&gt; (#SBATCH -A=&lt;allocation_name&gt;) to your job scripts. You can run the command " sacctmgr show assoc user=$USER format=account,user " to find out your allocation name.</p>
 
-<p><code>{"$ sacctmgr show assoc user=$USER format=account,user"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc user=$USER format=account,user"}</code></span></p>
 
 <p><code>{"Account User"}</code><br /><code>{"---------- ----------"}</code><br /><code>{"account_1 user_1"}</code></p>
 
@@ -301,7 +301,7 @@ slug: /jobs/submit
 
 <p>You can monitor the status of your job using the squeue command:</p>
 
-<p><code>{"$ squeue -u $USER"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -u $USER"}</code></span></p>
 
 <p><code>{"JOBID PARTITION NAME USER ST TIME NODES NODELIST(REASON)"}</code></p>
 
@@ -311,7 +311,7 @@ slug: /jobs/submit
 
 <p>Once the job starts running, the status (ST) will change to R, indicating that the job is running:</p>
 
-<p><code>{"$ squeue -u $USER"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -u $USER"}</code></span></p>
 
 <p><code>{"JOBID PARTITION NAME USER ST TIME NODES NODELIST(REASON)"}</code></p>
 
@@ -319,7 +319,7 @@ slug: /jobs/submit
 
 <p>Also, you can check details on your group's queue:</p>
 
-<p><code>{"$ squeue -A <allocation>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -A <allocation>"}</code></span></p>
 
 <p><code>{"             JOBID PARTITION     NAME     USER ST       TIME  TIME_LIMI NODES NODELIST(REASON)"}</code></p>
 
@@ -327,7 +327,7 @@ slug: /jobs/submit
 
 <p>And also per partition using the -p flag:</p>
 
-<p><code>{"$ squeue -p a40"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -p a40"}</code></span></p>
 
 <p><code>{"             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)"}</code></p>
 
@@ -337,7 +337,7 @@ slug: /jobs/submit
 
 <p>Finally, you can check the queue specifying the nodes like this:</p>
 
-<p><code>{"$ squeue -w tscc-11-[29-32]"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -w tscc-11-[29-32]"}</code></span></p>
 
 <p><code>{"             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)"}</code></p>
 
@@ -355,11 +355,11 @@ You can also Customize squeue output format with SQUEUE_FORMAT2
 
 <br />
 
-<p><code>{"$ echo $SQUEUE_FORMAT2"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ echo $SQUEUE_FORMAT2"}</code></span></p>
 
 <p><code>{"JobID:.12 ,Partition:.9 ,QOS:.10 ,Name:.8 ,UserName:.10 ,State:.6,TimeUsed:.11 ,TimeLimit:.11,NumNodes:.6,NumCPUs:.5,MinMemory:.11 ,ReasonList:.50"}</code></p>
 
-<p><code>{"$ squeue -w tscc-11-[29-32]"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ squeue -w tscc-11-[29-32]"}</code></span></p>
 
 <p><code>{"       JOBID PARTITION        QOS     NAME       USER  STATE       TIME  TIME_LIMIT NODES CPUS MIN_MEMORY  NODELIST(REASON)"}</code></p>
 
@@ -379,29 +379,29 @@ You can also Customize squeue output format with SQUEUE_FORMAT2
 
 <p>To cancel a running or a queued job, use the scancel command:</p>
 
-<p><code>{"$ scancel 8718049"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ scancel 8718049"}</code></span></p>
 
 #### Information on the Partitions
 
-<p><code>{"$ sinfo"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sinfo"}</code></span></p>
 
 #### Checking Available Allocation
 
-<p><code>{"$ sacctmgr show assoc user=$USER format=account,user"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacctmgr show assoc user=$USER format=account,user"}</code></span></p>
 
 <p>Check details of your job by running scontrol:</p>
 
-<p><code>{"$ scontrol show job <job-id>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ scontrol show job <job-id>"}</code></span></p>
 
 <p>Also, check elapsed time for a running or finished job:</p>
 
-<p><code>{"$ sacct --format=Elapsed -j <job-id>"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ sacct --format=Elapsed -j <job-id>"}</code></span></p>
 
 The scontrol and/or sacct commands introduced above are also good to be added to the end of the job script for recording the job status.
 
 You can also use the Top command offered in the linux distributions to see dynamic real-time view of the running system. First, you must log in to the compute node assigned to you. Then, you can simply type
 
-<code>{"$ top"}</code>
+<span className="command-line" tabIndex={0}><code>{"$ top"}</code></span>
 
 :
 
@@ -429,7 +429,7 @@ You can also use the Top command offered in the linux distributions to see dynam
 
 Also, while in the compute node, you can check the total amount of free and used physical and swap memory in the system.
 
-<p><strong><code>{""}</code></strong><code>{"$ free -h"}</code></p>
+<p><strong><code>{""}</code></strong><span className="command-line" tabIndex={0}><code>{"$ free -h"}</code></span></p>
 
 <p><code>{"              total        used        free      shared  buff/cache   available"}</code></p>
 
@@ -443,7 +443,7 @@ The
 
 (NVIDIA System Management Interface) command is another powerful tool used for monitoring and managing GPUs on a system. It provides information such as GPU utilization, memory usage, temperature, power consumption, and the processes currently using the GPU. You should be logged in to the GPU node first in order to be able to run this command:
 
-<p><code>{"$ nvidia-smi"}</code></p>
+<p><span className="command-line" tabIndex={0}><code>{"$ nvidia-smi"}</code></span></p>
 
 <p><code>{"Tue Sep 24 00:06:17 2024"}</code></p>
 

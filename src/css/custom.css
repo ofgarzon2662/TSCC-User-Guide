@@ -1,9 +1,24 @@
+/* Adobe Source Sans 3, release 3.052R. See static/fonts/SourceSans3-LICENSE.txt. */
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../../static/fonts/SourceSans3VF-Upright.ttf.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
 :root {
   --tscc-navy: #182b49;
   --tscc-blue: #00629b;
   --tscc-gold: #c69214;
   --tscc-sand: #f5f0e6;
   --tscc-pale-blue: #dae8f0;
+  --guide-nav-surface: #faf8f3;
+  --guide-rail: var(--tscc-sand);
+  --guide-width: 79rem;
+  --guide-gutter: max(1rem, (100% - var(--guide-width)) / 2);
+  --guide-sticky-offset: 0px;
+  --guide-code: var(--tscc-blue);
   --guide-ink: var(--tscc-navy);
   --guide-surface: #fff;
   --guide-panel: var(--tscc-sand);
@@ -19,14 +34,18 @@
   --ifm-color-primary-light: #006da6;
   --ifm-color-primary-lighter: #0071ad;
   --ifm-color-primary-lightest: #0077b5;
-  --ifm-font-family-base: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --ifm-font-color-base: var(--tscc-navy);
-  --ifm-navbar-padding-horizontal: clamp(1rem, 4vw, 3rem);
+  --ifm-font-family-base: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --ifm-heading-color: var(--guide-ink);
+  --ifm-heading-font-weight: 600;
+  --ifm-font-color-base: #212529;
   --ifm-navbar-shadow: 0 1px 0 #dce4ec;
   --ifm-menu-color-background-active: var(--tscc-sand);
 }
 
 html[data-theme="dark"] {
+  --guide-nav-surface: #17283e;
+  --guide-rail: #203650;
+  --guide-code: #d462ad;
   --guide-ink: var(--tscc-sand);
   --guide-surface: var(--tscc-navy);
   --guide-panel: #000;
@@ -56,59 +75,60 @@ html[data-theme="dark"] body {
   background: var(--guide-surface);
 }
 
+/* The docs have no Docusaurus sidebar. Share one gutter across the
+   masthead, page title, reading area and search results. */
+html.docs-wrapper {
+  --doc-sidebar-hidden-width: 0px;
+}
+
+.theme-layout-main main > .container {
+  width: 100%;
+  max-width: none;
+  padding-inline: var(--guide-gutter);
+}
+
+.theme-layout-main main > .container:has(.guide-hero) {
+  padding: 0 0 var(--ifm-spacing-vertical) !important;
+}
+
+.theme-layout-main main > .container:has(.guide-hero) > .row {
+  margin-inline: 0;
+}
+
+.theme-layout-main main > .container:has(.guide-hero) > .row > .col {
+  padding-inline: 0;
+}
+
 .tscc-masthead {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1.25rem 2.5rem;
-  padding: 1rem var(--ifm-navbar-padding-horizontal);
+  gap: 1rem;
+  padding: clamp(1rem, 1.4vw, 1.375rem) var(--guide-gutter);
   background: #fff;
+  border-block-start: 3px solid var(--tscc-gold);
+}
+
+.tscc-masthead a {
+  display: block;
+  flex: none;
 }
 
 .tscc-masthead img {
   display: block;
-  width: min(100%, var(--brand-width, 220px));
+  width: clamp(150px, 22vw, 225px);
   height: auto;
 }
 
-.tscc-masthead a:last-child {
-  --brand-width: 208px;
+.tscc-masthead a:last-child img {
+  width: clamp(150px, 16vw, 160px);
 }
 
-@media (max-width: 540px) {
+@media (max-width: 355px) {
   .tscc-masthead {
-    justify-content: flex-start;
-    gap: .625rem 1rem;
-  }
-}
-
-.navbar {
-  border-top: .25rem solid var(--tscc-gold);
-}
-
-.navbar__brand,
-.navbar__link,
-.navbar__title {
-  color: var(--guide-ink);
-  transition: none;
-}
-
-.navbar__link--active {
-  color: var(--guide-link);
-  text-decoration: underline;
-  text-underline-offset: .25rem;
-}
-
-@media (max-width: 996px) {
-  .navbar .navbar__items--right > [class*="colorModeToggle"] {
-    display: flex;
-    margin-inline-end: .375rem;
-  }
-
-  .navbar .navbar__items--right > div:has(> .tscc-search) {
-    position: static;
-    padding: 0;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
@@ -149,6 +169,15 @@ html[data-theme="dark"] body {
 .markdown a:not(.hash-link) {
   text-decoration: underline;
   text-underline-offset: .15em;
+  transition: none;
+}
+
+@media (max-width: 550px) {
+  .tscc-search,
+  .tscc-search input {
+    flex: 1;
+    min-width: 0;
+  }
 }
 
 .markdown h1 {
@@ -157,7 +186,7 @@ html[data-theme="dark"] body {
 
 .markdown p,
 .markdown li {
-  line-height: 1.65;
+  line-height: 1.55;
 }
 
 .markdown img {
@@ -242,8 +271,46 @@ html[data-theme="dark"] body {
 
 .markdown pre,
 .markdown code {
+  color: var(--guide-code);
+  background: var(--guide-panel);
+}
+.markdown pre :is(code, samp) {
+  font-family: inherit;
   color: var(--guide-ink);
-  background: var(--ifm-code-background);
+}
+.terminal-output pre { line-height: 1.45; }
+.guide-reading pre[data-terminal-lines] { line-height: 1.45; }
+.guide-reading :not(pre) > code { word-break: normal; }
+/* Reserve the icon's width at the end of the last word. This keeps the
+   indicator and closing punctuation together even on a multiline link. */
+.guide-reading a[target="_blank"]:has(> svg) {
+  position: relative;
+  padding-inline-end: 1.15em;
+}
+.guide-reading a[target="_blank"] > svg {
+  position: absolute;
+  margin-block-start: .35em;
+}
+.markdown pre .code-key { color: var(--guide-code); font-weight: 600; }
+.guide-reading .inline-example {
+  display: inline-block;
+  max-width: 100%;
+}
+.guide-reading .command-line {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: .5rem;
+  padding: .65rem .8rem;
+  background: var(--guide-panel);
+  border-inline-start: .2rem solid var(--guide-code);
+}
+.command-line > code {
+  white-space: pre;
+  overflow-wrap: normal;
+  padding: 0;
+  border: 0;
 }
 
 :where(a, button, input, select, summary, [tabindex]):focus-visible {
@@ -255,85 +322,91 @@ html[data-theme="dark"] body {
   outline-color: var(--tscc-blue);
 }
 
-.footer {
-  --ifm-footer-color: var(--guide-ink);
-  --ifm-footer-title-color: var(--guide-ink);
-  --ifm-footer-link-color: var(--guide-link);
-  background: var(--guide-panel);
+.guide-hero {
+  margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
 }
 
-.guide-hero {
-  background: var(--guide-panel);
-  border-block-start: .3rem solid var(--tscc-gold);
-  border-radius: 0 0 .5rem .5rem;
-  padding: clamp(1.5rem, 4vw, 3rem);
-  margin-block-end: 2rem;
+.guide-title-band {
+  padding: clamp(.65rem, 1vw, 1rem) var(--guide-gutter);
+  color: #fff;
+  /* The opening frame of the SDSC interior-page title banner. */
+  background: linear-gradient(270deg, var(--tscc-blue), #5d8132, var(--tscc-blue)) 0% 50% / 800% 800%;
+}
+
+@media screen {
+  html {
+    scroll-padding-top: var(--guide-sticky-offset);
+  }
 }
 
 .guide-hero .guide-context {
-  color: var(--guide-ink);
-  font-weight: 700;
-  margin-block: 0 .35rem;
+  margin: 0 0 .2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: .015em;
 }
 
 .guide-hero h1 {
-  font-size: clamp(2.35rem, 6vw, 3.9rem);
-  line-height: 1.08;
-  margin-block: 0 .8rem;
-}
-
-.guide-lead {
-  font-size: clamp(1.0625rem, 2vw, 1.25rem);
-  max-width: 60ch;
-}
-
-.guide-shortcuts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem;
-}
-
-.markdown .guide-shortcuts a {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  padding: .55rem .8rem;
-  border: 1px solid var(--guide-link);
-  border-radius: .3rem;
-  color: var(--guide-link);
+  color: inherit;
+  font-size: clamp(1.375rem, 2.5vw, 2rem);
   font-weight: 700;
-  text-decoration: none;
-  transition: none;
+  line-height: 1.12;
+  margin: 0;
 }
 
-.markdown .guide-shortcuts a:first-child {
-  color: var(--guide-control-text);
-  background: var(--guide-control);
+.guide-title-band h1:focus-visible {
+  outline-color: white;
 }
 
-.markdown .guide-shortcuts a:hover {
-  text-decoration: underline;
+@media (max-height: 560px) {
+  .guide-title-band {
+    padding-block: .35rem;
+  }
+
+  .guide-title-band .guide-context {
+    font-size: .875rem;
+    line-height: 1.25;
+  }
+
+  .guide-hero h1 {
+    font-size: 1.125rem;
+  }
+}
+
+.guide-table-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .guide-layout {
+  margin-inline: var(--guide-gutter);
   display: grid;
-  grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr);
-  gap: clamp(1.5rem, 4vw, 3.25rem);
+  grid-template-areas: "article outline";
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 20rem);
+  gap: clamp(1.5rem, 4vw, 4rem);
   align-items: start;
+}
+
+.guide-layout--article {
+  display: block;
 }
 
 .guide-contents-desktop,
 .guide-contents-mobile {
-  border: 1px solid var(--guide-border);
-  border-radius: .4rem;
-  padding: 1rem;
-  background: var(--guide-surface);
+  grid-area: outline;
+  border-radius: .75rem;
+  padding: 1.25rem;
+  background: var(--guide-rail);
 }
 
 .guide-contents-desktop {
   position: sticky;
-  top: calc(var(--ifm-navbar-height) + 1rem);
-  max-height: calc(100dvh - var(--ifm-navbar-height) - 2rem);
+  top: calc(var(--guide-sticky-offset) + 1rem);
+  max-height: calc(100dvh - var(--guide-sticky-offset) - 2rem);
   overflow: auto;
 }
 
@@ -341,43 +414,130 @@ html[data-theme="dark"] body {
   display: none;
 }
 
+.guide-contents-mobile summary,
+.contents-heading {
+  color: var(--guide-ink);
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
 .guide-contents-mobile summary {
   cursor: pointer;
-  font-weight: 700;
   line-height: 1.5;
-}
-
-.contents-heading,
-.contents-group > p {
-  font-weight: 700;
-  margin-block: 0 .4rem;
-}
-
-.contents-group {
-  border-block-start: 1px solid var(--guide-border);
-  padding-block-start: .75rem;
-}
-
-.contents-group ul {
-  margin-bottom: .75rem;
-  padding-inline-start: 0;
   list-style: none;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
 }
 
-.contents-group a {
-  display: block;
-  padding: .35rem 0;
-  line-height: 1.35;
+.guide-contents-mobile summary::-webkit-details-marker {
+  display: none;
+}
+
+.contents-heading {
+  margin-block: 0 .75rem;
+}
+
+.markdown nav[aria-label="Guide contents"] ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.markdown nav[aria-label="Guide contents"] li {
+  margin: 0;
+}
+
+.markdown nav[aria-label="Guide contents"] ul ul {
+  margin: .125rem 0 .5rem .9rem;
+  padding-inline-start: .7rem;
+  border-inline-start: 1px solid var(--guide-border);
+}
+
+.outline-row {
+  display: flex;
+  align-items: flex-start;
+  gap: .2rem;
+  padding-block: .1rem;
+}
+
+.outline-row button {
+  flex: 0 0 1.875rem;
+  min-height: 2rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--guide-link);
+  cursor: pointer;
+}
+
+.outline-row button:is(:hover, :focus-visible) {
+  background: var(--guide-surface);
+}
+
+.outline-chevron,
+.guide-contents-mobile summary::before {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+
+.outline-row button[aria-expanded="true"] .outline-chevron,
+.guide-contents-mobile[open] summary::before {
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.markdown nav[aria-label="Guide contents"] ul ul .outline-row a:only-child {
+  margin-inline-start: 1.25rem;
+}
+
+.markdown nav[aria-label="Guide contents"] ul:has(> li > .outline-row > button) > li > .outline-row a:only-child {
+  margin-inline-start: 2.075rem;
+}
+
+.markdown .outline-row a {
+  min-width: 0;
+  padding: .35rem .2rem;
+  color: var(--guide-link);
+  font-size: 1rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.markdown nav[aria-label="Guide contents"] > ul > li > .outline-row a {
+  font-weight: 600;
+}
+
+.markdown .outline-row a:is(:hover, :focus-visible, [aria-current="location"]) {
+  text-decoration: underline;
+}
+
+.markdown .outline-row a[aria-current="location"] {
+  border-inline-start: 3px solid var(--guide-link);
+  padding-inline-start: .45rem;
+  font-weight: 700;
 }
 
 .guide-reading {
+  grid-area: article;
   min-width: 0;
-  max-width: 75ch;
   font-size: 1.0625rem;
+  text-align: left;
 }
 
+.guide-reading :where(p, ul, ol) { max-width: 75ch; }
+.guide-reading :where(p, ul, ol):has(.command-line, pre, table, figure) { max-width: 100%; }
+.guide-reading :where(pre, figure, img) { max-width: 100%; }
+.guide-reading pre { white-space: pre; }
+
 .guide-section {
-  padding-block: 1rem 1.4rem;
+  padding-block: 2rem 1.5rem;
   border-block-start: 1px solid var(--guide-border);
 }
 
@@ -387,25 +547,53 @@ html[data-theme="dark"] body {
 }
 
 .guide-section h2 {
-  font-size: clamp(1.65rem, 3.4vw, 2.25rem);
+  font-size: clamp(1.75rem, 2.4vw, 2rem);
+  font-weight: 700;
   line-height: 1.2;
   margin-block: 0 1rem;
 }
 
-.guide-section h3,
-.guide-section h4 {
-  margin-block-start: 1.65rem;
+.guide-section h3 {
+  font-size: clamp(1.4rem, 1.9vw, 1.55rem);
+  margin-block: 2rem .75rem;
+  line-height: 1.25;
+  font-weight: 650;
 }
 
-.guide-hero [id],
-.guide-section [id] {
-  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+.guide-section :is(h4, h5, h6) {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-block: 1.45rem .5rem;
+  line-height: 1.35;
+}
+
+.guide-section h5 { font-size: 1.125rem; }
+.guide-section h6 { font-size: 1.0625rem; font-style: italic; }
+
+[data-guide-section="access"] > h3 {
+  border-inline-start: .2rem solid var(--tscc-gold);
+  padding-inline-start: .75rem;
+}
+
+[data-guide-section="access"] > :is(h4, p, ol, ul, figure) {
+  margin-inline-start: clamp(.4rem, 2vw, 1rem);
+}
+
+[data-guide-section="access"] > br {
+  display: none;
+}
+
+.guide-section [id],
+main :focus-visible,
+footer :focus-visible {
+  scroll-margin-top: 1rem;
 }
 
 @media (max-width: 760px) {
   .guide-layout {
+    grid-template-areas: "outline" "article";
     grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+    gap: 1.25rem;
   }
 
   .guide-contents-desktop {
@@ -415,26 +603,84 @@ html[data-theme="dark"] body {
   .guide-contents-mobile {
     display: block;
     position: sticky;
-    top: calc(var(--ifm-navbar-height) + .25rem);
+    top: var(--guide-sticky-offset);
     z-index: 2;
-    max-height: 64dvh;
+    max-height: min(64dvh, 100dvh - var(--guide-sticky-offset) - 1rem);
     overflow: auto;
+    margin-inline: -1rem;
+    border-block: 1px solid var(--guide-border);
+    border-radius: 0;
+    padding: .65rem 1rem;
   }
 
   .guide-contents-mobile nav {
     margin-top: .75rem;
   }
 
-  .guide-section [id] {
-    scroll-margin-top: calc(var(--ifm-navbar-height) + 5rem);
+  /* The sticky disclosure already clears the masthead. Applying the
+     article's focus margin here scrolls the selected heading out of place. */
+  .guide-contents-mobile summary:focus-visible {
+    scroll-margin-top: 0;
+  }
+
+  .guide-layout:has(.guide-contents-mobile) .guide-section :is([id], :focus-visible) {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
+/* In landscape and at high zoom, leave a full line of space for the
+   disclosure and reserve the rest of the viewport for the article. */
+@media screen and (max-width: 760px) and (max-height: 560px) {
+  .guide-contents-mobile {
+    padding-block: .25rem;
+  }
+
+  .guide-contents-mobile summary {
+    font-size: 1rem;
+    min-height: 1.5rem;
+  }
+
+  .guide-layout:has(.guide-contents-mobile) .guide-section :is([id], :focus-visible) {
+    scroll-margin-top: 3rem;
   }
 }
 
 @media print {
+  html[data-theme] {
+    color-scheme: light;
+    --guide-ink: #000;
+    --guide-link: var(--tscc-blue);
+    --guide-code: var(--tscc-blue);
+    --guide-surface: #fff;
+    --guide-panel: #fff;
+    --guide-stripe: #fff;
+    --ifm-background-color: #fff;
+    --ifm-background-surface-color: #fff;
+    --ifm-font-color-base: #000;
+    --ifm-heading-color: #000;
+    --ifm-link-color: var(--guide-link);
+  }
+
   .guide-contents-desktop,
-  .guide-contents-mobile,
-  .guide-shortcuts {
+  .guide-contents-mobile {
     display: none;
+  }
+
+  .guide-title-band,
+  .guide-title-band h1 {
+    color: #000;
+    background: none;
+  }
+
+  .guide-reading pre,
+  .guide-reading pre :is(code, samp),
+  .command-line > code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .guide-reading :is(pre, .command-line, .table-scroll) {
+    overflow: visible;
   }
 
   .guide-layout {

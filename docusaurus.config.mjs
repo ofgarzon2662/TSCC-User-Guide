@@ -1,10 +1,12 @@
-const [owner, repository] = (process.env.GITHUB_REPOSITORY ?? "ofgarzon2662/tscc-docs").split("/");
+const owner = process.env.GITHUB_REPOSITORY_OWNER ?? "ofgarzon2662";
+const repository = "TSCC-User-Guide";
 
 export default {
   title: "TSCC User Guide",
   tagline: "Triton Shared Computing Cluster",
   url: `https://${owner}.github.io`,
   baseUrl: `/${repository}/`,
+  favicon: "img/brand/sdsc-tab.png",
   organizationName: owner,
   projectName: repository,
   trailingSlash: true,
@@ -39,13 +41,10 @@ export default {
     colorMode: {defaultMode: "light", disableSwitch: false, respectPrefersColorScheme: false},
     navbar: {
       title: "TSCC",
-      items: [
-        {href: "/#condo", prependBaseUrlToHref: true, label: "TSCC Condo", position: "left"},
-        {href: "/#hotel", prependBaseUrlToHref: true, label: "TSCC Hotel", position: "left"},
-        {href: "/#nist-800-171", prependBaseUrlToHref: true, label: "TSCC NIST 800-171", position: "left"},
-      ],
+      items: [],
     },
     footer: {
+      copyright: `© ${new Date().getFullYear()}, Regents of the University of California`,
       links: [
         {
           title: "TSCC resources",

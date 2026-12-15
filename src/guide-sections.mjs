@@ -1,3 +1,5 @@
+import outline from "./guide-headings.json" with {type: "json"};
+
 export const guideGroups = [
   {label: "Get started", sections: [
     {id: "system", title: "System and available nodes", path: "/system/"},
@@ -21,3 +23,20 @@ export const guideGroups = [
 ];
 
 export const guideSections = guideGroups.flatMap(group => group.sections);
+
+const programs = guideGroups.at(-1).sections;
+export const guideDocuments = [
+  {id: "index", title: "TSCC User Guide", path: "/", showContents: true, sections: guideSections.filter(section => !programs.includes(section))},
+  ...programs.map(section => ({...section, showContents: section.id === "nist-800-171", sections: [section]})),
+];
+
+export function sectionOutline(sectionId, rootLevel) {
+  const headings = new Map();
+  for (const [id, parent, title, kind] of outline[sectionId]) {
+    const body = id === "guide-submit-jobs-running-jobs-in-tscc" || id.startsWith("guide-allocations-total--coresjob");
+    const level = (parent === sectionId ? rootLevel : headings.get(parent)?.level) + (body ? 0 : 1);
+    if (!Number.isInteger(level) || level > 6 || headings.has(id)) throw new Error(`Invalid heading ${id}`);
+    headings.set(id, {id, parent, title, level, body, group: kind === "group"});
+  }
+  return headings;
+}

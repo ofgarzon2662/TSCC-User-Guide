@@ -1,0 +1,150 @@
+.navy,
+.sand {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 2rem 1.5rem;
+  padding: 2.5rem max(2.5rem, var(--guide-gutter));
+  line-height: 1.5;
+}
+
+.navy {
+  background: var(--tscc-navy);
+  color: white;
+  font-size: 1.125rem;
+  padding-bottom: 1.25rem;
+}
+
+.navy a {
+  color: inherit;
+}
+
+.navy a:hover,
+.navy a:focus-visible {
+  color: var(--tscc-gold);
+  outline-color: currentColor;
+}
+
+.services {
+  display: grid;
+  justify-items: start;
+  gap: .75rem;
+}
+
+.social,
+.resources,
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1rem;
+}
+
+.social {
+  justify-content: center;
+  gap: .5rem;
+}
+
+.social a {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.news,
+.give {
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.news,
+.campus {
+  justify-self: end;
+}
+
+.resources {
+  grid-column: 1 / -1;
+  border-top: 1px solid #ffffff59;
+  padding-top: 1rem;
+  font-size: 1rem;
+}
+
+.sand {
+  background: var(--tscc-sand);
+  color: var(--tscc-navy);
+  font-size: .875rem;
+}
+
+.sand img {
+  display: block;
+  height: auto;
+}
+
+.sand address {
+  margin: 2.5rem 0 .5rem;
+  font-style: normal;
+}
+
+.sand strong {
+  display: block;
+  margin-bottom: .5rem;
+  font-size: 1rem;
+}
+
+.sand a:focus-visible {
+  outline-color: var(--tscc-navy);
+}
+
+.legal a {
+  min-height: 1.5rem;
+  color: var(--tscc-blue);
+  text-decoration: underline;
+}
+
+.give {
+  justify-self: center;
+  width: min(100%, 15rem);
+  padding: .75rem 1rem;
+  border-radius: .5rem;
+  background: #5d8132;
+  color: white;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.give:hover,
+.give:focus-visible {
+  background: var(--tscc-blue);
+  color: white;
+}
+
+@media (max-width: 996px) {
+  .navy,
+  .sand {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+
+  .social {
+    justify-content: start;
+    gap: .25rem;
+  }
+
+  .resources {
+    width: 100%;
+  }
+
+  .news,
+  .give,
+  .campus {
+    justify-self: start;
+  }
+}
+
+@media print {
+  .navy,
+  .sand {
+    display: none;
+  }
+}

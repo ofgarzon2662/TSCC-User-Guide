@@ -1,6 +1,6 @@
 # Security review
 
-Baseline checked December 3, 2026. The site produces static public pages. The TSCC portal login stays on SDSC's portal.
+Baseline checked December 14, 2026. The site produces static public pages. The TSCC portal login stays on SDSC's portal.
 
 | Component | Reviewed version |
 | --- | --- |
@@ -11,14 +11,19 @@ Baseline checked December 3, 2026. The site produces static public pages. The TS
 | Cheerio | 1.2.0 |
 | Playwright and axe integration | 1.65.2 and 4.14.1 |
 
-The initial lockfile produced 23 npm audit findings, including transitive findings reported against Docusaurus. Pinned overrides resolve the flagged versions while keeping the Expanse framework version. The refreshed full and production npm audits each reported zero known vulnerabilities. This result applies to the checked lockfile and the advisories known on the review date.
+On December 14 the prior lockfile produced 19 high and 14 moderate findings in the full audit and 20 high and 14 moderate findings in the production audit. The affected paths included the CSS selector parser used by Cheerio, SVG processing and webpack error formatting, and the preview server’s SockJS WebSocket driver.
+
+With the two overrides below refreshed, a clean installation using Node 22.23.5 and `npm ci --ignore-scripts` succeeded. Both `npm audit --audit-level=high` and `npm audit --omit=dev --audit-level=high` reported zero known vulnerabilities. The date and lockfile identify the scope of that result. The four importer regression tests passed. An isolated checkout of source revision `4810d3c` with the refreshed lockfile built successfully and passed all 42 desktop and mobile browser tests for the single-page baseline, including accessibility, images and search.
 
 | Override | Purpose |
 | --- | --- |
 | `serialize-javascript@7.1.3` | Patched webpack build dependency |
 | `tinypool@2.1.2` | Patched Docusaurus worker dependency |
-| `websocket-driver@0.8.2` under SockJS | Patched preview-server dependency |
+| `websocket-driver@0.8.3` under SockJS | Patched preview-server dependency |
+| `css-what@8.1.0` | Patched selector parsing and serialization, including nested dependencies of css-select and SVGO |
 | `uuid@11.1.1` under SockJS | Patched preview-server dependency |
+
+The css-what override crosses the older major requested by some consumers. Run importer, production build, SVG rendering and browser regressions when changing this pin. [Selector parser advisory](https://github.com/advisories/GHSA-2xp8-p559-r942) · [WebSocket driver advisory](https://github.com/advisories/GHSA-mxfr-rg9v-vp3c)
 
 Review these overrides on Docusaurus upgrades and remove each when the dependency graph selects a patched version on its own.
 

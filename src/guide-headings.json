@@ -1,0 +1,606 @@
+{
+  "system": [
+    [
+      "guide-system-technical-summary",
+      "system",
+      "Technical Summary"
+    ],
+    [
+      "guide-system-system-information",
+      "system",
+      "System Information"
+    ],
+    [
+      "guide-system-hardware-specifications",
+      "guide-system-system-information",
+      "Hardware Specifications"
+    ],
+    [
+      "guide-system-available-nodes-at-tscc",
+      "system",
+      "Available Nodes at TSCC"
+    ]
+  ],
+  "access": [
+    [
+      "guide-access-policies",
+      "access",
+      "Access policies",
+      "group"
+    ],
+    [
+      "guide-access-acceptable-use-policy",
+      "guide-access-policies",
+      "Acceptable Use Policy"
+    ],
+    [
+      "guide-access-acceptable-use-policy-for-cuicad--nist-800-171compliant-operations",
+      "guide-access-policies",
+      "Acceptable Use Policy for CUI/CAD / NIST 800-171–Compliant Operations:"
+    ],
+    [
+      "guide-access-account-options",
+      "access",
+      "Account options",
+      "group"
+    ],
+    [
+      "guide-access-getting-a-trial-account",
+      "guide-access-account-options",
+      "Getting a trial account:"
+    ],
+    [
+      "guide-access-joining-the-condo-program",
+      "guide-access-account-options",
+      "Joining the Condo Program"
+    ],
+    [
+      "guide-access-joining-the-hotel-program",
+      "guide-access-account-options",
+      "Joining the Hotel Program"
+    ],
+    [
+      "guide-access-sign-in-methods",
+      "access",
+      "Sign-in methods",
+      "group"
+    ],
+    [
+      "guide-access-logging-in-for-general-use",
+      "guide-access-sign-in-methods",
+      "Logging In for general use"
+    ],
+    [
+      "guide-access-logging-in-to-the-cuinist-sp-800-171-compliant-environment",
+      "guide-access-sign-in-methods",
+      "Logging in to the CUI/NIST SP 800-171 compliant environment"
+    ],
+    [
+      "guide-access-set-up-multiplexing-for-tscc-host",
+      "access",
+      "Set up multiplexing for TSCC Host"
+    ],
+    [
+      "guide-access-linux-or-mac",
+      "guide-access-set-up-multiplexing-for-tscc-host",
+      "Linux or Mac:"
+    ],
+    [
+      "guide-access-windows",
+      "guide-access-set-up-multiplexing-for-tscc-host",
+      "Windows:"
+    ]
+  ],
+  "storage": [
+    [
+      "guide-storage-tscc-file-system",
+      "storage",
+      "TSCC File System"
+    ],
+    [
+      "guide-storage-home-file-system-overview",
+      "guide-storage-tscc-file-system",
+      "Home File System Overview"
+    ],
+    [
+      "guide-storage-location-and-environment-variable",
+      "guide-storage-home-file-system-overview",
+      "Location and Environment Variable"
+    ],
+    [
+      "guide-storage-storage-limitations-and-quota",
+      "guide-storage-home-file-system-overview",
+      "Storage Limitations and Quota"
+    ],
+    [
+      "guide-storage-what-to-store-in-the-home-directory",
+      "guide-storage-home-file-system-overview",
+      "What to Store in the Home Directory"
+    ],
+    [
+      "guide-storage-what-not-to-do",
+      "guide-storage-home-file-system-overview",
+      "What Not to Do"
+    ],
+    [
+      "guide-storage-parallel-lustre-file-system",
+      "guide-storage-tscc-file-system",
+      "Parallel Lustre File System"
+    ],
+    [
+      "guide-storage-project-storage-and-local-scratch",
+      "guide-storage-tscc-file-system",
+      "Project Storage and Local Scratch"
+    ],
+    [
+      "guide-storage-node-local-nvme-based-scratch-file-system",
+      "guide-storage-tscc-file-system",
+      "Node Local NVMe-based Scratch File System"
+    ],
+    [
+      "guide-storage-data-transfer-fromto-external-sources",
+      "guide-storage-tscc-file-system",
+      "Data Transfer from/to External Sources"
+    ]
+  ],
+  "software": [
+    [
+      "guide-software-tscc-software",
+      "software",
+      "TSCC Software"
+    ],
+    [
+      "guide-software-installed-and-supported-software",
+      "guide-software-tscc-software",
+      "Installed and Supported Software"
+    ],
+    [
+      "guide-software-singularity",
+      "guide-software-tscc-software",
+      "Singularity"
+    ],
+    [
+      "guide-software-requesting-additional-software",
+      "guide-software-tscc-software",
+      "Requesting Additional Software"
+    ],
+    [
+      "guide-software-environment-modules",
+      "guide-software-tscc-software",
+      "Environment Modules"
+    ],
+    [
+      "guide-software-default-modules",
+      "guide-software-environment-modules",
+      "Default Modules"
+    ],
+    [
+      "guide-software-upgraded-software-stack",
+      "guide-software-default-modules",
+      "Upgraded Software Stack"
+    ],
+    [
+      "guide-software-upgraded-environment-modules",
+      "guide-software-environment-modules",
+      "Upgraded environment modules"
+    ],
+    [
+      "guide-software-useful-modules-commands",
+      "guide-software-environment-modules",
+      "Useful Modules Commands"
+    ],
+    [
+      "guide-software-loading-and-unloading-modules",
+      "guide-software-environment-modules",
+      "Loading and unloading modules"
+    ],
+    [
+      "guide-software-searching-for-a-particular-package",
+      "guide-software-environment-modules",
+      "Searching for a particular package"
+    ],
+    [
+      "guide-software-compiling-codes",
+      "guide-software-tscc-software",
+      "Compiling Codes"
+    ],
+    [
+      "guide-software-using-the-intel-compilers",
+      "guide-software-compiling-codes",
+      "Using the Intel Compilers"
+    ],
+    [
+      "guide-software-using-the-pgi-compilers",
+      "guide-software-compiling-codes",
+      "Using the PGI Compilers"
+    ],
+    [
+      "guide-software-using-the-gnu-compiler",
+      "guide-software-compiling-codes",
+      "Using the GNU Compiler"
+    ],
+    [
+      "guide-software-notes-and-hints",
+      "guide-software-tscc-software",
+      "Notes and Hints"
+    ]
+  ],
+  "allocations": [
+    [
+      "guide-allocations-running-jobs",
+      "allocations",
+      "Running Jobs"
+    ],
+    [
+      "guide-allocations-allocations",
+      "guide-allocations-running-jobs",
+      "Allocations"
+    ],
+    [
+      "guide-allocations-hotel-allocation",
+      "guide-allocations-allocations",
+      "Hotel Allocation"
+    ],
+    [
+      "guide-allocations-condo-allocation",
+      "guide-allocations-allocations",
+      "Condo Allocation"
+    ],
+    [
+      "guide-allocations-checking-available-allocations",
+      "guide-allocations-allocations",
+      "Checking available allocations"
+    ],
+    [
+      "guide-allocations-partitions",
+      "guide-allocations-running-jobs",
+      "Partitions"
+    ],
+    [
+      "guide-allocations-quality-of-service-qos",
+      "guide-allocations-running-jobs",
+      "Quality of Service (QOS):"
+    ],
+    [
+      "guide-allocations-how-to-specify-partitions-and-qos-in-your-job-script",
+      "guide-allocations-running-jobs",
+      "How to Specify Partitions and QOS in your Job Script"
+    ],
+    [
+      "guide-allocations-cpu-nodes",
+      "guide-allocations-running-jobs",
+      "CPU nodes"
+    ],
+    [
+      "guide-allocations-gpu-nodes",
+      "guide-allocations-running-jobs",
+      "GPU nodes"
+    ],
+    [
+      "guide-allocations-job-charging-in-condo",
+      "guide-allocations-running-jobs",
+      "Job Charging in Condo"
+    ],
+    [
+      "guide-allocations-calculation",
+      "guide-allocations-job-charging-in-condo",
+      "Calculation"
+    ],
+    [
+      "guide-allocations-result",
+      "guide-allocations-job-charging-in-condo",
+      "Result"
+    ],
+    [
+      "guide-allocations-job-charging-in-hotel",
+      "guide-allocations-running-jobs",
+      "Job Charging in Hotel"
+    ],
+    [
+      "guide-allocations-total--coresjob--2--total-memory-requestedjob--total-gpujob--30--job-runtime-in-seconds60",
+      "guide-allocations-job-charging-in-hotel",
+      "(Total # cores/job + (.2 * Total memory requested/job) + (Total #GPU/job * 30)) * Job runtime (in seconds)/60"
+    ],
+    [
+      "guide-allocations-calculation-1",
+      "guide-allocations-job-charging-in-hotel",
+      "Calculation"
+    ]
+  ],
+  "submit-jobs": [
+    [
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "submit-jobs",
+      "Running Jobs in TSCC"
+    ],
+    [
+      "guide-submit-jobs-slurm-job-partition",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "Slurm Job Partition"
+    ],
+    [
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "SLURM Job Quality of Service (QOS)"
+    ],
+    [
+      "guide-submit-jobs-checking-available-quality-of-service",
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "Checking available Quality of Service"
+    ],
+    [
+      "guide-submit-jobs-hotel-qos-configuration",
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "Hotel QOS configuration"
+    ],
+    [
+      "guide-submit-jobs-condo-qos-configuration",
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "Condo QOS configuration"
+    ],
+    [
+      "guide-submit-jobs-hcq-hcp-and-hca-qos-configuration",
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "hcq, hcp and hca QOS configuration"
+    ],
+    [
+      "guide-submit-jobs-multi-category-security-mcs-labelling",
+      "guide-submit-jobs-slurm-job-quality-of-service-qos",
+      "Multi-Category Security (MCS) labelling"
+    ],
+    [
+      "guide-submit-jobs-using-srun-for-interactive-job-submission",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "Using srun for interactive Job submission"
+    ],
+    [
+      "guide-submit-jobs-example-requesting-a-compute-node",
+      "guide-submit-jobs-using-srun-for-interactive-job-submission",
+      "Example: Requesting a Compute Node"
+    ],
+    [
+      "guide-submit-jobs-gpu-jobs",
+      "guide-submit-jobs-using-srun-for-interactive-job-submission",
+      "GPU Jobs"
+    ],
+    [
+      "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "Submitting Batch Jobs Using sbatch"
+    ],
+    [
+      "guide-submit-jobs-examples",
+      "guide-submit-jobs-submitting-batch-jobs-using-sbatch",
+      "Examples"
+    ],
+    [
+      "guide-submit-jobs-example-1-submitting-to-hotel-partition",
+      "guide-submit-jobs-examples",
+      "Example 1: Submitting to 'hotel' Partition"
+    ],
+    [
+      "guide-submit-jobs-example-2-submitting-to-hotel-gpu-partition",
+      "guide-submit-jobs-examples",
+      "Example 2: Submitting to ‘hotel-gpu’ Partition"
+    ],
+    [
+      "guide-submit-jobs-example-3-openmp-job",
+      "guide-submit-jobs-examples",
+      "Example 3: OpenMP Job"
+    ],
+    [
+      "guide-submit-jobs-breakdown-of-the-script",
+      "guide-submit-jobs-example-3-openmp-job",
+      "Breakdown of the Script"
+    ],
+    [
+      "guide-submit-jobs-example-4-gpu-job",
+      "guide-submit-jobs-examples",
+      "Example 4: GPU Job"
+    ],
+    [
+      "guide-submit-jobs-example-application-scripts",
+      "guide-submit-jobs-examples",
+      "Example Application Scripts:"
+    ],
+    [
+      "guide-submit-jobs-important-note-on-submitting-jobs",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "Important Note on submitting jobs"
+    ],
+    [
+      "guide-submit-jobs-checking-job-status",
+      "guide-submit-jobs-running-jobs-in-tscc",
+      "Checking Job Status"
+    ],
+    [
+      "guide-submit-jobs-canceling-jobs",
+      "guide-submit-jobs-checking-job-status",
+      "Canceling Jobs"
+    ],
+    [
+      "guide-submit-jobs-information-on-the-partitions",
+      "guide-submit-jobs-checking-job-status",
+      "Information on the Partitions"
+    ],
+    [
+      "guide-submit-jobs-checking-available-allocation",
+      "guide-submit-jobs-checking-job-status",
+      "Checking Available Allocation"
+    ]
+  ],
+  "slurm": [
+    [
+      "guide-slurm-common-commands-in-slurm",
+      "slurm",
+      "Common Commands in Slurm"
+    ],
+    [
+      "guide-slurm-tscc-usage-monitoring-with-slurm",
+      "guide-slurm-common-commands-in-slurm",
+      "TSCC Usage Monitoring with SLURM"
+    ]
+  ],
+  "account": [
+    [
+      "guide-account-managing-user-account",
+      "account",
+      "Managing User Account"
+    ],
+    [
+      "guide-account-find-accounts-by-description-substring-match",
+      "guide-account-managing-user-account",
+      "Find account(s) by description substring match"
+    ],
+    [
+      "guide-account-important-note",
+      "guide-account-managing-user-account",
+      "Important Note:"
+    ]
+  ],
+  "open-ondemand": [
+    [
+      "guide-open-ondemand-open-ondemand-on-tscc",
+      "open-ondemand",
+      "Open OnDemand on TSCC"
+    ],
+    [
+      "guide-open-ondemand-logging-in-to-the-tscc-portal",
+      "guide-open-ondemand-open-ondemand-on-tscc",
+      "Logging in to the TSCC Portal"
+    ],
+    [
+      "guide-open-ondemand-running-jupyter-on-tscc",
+      "guide-open-ondemand-open-ondemand-on-tscc",
+      "Running Jupyter on TSCC"
+    ]
+  ],
+  "citations": [
+    [
+      "guide-citations-citations--publications",
+      "citations",
+      "Citations & Publications"
+    ],
+    [
+      "guide-citations-how-to-cite-the-tscc",
+      "guide-citations-citations--publications",
+      "How to cite the TSCC"
+    ],
+    [
+      "guide-citations-example",
+      "guide-citations-how-to-cite-the-tscc",
+      "Example"
+    ],
+    [
+      "guide-citations-publications",
+      "guide-citations-citations--publications",
+      "Publications"
+    ]
+  ],
+  "condo": [
+    [
+      "guide-condo-tscc-condo-computing-program",
+      "condo",
+      "TSCC Condo Computing Program"
+    ],
+    [
+      "guide-condo-compute-resources-available-for-purchase",
+      "condo",
+      "Compute Resources Available for Purchase"
+    ],
+    [
+      "guide-condo-cpu",
+      "guide-condo-compute-resources-available-for-purchase",
+      "CPU Nodes"
+    ],
+    [
+      "guide-condo-gpu",
+      "guide-condo-compute-resources-available-for-purchase",
+      "GPU Nodes"
+    ],
+    [
+      "guide-condo-service-fees",
+      "guide-condo-compute-resources-available-for-purchase",
+      "Service Fees"
+    ],
+    [
+      "guide-condo-indirect-costs-idc-for-uc-san-diego-users",
+      "condo",
+      "Indirect Costs (IDC) for UC San Diego Users"
+    ],
+    [
+      "guide-condo-warranty",
+      "condo",
+      "Warranty"
+    ],
+    [
+      "guide-condo-time-sharing-on-condo-nodes",
+      "condo",
+      "Time-sharing on Condo Nodes"
+    ],
+    [
+      "guide-condo-join-the-condo-program",
+      "condo",
+      "Join the Condo Program"
+    ]
+  ],
+  "hotel": [
+    [
+      "guide-hotel-tscc-hotel-computing-program",
+      "hotel",
+      "TSCC Hotel Computing Program"
+    ],
+    [
+      "guide-hotel-compute-resources-available-for-purchase",
+      "guide-hotel-tscc-hotel-computing-program",
+      "Compute Resources Available for Purchase"
+    ],
+    [
+      "guide-hotel-indirect-costs-idc-for-uc-san-diego-users",
+      "hotel",
+      "Indirect Costs (IDC) for UC San Diego Users"
+    ],
+    [
+      "guide-hotel-join-the-hotel-program",
+      "hotel",
+      "Join the Hotel Program"
+    ]
+  ],
+  "nist-800-171": [
+    [
+      "guide-nist-800-171-who-should-use-this-environment",
+      "nist-800-171",
+      "Who Should Use This Environment"
+    ],
+    [
+      "guide-nist-800-171-how-to-request-access",
+      "nist-800-171",
+      "How to Request Access"
+    ],
+    [
+      "guide-nist-800-171-available-usage-models",
+      "nist-800-171",
+      "Available Usage Models"
+    ],
+    [
+      "guide-nist-800-171-rates",
+      "nist-800-171",
+      "Rates"
+    ],
+    [
+      "guide-nist-800-171-indirect-costs-idc-for-uc-san-diego-users",
+      "nist-800-171",
+      "Indirect Costs (IDC) for UC San Diego Users"
+    ],
+    [
+      "guide-nist-800-171-onboarding-process",
+      "nist-800-171",
+      "Onboarding Process"
+    ],
+    [
+      "guide-nist-800-171-questions",
+      "nist-800-171",
+      "Questions"
+    ]
+  ]
+}

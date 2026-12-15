@@ -1,0 +1,15 @@
+[ychen64@login1 ~]$ scontrol show partition
+PartitionName=hotel
+   AllowGroups=ALL AllowAccounts=ALL AllowQos=hotel
+   AllocNodes=ALL Default=YES QoS=hotel
+   DefaultTime=NONE DisableRootJobs=NO ExclusiveUser=NO GraceTime=0 Hidden=NO
+   MaxNodes=UNLIMITED MaxTime=7-00:00:00 MinNodes=1 LLN=NO
+MaxCPUsPerNode=UNLIMITED
+   Nodes=tscc-11-[1-4,6-11,13-15,17-18,20-21,24-31]
+   PriorityJobFactor=1 PriorityTier=1 RootOnly=NO ReqResv=NO OverSubscribe=NO
+   OverTimeLimit=NONE PreemptMode=OFF
+   State=UP TotalCPUs=648 TotalNodes=25 SelectTypeParameters=CR_CORE_MEMORY
+   JobDefaults=(null)
+   DefMemPerNode=UNLIMITED MaxMemPerNode=UNLIMITED
+   TRES=cpu=648,mem=4030038M,node=25,billing=1435
+   TRESBillingWeights=cpu=1,mem=0.2G
