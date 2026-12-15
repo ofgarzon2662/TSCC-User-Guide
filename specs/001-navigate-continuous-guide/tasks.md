@@ -83,7 +83,7 @@ T001 and T004 feed T005 → T006. T007 can proceed once the final path is known.
 | UX-09 single SDSC icon for light and dark tabs | T037 |
 | UX-10–11 punctuation and copyable code | T038–T039 |
 | UX-12 account usage explanation | T040 |
-| UX-13 multiplexing paths, punctuation and commands | T041 |
+| UX-13 multiplexing paths, punctuation and commands | T041, T052 |
 | UX-14 formatting audit across all four articles and technical examples | T042–T044 |
 | UX-15 direct entry and accessible controls | T045 and the convergence checks below |
 
@@ -147,3 +147,11 @@ Direct visual checks covered the storage page on desktop and at 320 pixels, gray
 ## Release review · December 14, 2026
 
 The [verification record](release.md) separates the checks performed on this candidate from the deployment and reader evidence. Use the linked CI run for the exact tested source revision. The production prefix is activated only by the authorized repository rename and a verified main build.
+
+## Control socket correction at `2f07c5c`
+
+- [x] T052 UX-13 Clarify the local directory, socket name substitutions and per-connection session limit in the Linux or Mac instructions. Keep the shipped SSH configuration and commands intact. Check rendered prose, exact copies, 320-pixel reflow and both themes.
+
+**Analysis.** The original paragraph misidentified the full template as a directory. This limited correction supersedes T041's wording freeze for that explanation only. NAV-01 retains the imported source, all configuration values and the fragment. Principles 1 and 5 apply through the OpenSSH references and UX-13 acceptance checks.
+
+**Verification.** The production build, nine unit tests, eight targeted desktop and mobile Playwright cases, and both npm audits passed. OpenSSH `ssh -G` read the rendered configuration offline and expanded the filename to `YOUR_USER_NAME@login.tscc.sdsc.edu:22`. The literal template copied intact at 320 and 1280 CSS pixels.
