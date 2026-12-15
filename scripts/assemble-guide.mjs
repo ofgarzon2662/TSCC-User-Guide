@@ -115,13 +115,14 @@ async function assembleSection({id, title, path}, document, imports, headings) {
       const commands = JSON.parse(literal).trim().replace(/@\s+/, "@").replace(/\s+(?=\$ ssh -l )/, "\n");
       return `<code>{${JSON.stringify(commands)}}</code>`;
     });
-    // Repair the inline Linux/Mac instructions separately from the SSH block.
+    // Keep the reviewed socket explanation separate from the original import.
+    const socketGuide = format(await readFile("docs/partials/ssh-control-path.mdx", "utf8")).trim();
     source = source.replace(/^### Linux or Mac:\n[\s\S]*?(?=^### Windows:)/m, passage => passage
       .replace('<code>{" ~/.ssh/config"}</code>', '<code>{"~/.ssh/config"}</code>')
       .replace(`(i.e.: ${commandLine("chmod 600 ~/.ssh/config")}) .`,
         '<span className="inline-example">(i.e., <code>{"chmod 600 ~/.ssh/config"}</code>).</span>')
-      .replace(/<code>\{"(?:\\[nt])*~(?:\\[nt])*"\}<\/code> <code>\{"\/\.ssh\/%r@%h:%p"\}<\/code>;/,
-        '<span className="inline-example"><code>{"~/.ssh/%r@%h:%p"}</code>;</span>')
+      .replace(/ With that configuration, the first connection to login\.tscc\.sdsc\.edu will create a control socket .*?as multiplexed sessions\.\s*<\/p>/,
+        () => "</p>\n\n" + socketGuide)
       .replace(/<code>\{" +\$ ssh tscc(?:\\[nt])+"\}<\/code>/, '<code>{"$ ssh tscc"}</code>'));
   }
   source = repairCommandFlow(id, source);

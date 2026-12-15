@@ -1,0 +1,3 @@
+When you first run `ssh tscc`, OpenSSH creates a control socket in the `~/.ssh/` directory on your computer. Leave the `ControlPath` value set to <span className="inline-example">`~/.ssh/%r@%h:%p`.</span> OpenSSH replaces `%r` with your TSCC username, `%h` with the remote hostname, and `%p` with the remote port number.
+
+Later sessions can reuse the connection while it remains open. The server’s **MaxSessions** setting limits the number of simultaneous sessions per connection. The OpenSSH default is 10.

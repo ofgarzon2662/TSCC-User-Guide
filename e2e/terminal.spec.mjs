@@ -109,7 +109,10 @@ test("SSH commands and multiplexing paths copy intact at 320 pixels", async ({pa
   expect(await page.evaluate(() => getSelection().toString())).toBe(ssh);
   const access = page.locator('[data-guide-section="access"]');
   const refs = access.locator(".inline-example");
-  await expect(refs).toHaveText(["(i.e., chmod 600 ~/.ssh/config).", "~/.ssh/%r@%h:%p;"]);
+  await expect(refs).toHaveText(["(i.e., chmod 600 ~/.ssh/config).", "~/.ssh/%r@%h:%p."]);
+  const socket = access.locator("p").filter({hasText: "Leave the ControlPath value"});
+  await expect(socket).toContainText("control socket in the ~/.ssh/ directory on your computer");
+  await expect(socket).toContainText("%r with your TSCC username, %h with the remote hostname, and %p with the remote port number");
   for (const [code, value] of [
     [access.locator("#guide-access-linux-or-mac + p > code"), "~/.ssh/config"],
     [refs.first().locator("code"), "chmod 600 ~/.ssh/config"],

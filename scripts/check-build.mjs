@@ -188,15 +188,28 @@ for (const document of guideDocuments) {
       const config = linux.first().children("code");
       assert.equal(config.text(), "~/.ssh/config");
       const refs = linux.find(".inline-example");
-      assert.deepEqual(refs.map((_, el) => $(el).text()).get(), ["(i.e., chmod 600 ~/.ssh/config).", "~/.ssh/%r@%h:%p;"]);
+      assert.deepEqual(refs.map((_, el) => $(el).text()).get(), ["(i.e., chmod 600 ~/.ssh/config).", "~/.ssh/%r@%h:%p."]);
       assert.deepEqual(refs.children("code").map((_, el) => $(el).text()).get(), ["chmod 600 ~/.ssh/config", "~/.ssh/%r@%h:%p"]);
-      assert.equal(refs.first().parent("p").children("strong").text().trim(), "MaxSessions");
+      const socket = refs.first().parent("p").next("p");
+      assert.equal(socket.find(".inline-example").length, 1);
+      assert.deepEqual(socket.find("code").map((_, el) => $(el).text()).get(),
+        ["ssh tscc", "~/.ssh/", "ControlPath", "~/.ssh/%r@%h:%p", "%r", "%h", "%p"]);
+      assert.equal(socket.text(), "When you first run ssh tscc, OpenSSH creates a control socket in the ~/.ssh/ directory on your computer. " +
+        "Leave the ControlPath value set to ~/.ssh/%r@%h:%p. " +
+        "OpenSSH replaces %r with your TSCC username, %h with the remote hostname, and %p with the remote port number.");
+      const sessions = socket.next("p");
+      assert.equal(sessions.children("strong").text(), "MaxSessions");
+      assert.equal(sessions.text(), "Later sessions can reuse the connection while it remains open. " +
+        "The server’s MaxSessions setting limits the number of simultaneous sessions per connection. The OpenSSH default is 10.");
       const connect = linux.find(".command-line > code");
       assert.equal(connect.text(), "$ ssh tscc");
-      // Restore the original whitespace boundaries only for the normalized prose hash.
+      // Restore the verified UX-13 passage only in the frozen comparison copy.
       config.text(" ~/.ssh/config");
       refs.first().text("(i.e.: chmod 600 ~/.ssh/config) .");
-      refs.last().text("~ /.ssh/%r@%h:%p;");
+      socket.text(" With that configuration, the first connection to login.tscc.sdsc.edu will create a control socket in the directory " +
+        "~ /.ssh/%r@%h:%p; then any subsequent connections, up to 10 by default as set by MaxSessions on the SSH server, " +
+        "will re-use that control path automatically as multiplexed sessions. ");
+      sessions.remove();
       connect.text(" $ ssh tscc ");
       general.text(` ${first.replace("@", "@ ")} ${second} `);
     }
